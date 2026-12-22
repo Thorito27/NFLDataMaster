@@ -474,6 +474,7 @@
       ${factRow("QB", esc(RA.qb), esc(RB.qb))}
       ${factRow("Bajas importantes (puntos)", num(RA.bajas_hoy), num(RB.bajas_hoy))}
       <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr></tbody></table></div>`;
+    window.renderPlan($("#plan"), G.partido, v, l, "", (t) => (TEAM[t] || {}).nombre || t, META.actualizado);
     $("#pv-tables").innerHTML = unidadesCard(v, l) + duo("forma", A, B, true) + duo("presion", A, B, true) + duo("volumen", A, B, true) + llegadaCard(v, l, true) + duo("esquema", A, B, true);
     $("#pv-people").innerHTML = [v, l].map((t) => `<div class="card"><h2>${teamTag(t, true)}</h2><p class="hint" style="margin-top:6px">Reparto de oportunidades en los últimos 4 partidos. Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap">${oppTable(t)}</div><p class="hint" style="margin-top:14px">Informe de práctica, día a día. Quien progresa hacia entrenamiento completo suele jugar; quien empeora al final de la semana, no.</p><div class="tablewrap">${pracTable(t)}</div></div>`).join("");
   }
