@@ -1,0 +1,29 @@
+semana,partido,team,rival,lado,tipo,nota,lean,margen_modelo,margen_linea_pub,total_pub,pts_previstos,jugadas_prev,pases_prev,pase_neutral_prev,presion_prev,epa_prev,congelado_utc
+10,WAS@NYG,WAS,NYG,visitante,Registrada,"Publicada con el ranking v3 el 11/11, antes del partido; archivo de congelación escrito el 14/11 con esos mismos valores",Sin lean,-2.9,-2.5,41.5,19.5,63.8,41.3,52.5,14.4,-0.068,2026-11-14T12:11:49Z
+10,WAS@NYG,NYG,WAS,local,Registrada,"Publicada con el ranking v3 el 11/11, antes del partido; archivo de congelación escrito el 14/11 con esos mismos valores",Sin lean,2.9,2.5,41.5,22.0,67.3,39.5,45.8,17.0,0.028,2026-11-14T12:11:49Z
+10,NE@DET,NE,DET,visitante,Registrada,"Publicada con el ranking, antes del partido","NE +2,5 · confianza media",-0.8,-2.5,51.5,24.5,66.0,40.3,53.2,17.0,0.075,2026-11-14T12:11:49Z
+10,NE@DET,DET,NE,local,Registrada,"Publicada con el ranking, antes del partido","NE +2,5 · confianza media",0.8,2.5,51.5,27.0,64.6,37.3,46.8,16.9,0.069,2026-11-14T12:11:49Z
+10,KC@ATL,KC,ATL,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean (ligero KC),3.4,3.5,45.5,24.5,64.8,39.3,57.6,18.4,0.17,2026-11-14T12:11:49Z
+10,KC@ATL,ATL,KC,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean (ligero KC),-3.4,-3.5,45.5,21.0,63.7,35.6,44.7,7.0,-0.082,2026-11-14T12:11:49Z
+10,HOU@CLE,HOU,CLE,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,5.8,4.5,39.5,22.0,65.1,42.1,56.6,14.4,-0.059,2026-11-14T12:11:49Z
+10,HOU@CLE,CLE,HOU,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-5.8,-4.5,39.5,17.5,65.5,42.6,55.8,22.6,-0.035,2026-11-14T12:11:49Z
+10,MIN@GB,MIN,GB,visitante,Registrada,"Publicada con el ranking, antes del partido","GB −3,5 · moneda al aire (confirmar línea)",-4.4,-3.5,41.5,19.0,63.6,38.8,50.0,16.0,-0.183,2026-11-14T12:11:49Z
+10,MIN@GB,GB,MIN,local,Registrada,"Publicada con el ranking, antes del partido","GB −3,5 · moneda al aire (confirmar línea)",4.4,3.5,41.5,22.5,63.8,42.0,54.7,25.7,-0.087,2026-11-14T12:11:49Z
+10,MIA@IND,MIA,IND,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-5.0,-3.5,38.5,17.5,60.6,35.4,45.5,13.8,-0.015,2026-11-14T12:11:49Z
+10,MIA@IND,IND,MIA,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,5.0,3.5,38.5,21.0,62.6,37.5,53.3,17.7,0.111,2026-11-14T12:11:49Z
+10,CAR@NO,CAR,NO,visitante,Registrada,"Publicada con el ranking, antes del partido","CAR +2,5 · confianza media",-1.9,-2.5,48.5,23.0,67.6,44.6,59.7,14.7,0.088,2026-11-14T12:11:49Z
+10,CAR@NO,NO,CAR,local,Registrada,"Publicada con el ranking, antes del partido","CAR +2,5 · confianza media",1.9,2.5,48.5,25.5,68.9,45.3,54.9,9.2,0.003,2026-11-14T12:11:49Z
+10,BUF@NYJ,BUF,NYJ,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,9.2,8.5,50.5,29.5,66.0,37.0,49.3,15.6,0.152,2026-11-14T12:11:49Z
+10,BUF@NYJ,NYJ,BUF,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-9.2,-8.5,50.5,21.0,63.8,38.5,48.1,20.9,-0.001,2026-11-14T12:11:49Z
+10,JAX@TEN,JAX,TEN,visitante,Registrada,"Publicada con el ranking, antes del partido",JAX · confianza baja (dispersión),11.3,10.5,46.5,28.5,64.9,35.3,54.1,14.7,0.19,2026-11-14T12:11:49Z
+10,JAX@TEN,TEN,JAX,local,Registrada,"Publicada con el ranking, antes del partido",JAX · confianza baja (dispersión),-11.3,-10.5,46.5,18.0,60.2,37.8,46.8,14.1,-0.149,2026-11-14T12:11:49Z
+10,LA@ARI,LA,ARI,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,10.3,9.5,39.5,24.5,65.9,41.0,61.8,12.1,0.131,2026-11-14T12:11:49Z
+10,LA@ARI,ARI,LA,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-10.3,-9.5,39.5,15.0,66.9,43.6,50.6,13.3,-0.177,2026-11-14T12:11:49Z
+10,SEA@LV,SEA,LV,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,6.0,6.5,40.5,23.5,65.6,37.6,46.8,19.1,0.088,2026-11-14T12:11:49Z
+10,SEA@LV,LV,SEA,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-6.0,-6.5,40.5,17.0,62.8,39.9,49.8,19.6,-0.092,2026-11-14T12:11:49Z
+10,SF@DAL,SF,DAL,visitante,Registrada,"Publicada con el ranking, antes del partido",SF · confianza baja (dispersión),3.3,3.5,55.5,29.5,64.0,36.3,53.4,9.1,0.267,2026-11-14T12:11:49Z
+10,SF@DAL,DAL,SF,local,Registrada,"Publicada con el ranking, antes del partido",SF · confianza baja (dispersión),-3.3,-3.5,55.5,26.0,66.5,42.8,51.0,12.2,0.039,2026-11-14T12:11:49Z
+10,PIT@CIN,PIT,CIN,visitante,Registrada,"Publicada con el ranking, antes del partido","CIN −3,5 · confianza media",-5.6,-3.5,49.5,23.0,65.2,42.3,57.5,14.5,0.027,2026-11-14T12:11:49Z
+10,PIT@CIN,CIN,PIT,local,Registrada,"Publicada con el ranking, antes del partido","CIN −3,5 · confianza media",5.6,3.5,49.5,26.5,62.7,42.3,65.8,18.2,0.185,2026-11-14T12:11:49Z
+10,LAC@BAL,LAC,BAL,visitante,Registrada,"Publicada con el ranking, antes del partido",Sin lean,-4.3,-4.5,38.5,17.0,64.8,39.0,42.5,19.5,-0.255,2026-11-14T12:11:49Z
+10,LAC@BAL,BAL,LAC,local,Registrada,"Publicada con el ranking, antes del partido",Sin lean,4.3,4.5,38.5,21.5,61.8,34.4,45.7,18.5,-0.04,2026-11-14T12:11:49Z

@@ -1,0 +1,33 @@
+semana,partido,team,rival,lado,tipo,nota,lean,margen_modelo,margen_linea_pub,total_pub,pts_previstos,jugadas_prev,pases_prev,pase_neutral_prev,presion_prev,epa_prev,congelado_utc
+15,SF@LAC,SF,LAC,visitante,Registrada,"Modelo = mercado (SF -10.5). LAC despidió al OC Mike McDaniel el 8/12. Mike Evans (SF) figura con lesión de Aquiles, estado por confirmar (DK Network, 15/12).",,10.1,10.5,50.5,30.5,62.3,35.9,54.5,11.8,0.197,2026-12-17T10:38:49Z
+15,SF@LAC,LAC,SF,local,Registrada,"Modelo = mercado (SF -10.5). LAC despidió al OC Mike McDaniel el 8/12. Mike Evans (SF) figura con lesión de Aquiles, estado por confirmar (DK Network, 15/12).",,-10.1,-10.5,50.5,20.0,64.3,38.5,42.6,19.8,-0.139,2026-12-17T10:38:49Z
+15,SEA@PHI,SEA,PHI,visitante,Registrada,PHI con Joe Milton (Hurts en IR). Modelo SEA -12.7 vs mercado -11.5.,,12.7,11.5,38.5,25.0,66.7,35.9,45.0,16.7,0.053,2026-12-17T10:38:49Z
+15,SEA@PHI,PHI,SEA,local,Registrada,PHI con Joe Milton (Hurts en IR). Modelo SEA -12.7 vs mercado -11.5.,,-12.7,-11.5,38.5,13.5,60.4,39.1,50.4,20.9,-0.147,2026-12-17T10:38:49Z
+15,CHI@BUF,CHI,BUF,visitante,Registrada,"El partido de la semana (total 56.5, el más alto). CHI llega con 8 victorias seguidas.",,-3.6,-3.0,56.5,26.8,66.8,38.7,53.1,16.7,0.073,2026-12-17T10:38:49Z
+15,CHI@BUF,BUF,CHI,local,Registrada,"El partido de la semana (total 56.5, el más alto). CHI llega con 8 victorias seguidas.",,3.6,3.0,56.5,29.8,63.2,35.6,48.0,13.2,0.002,2026-12-17T10:38:49Z
+15,CIN@CAR,CIN,CAR,visitante,Registrada,Total 55.5. Modelo CIN -4.1 vs mercado -3.5.,,4.1,3.5,55.5,29.5,65.5,44.3,66.6,14.4,0.166,2026-12-17T10:38:49Z
+15,CIN@CAR,CAR,CIN,local,Registrada,Total 55.5. Modelo CIN -4.1 vs mercado -3.5.,,-4.1,-3.5,55.5,26.0,66.3,41.2,55.1,15.6,0.087,2026-12-17T10:38:49Z
+15,MIA@GB,MIA,GB,visitante,Registrada,MIA 1-12 con McCord; el modelo ve a GB 16 puntos mejor.,"GB -13.5 (diferencia 2.5, confianza baja)",-16.0,-13.5,42.5,14.5,65.2,39.8,47.3,14.3,-0.082,2026-12-17T10:38:49Z
+15,MIA@GB,GB,MIA,local,Registrada,MIA 1-12 con McCord; el modelo ve a GB 16 puntos mejor.,"GB -13.5 (diferencia 2.5, confianza baja)",16.0,13.5,42.5,28.0,61.6,40.1,53.9,15.5,0.148,2026-12-17T10:38:49Z
+15,JAX@HOU,JAX,HOU,visitante,Registrada,"PENDIENTE: Lawrence en protocolo de conmoción tras el MNF; si no juega, Quinn Ewers. El modelo aún cuenta con Lawrence: si queda descartado, la línea favorece más a HOU.",,-1.2,-3.0,42.5,19.8,63.0,35.9,51.7,15.0,0.08,2026-12-17T10:38:49Z
+15,JAX@HOU,HOU,JAX,local,Registrada,"PENDIENTE: Lawrence en protocolo de conmoción tras el MNF; si no juega, Quinn Ewers. El modelo aún cuenta con Lawrence: si queda descartado, la línea favorece más a HOU.",,1.2,3.0,42.5,22.8,64.4,41.9,58.3,12.1,-0.037,2026-12-17T10:38:49Z
+15,CLE@NYG,CLE,NYG,visitante,Registrada,Shedeur Sanders en su tercera titularidad.,,-3.8,-3.0,41.5,19.2,64.0,40.9,57.0,16.9,-0.028,2026-12-17T10:38:49Z
+15,CLE@NYG,NYG,CLE,local,Registrada,Shedeur Sanders en su tercera titularidad.,,3.8,3.0,41.5,22.2,64.9,39.4,49.9,20.8,-0.008,2026-12-17T10:38:49Z
+15,BAL@PIT,BAL,PIT,visitante,Registrada,Brissett (Lamar en IR) vs Rudolph. BAL encadena 8 derrotas.,,-2.0,-2.5,39.5,18.5,62.2,35.9,49.7,15.0,0.034,2026-12-17T10:38:49Z
+15,BAL@PIT,PIT,BAL,local,Registrada,Brissett (Lamar en IR) vs Rudolph. BAL encadena 8 derrotas.,,2.0,2.5,39.5,21.0,64.0,40.4,54.0,17.9,-0.046,2026-12-17T10:38:49Z
+15,NO@TB,NO,TB,visitante,Registrada,Confirmado: Rattler titular (Shough descartado por el hombro).,,-6.5,-6.5,42.5,18.0,63.4,41.5,52.8,12.9,-0.096,2026-12-17T10:38:49Z
+15,NO@TB,TB,NO,local,Registrada,Confirmado: Rattler titular (Shough descartado por el hombro).,,6.5,6.5,42.5,24.5,65.8,38.2,43.9,14.7,-0.001,2026-12-17T10:38:49Z
+15,IND@TEN,IND,TEN,visitante,Registrada,IND con Anthony Richardson; el mercado da favorito a IND y el modelo a TEN.,"TEN +1.5 (diferencia 3.0, la mayor de la jornada; confianza baja)",-1.5,1.5,48.5,25.0,65.7,37.6,51.1,13.6,0.085,2026-12-17T10:38:49Z
+15,IND@TEN,TEN,IND,local,Registrada,IND con Anthony Richardson; el mercado da favorito a IND y el modelo a TEN.,"TEN +1.5 (diferencia 3.0, la mayor de la jornada; confianza baja)",1.5,-1.5,48.5,23.5,61.2,38.1,49.3,13.0,-0.005,2026-12-17T10:38:49Z
+15,ATL@WAS,ATL,WAS,visitante,Registrada,Confirmado: Dalton titular por ATL (Penix en IR).,,-6.0,-5.5,41.5,18.0,64.2,38.2,43.8,8.5,-0.086,2026-12-17T10:38:49Z
+15,ATL@WAS,WAS,ATL,local,Registrada,Confirmado: Dalton titular por ATL (Penix en IR).,,6.0,5.5,41.5,23.5,64.4,40.8,52.5,17.5,-0.01,2026-12-17T10:38:49Z
+15,NYJ@ARI,NYJ,ARI,visitante,Registrada,PENDIENTE: ARI no ha decidido entre Carson Beck (QB1 en el depth chart) y Kedon Slovis.,,6.8,5.5,43.5,24.5,62.3,36.7,48.3,15.5,0.104,2026-12-17T10:38:49Z
+15,NYJ@ARI,ARI,NYJ,local,Registrada,PENDIENTE: ARI no ha decidido entre Carson Beck (QB1 en el depth chart) y Kedon Slovis.,,-6.8,-5.5,43.5,19.0,64.9,40.4,47.2,18.9,-0.054,2026-12-17T10:38:49Z
+15,DAL@LA,DAL,LA,visitante,Registrada,LA sin Puka Nacua ni Davante Adams (ambos en IR).,,-3.6,-3.5,51.5,24.0,65.0,41.2,49.2,9.5,0.094,2026-12-17T10:38:49Z
+15,DAL@LA,LA,DAL,local,Registrada,LA sin Puka Nacua ni Davante Adams (ambos en IR).,,3.6,3.5,51.5,27.5,67.0,38.8,58.3,14.0,0.151,2026-12-17T10:38:49Z
+15,DEN@LV,DEN,LV,visitante,Registrada,Modelo DEN -7.8 vs mercado -7.0.,,7.5,7.0,45.5,26.2,64.4,38.8,56.4,10.1,0.172,2026-12-17T10:38:49Z
+15,DEN@LV,LV,DEN,local,Registrada,Modelo DEN -7.8 vs mercado -7.0.,,-7.5,-7.0,45.5,19.2,66.2,42.2,49.0,23.1,-0.053,2026-12-17T10:38:49Z
+15,DET@MIN,DET,MIN,visitante,Registrada,El modelo ve el partido más igualado (MIN -2.6) que el mercado (-4.5). DET es el equipo con más bajas importantes ahora mismo.,,-2.6,-4.5,44.5,20.0,63.3,35.9,49.7,23.5,-0.033,2026-12-17T10:38:49Z
+15,DET@MIN,MIN,DET,local,Registrada,El modelo ve el partido más igualado (MIN -2.6) que el mercado (-4.5). DET es el equipo con más bajas importantes ahora mismo.,,2.6,4.5,44.5,24.5,64.8,39.7,52.2,16.9,-0.049,2026-12-17T10:38:49Z
+15,NE@KC,NE,KC,visitante,Registrada,"PENDIENTE: DeVito (costillas) en duda; Vrabel cree que jugará. Si no, el titular sería el novato Behren Morton. Maye descartado.",,-10.2,-10.5,37.5,13.5,63.7,38.8,53.5,13.2,-0.052,2026-12-17T10:38:49Z
+15,NE@KC,KC,NE,local,Registrada,"PENDIENTE: DeVito (costillas) en duda; Vrabel cree que jugará. Si no, el titular sería el novato Behren Morton. Maye descartado.",,10.2,10.5,37.5,24.0,63.4,38.9,55.2,15.3,0.124,2026-12-17T10:38:49Z

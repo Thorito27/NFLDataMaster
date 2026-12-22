@@ -1,0 +1,18 @@
+{
+ "actualizado": "2026-12-22T11:30:00Z",
+ "jornada": 16,
+ "semana_datos": 15,
+ "temporada": 2026,
+ "modelo": "v3 (calibrado 11/11/2026); QB titular tomado del play-by-play desde el 22/12",
+ "pendientes": [
+  "JAX Lawrence (conmoción): el modelo cuenta con él; si no juega ante DAL, titular Quinn Ewers",
+  "ARI: Beck o Slovis (lesionado ante NYJ) ante NO",
+  "NO: Shough figura como QB1 en el depth chart pero lleva tres partidos fuera; el modelo usa a Rattler",
+  "Informe de lesiones de la semana 16 aún no publicado"
+ ],
+ "predicciones_congeladas": {
+  "10": "data/predicciones/predicciones_semana10.csv",
+  "15": "data/predicciones/predicciones_semana15.csv",
+  "16": "data/predicciones/predicciones_semana16.csv"
+ }
+}

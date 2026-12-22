@@ -1,0 +1,15 @@
+semana,tipo,partidos,aciertos_modelo,aciertos_linea,decididos,mae_modelo,mae_linea,ats_modelo,leans,clv_medio,completa
+2,Reconstruida,16,10,11,16,11.62,11.84,9-6,,,True
+3,Reconstruida,16,9,9,16,8.74,8.09,6-8,,,True
+4,Reconstruida,16,9,9,16,7.16,7.31,7-7,,,True
+5,Reconstruida,15,11,9,14,9.43,10.4,10-3,,,True
+6,Reconstruida,14,7,8,14,7.17,6.64,6-8,,,True
+7,Reconstruida,14,10,10,14,9.94,10.07,9-5,,,True
+8,Reconstruida,14,11,11,14,11.11,10.82,5-9,,,True
+9,Reconstruida,15,14,14,15,8.52,8.8,10-5,,,True
+10,Registrada,14,9,9,14,10.67,10.36,6-8,2-1,0.14,True
+11,Reconstruida,13,9,9,13,7.7,7.77,6-7,,,True
+12,Reconstruida,16,12,11,16,7.75,8.16,10-5,,,True
+13,Reconstruida,14,8,8,14,9.79,9.5,6-8,,,True
+14,Reconstruida,15,10,10,15,10.57,10.6,8-6,,,True
+15,Registrada,16,9,9,15,7.97,8.41,11-4,0-0,0.22,True

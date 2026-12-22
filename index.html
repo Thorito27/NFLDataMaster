@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL Data Master 2026</title>
+<meta name="description" content="Power ranking NFL 2026 con modelo propio: ranking semanal, jornada, clasificación, revisión de predicciones y noticias verificadas.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23257de0'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>PR</text></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>NFL Data Master 2026</h1>
+      <span class="sub" id="meta-line">Cargando datos…</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <a href="#liga" data-tab="liga">Liga</a>
+      <a href="#clasificacion" data-tab="clasificacion">Clasificación</a>
+      <a href="#jornada" data-tab="jornada">Jornada</a>
+      <a href="#revision" data-tab="revision">Revisión</a>
+      <a href="#comparador" data-tab="comparador">Comparador</a>
+      <a href="#equipo" data-tab="equipo">Equipo</a>
+      <a href="#noticias" data-tab="noticias">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tab" id="tab-liga">
+    <div class="card">
+      <h2 id="liga-title">Power Ranking</h2>
+      <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). Pulsa un equipo para ver su ficha.</p>
+      <div id="liga-pend"></div>
+      <div class="tablewrap"><table id="rank-table"></table></div>
+    </div>
+    <div class="card">
+      <h2>Evolución del Power Rating</h2>
+      <p class="hint">Elige hasta 6 equipos. Por defecto, el top 5 actual.</p>
+      <div class="controls" id="evo-pills"></div>
+      <div class="chart-box tall"><canvas id="evo-chart" role="img" aria-label="Evolución semanal del power rating de los equipos seleccionados"></canvas></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-clasificacion">
+    <div id="standings"></div>
+  </section>
+
+  <section class="tab" id="tab-jornada">
+    <div class="card">
+      <h2 id="jornada-title">Jornada</h2>
+      <p class="hint">Línea y total de mercado frente al margen del modelo. Los leans son opinión, con su nivel de confianza; las predicciones se congelan antes del primer partido de la jornada.</p>
+      <div class="chart-box" style="height:360px"><canvas id="diff-chart" role="img" aria-label="Diferencia entre el modelo y el mercado por partido"></canvas></div>
+    </div>
+    <div class="games" id="games"></div>
+  </section>
+
+  <section class="tab" id="tab-revision">
+    <div class="card">
+      <h2>Revisión: modelo frente a mercado</h2>
+      <p class="hint"><span class="tag Registrada">Registrada</span> predicción congelada antes de los partidos. <span class="tag Reconstruida">Reconstruida</span> recalculada a posteriori; sirve de referencia pero no para medir el CLV.</p>
+      <div class="kpis" id="rev-kpis"></div>
+      <div class="chart-box"><canvas id="rev-chart" role="img" aria-label="Error medio por semana del modelo y de la línea de cierre"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="controls"><label class="small muted" for="rev-week">Semana</label><select id="rev-week"></select><span id="rev-week-tag"></span></div>
+      <div class="tablewrap"><table id="rev-table"></table></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-comparador">
+    <div class="card">
+      <h2>Comparador de equipos</h2>
+      <p class="hint">Margen esperado según el power rating (ventaja de campo 1,8 puntos) y cruce de unidades por EPA por jugada.</p>
+      <div class="controls"><select id="cmp-a"></select><span class="muted">vs</span><select id="cmp-b"></select></div>
+      <div id="cmp-out"></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-equipo">
+    <div class="card">
+      <div class="controls"><select id="team-select"></select></div>
+      <div id="team-head"></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Evolución del PR</h2><div class="chart-box"><canvas id="team-chart" role="img" aria-label="Evolución semanal del power rating del equipo"></canvas></div></div>
+      <div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div id="team-cal"></div></div>
+    </div>
+    <div class="card"><h2>Partidos</h2><p class="hint">EPA neto por jugada del partido, QB titular y ausencias relevantes.</p><div class="tablewrap" id="team-games"></div></div>
+    <div class="grid2">
+      <div class="card"><h2>Depth chart</h2><div id="team-depth"></div></div>
+      <div class="card"><h2>Lesiones</h2><div id="team-inj"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Oportunidades (últimas 5 semanas)</h2><div class="tablewrap" id="team-opp"></div></div>
+      <div class="card"><h2>Movimientos de plantilla</h2><div class="tablewrap" id="team-mov"></div></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-noticias">
+    <div class="card">
+      <h2>Últimas noticias</h2>
+      <p class="hint">Verificadas con su fuente. <span class="tag Pendiente">Pendiente</span> = aún sin confirmación oficial.</p>
+      <div class="controls" id="news-filters"></div>
+    </div>
+    <div class="news" id="news"></div>
+  </section>
+</main>
+
+<footer>
+  Proyecto personal no oficial, sin relación con la NFL ni con sus equipos. Datos: nflverse (resultados, play-by-play, lesiones, rosters, depth charts) y líneas de mercado; noticias contrastadas con la fuente citada en cada una. Hecho y proyección se distinguen en cada pestaña; los leans son opinión.
+</footer>
+
+<script src="assets/vendor/papaparse.min.js"></script>
+<script src="assets/vendor/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

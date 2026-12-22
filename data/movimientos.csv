@@ -1,0 +1,535 @@
+team,jugador,pos,tipo,detalle,semana,importancia,peso
+ARI,Jacoby Brissett,QB,Baja,Se va a BAL,10,Alta,1.55
+ARI,Gardner Minshew,QB,Reserva,IR,15,Alta,1.14
+ARI,Paris Johnson Jr.,OL,Reserva,IR,15,Alta,1.0
+ARI,Will Johnson,DB,Reserva,IR,15,Alta,0.98
+ARI,Michael Wilson,WR,Reserva,IR,15,Alta,0.93
+ARI,Andrew Wingard,DB,Reserva,IR,15,Alta,0.82
+ARI,Marvin Harrison Jr.,WR,Baja,Se va a HOU,6,Alta,0.6
+ARI,Kendrick Bourne,WR,Reserva,IR,15,Media,0.58
+ARI,Jeremiyah Love,RB,Reserva,IR · designado para volver,15,Media,0.41
+ARI,Jordan Burch,LB,Reserva,IR,15,Media,0.37
+ARI,Jalen Brooks,WR,Reserva,IR,15,Baja,0.28
+ARI,Devin Duvernay,WR,Baja,Se va a BAL,15,Baja,0.27
+ARI,Ke'Shawn Williams,WR,Alta,Llega desde CIN,13,Sin snaps,0.0
+ARI,James Conner,RB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+ARI,Joey Blount,DB,Reserva,IR,15,Sin snaps,0.0
+ARI,Tip Reiman,TE,Reserva,PUP,15,Sin snaps,0.0
+ARI,Trey Benson,RB,Reserva,IR,15,Sin snaps,0.0
+ARI,Chase Bisontis,OL,Reserva,IR,15,Sin snaps,0.0
+ARI,Kaleb Proctor,DL,Reserva,IR,15,Sin snaps,0.0
+ATL,Daniel Jones,QB,Alta,Llega desde IND,14,Alta,1.56
+ATL,Michael Penix Jr.,QB,Reserva,IR,15,Alta,1.44
+ATL,Andy Dalton,QB,Alta,Llega desde PHI,12,Alta,1.21
+ATL,Jessie Bates,DB,Baja,Se va a JAX,11,Alta,0.93
+ATL,Ryan Neuzil,OL,Baja,Se va a BAL,10,Alta,0.9
+ATL,Divine Deablo,LB,Reserva,IR,15,Alta,0.68
+ATL,Michael Jerrell,OL,Reserva,IR,15,Baja,0.26
+ATL,Andrew Vorhees,OL,Alta,Llega desde BAL,10,Baja,0.25
+ATL,Drake Jackson,LB,Alta,Llega desde WAS,5,Baja,0.17
+ATL,Da'Shawn Hand,DL,Reserva,IR,15,Baja,0.1
+ATL,Jamal Hill,LB,Alta,Llega desde HOU,15,Baja,0.06
+ATL,Darren Hall,DB,Baja,Se va a WAS,5,Baja,0.01
+ATL,Jake Moody,K,Alta,Llega desde BAL,10,Sin snaps,0.0
+ATL,Storm Norton,OL,Reserva,PUP,15,Sin snaps,0.0
+ATL,Trey Sermon,RB,Reserva,IR,15,Sin snaps,0.0
+ATL,Delarrin Turner-Yell,DB,Reserva,IR,15,Sin snaps,0.0
+ATL,DeAngelo Malone,LB,Reserva,PUP,15,Sin snaps,0.0
+ATL,JD Bertrand,LB,Reserva,IR,15,Sin snaps,0.0
+ATL,Jalon Walker,LB,Reserva,IR,15,Sin snaps,0.0
+ATL,Anterio Thompson,DL,Reserva,Reserva (otra),15,Sin snaps,0.0
+ATL,Kaleb McGary,OL,Retirado,Retirado,15,Sin snaps,0.0
+BAL,Jacoby Brissett,QB,Alta,Llega desde ARI,10,Alta,1.55
+BAL,Tyler Huntley,QB,Reserva,IR,15,Alta,1.18
+BAL,Lamar Jackson,QB,Reserva,IR,15,Alta,1.13
+BAL,Cam Jurgens,OL,Alta,Llega desde PHI,7,Alta,1.0
+BAL,Jovaughn Gwyn,OL,Reserva,IR,15,Alta,0.91
+BAL,Ryan Neuzil,OL,Alta,Llega desde ATL,10,Alta,0.9
+BAL,Tavius Robinson,LB,Reserva,IR,15,Alta,0.65
+BAL,Trey Hendrickson,LB,Reserva,IR,15,Media,0.57
+BAL,Rayshawn Jenkins,DB,Alta,Llega desde PIT,12,Media,0.47
+BAL,Durham Smythe,TE,Reserva,IR,15,Media,0.47
+BAL,Devontez Walker,WR,Reserva,IR,15,Media,0.38
+BAL,Devin Duvernay,WR,Alta,Llega desde ARI,15,Baja,0.27
+BAL,Andrew Vorhees,OL,Baja,Se va a ATL,10,Baja,0.25
+BAL,Ethan Pocic,OL,Reserva,IR,15,Baja,0.16
+BAL,Riley Patterson,K,Alta,Llega desde MIA,10,Sin snaps,0.0
+BAL,Jake Moody,K,Baja,Se va a ATL,10,Sin snaps,0.0
+BAL,Danny Pinter,OL,Reserva,IR,15,Sin snaps,0.0
+BAL,Skylar Thompson,QB,Reserva,IR,15,Sin snaps,0.0
+BAL,Bilhal Kone,DB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+BAL,Jahquez Robinson,DB,Reserva,IR,15,Sin snaps,0.0
+BAL,Kendall Lamm,OL,Retirado,Retirado,15,Sin snaps,0.0
+BAL,Hakeem Adeniji,OL,Retirado,Retirado,15,Sin snaps,0.0
+BUF,Amani Hooker,DB,Alta,Llega desde TEN,10,Alta,0.93
+BUF,C.J. Gardner-Johnson,DB,Baja,Sale de la plantilla (corte o liberación),9,Alta,0.85
+BUF,Dee Alford,DB,Reserva,IR,15,Media,0.53
+BUF,Josh Palmer,WR,Reserva,IR,15,Media,0.34
+BUF,Ar'maj Reed-Adams,OL,Reserva,IR,15,Baja,0.04
+BUF,Demetrius Flannigan-Fowles,LB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+BUF,Dorian Strong,DB,Reserva,Reserva (otra),15,Sin snaps,0.0
+BUF,Zane Durant,DL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+CAR,Jaycee Horn,DB,Reserva,IR · designado para volver,15,Alta,0.96
+CAR,Taylor Moton,OL,Reserva,IR,15,Alta,0.85
+CAR,Corey Thornton,DB,Baja,Se va a TEN,13,Alta,0.83
+CAR,Akayleb Evans,DB,Reserva,IR,15,Alta,0.8
+CAR,Cam Jackson,DL,Reserva,IR,15,Media,0.54
+CAR,Xavier Legette,WR,Reserva,IR,15,Media,0.37
+CAR,AJ Dillon,RB,Baja,Se va a PHI,13,Baja,0.12
+CAR,Feleipe Franks,TE,Reserva,IR,15,Baja,0.06
+CAR,Isaiah Simmons,DB,Reserva,IR,15,Baja,0.04
+CAR,Ryan Hayes,OL,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+CAR,Brady Christensen,OL,Reserva,IR,15,Sin snaps,0.0
+CAR,Ikem Ekwonu,OL,Reserva,PUP,15,Sin snaps,0.0
+CAR,Nic Scourton,LB,Reserva,IR,15,Sin snaps,0.0
+CAR,Chris Brazzell II,WR,Reserva,IR,15,Sin snaps,0.0
+CAR,Will Grier,QB,Retirado,Retirado,15,Sin snaps,0.0
+CAR,LaBryan Ray,DL,Retirado,Retirado,15,Sin snaps,0.0
+CHI,Jeffery Simmons,DL,Alta,Llega desde TEN,8,Alta,0.9
+CHI,Devin Bush,LB,Reserva,IR,15,Alta,0.83
+CHI,Braxton Jones,OL,Reserva,IR,15,Alta,0.65
+CHI,Cole Kmet,TE,Reserva,IR,15,Media,0.58
+CHI,Isaac Yiadom,DB,Alta,Llega desde WAS,14,Media,0.57
+CHI,Dayo Odeyingbo,DL,Reserva,IR,15,Media,0.56
+CHI,Kentavius Street,DL,Reserva,IR,15,Media,0.4
+CHI,Marcus Davenport,DL,Baja,Sale de la plantilla (corte o liberación),5,Media,0.38
+CHI,Nephi Sewell,LB,Reserva,IR,15,Media,0.32
+CHI,Stephen Carlson,TE,Reserva,IR,15,Baja,0.24
+CHI,Jamree Kromah,DL,Alta,Llega desde MIA,15,Baja,0.16
+CHI,Jamree Kromah,DL,Baja,Se va a MIA,9,Baja,0.16
+CHI,Ozzy Trapilo,OL,Reserva,Reserva,15,Baja,0.15
+CHI,Josh Blackwell,DB,Reserva,IR,15,Baja,0.08
+CHI,Scott Daly,LS,Alta,Llega desde NO,3,Baja,0.01
+CHI,Ray-Ray McCloud,WR,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+CHI,Dontae Manning,DB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+CHI,Jonathan Garvin,LB,Baja,Sale de la plantilla (corte o liberación),6,Sin snaps,0.0
+CHI,Tony Fields II,LB,Reserva,IR,15,Sin snaps,0.0
+CHI,Nikola Kalinic,TE,Reserva,IR,15,Sin snaps,0.0
+CHI,Brittain Brown,RB,Reserva,IR,15,Sin snaps,0.0
+CHI,Dallis Flowers,DB,Reserva,IR,15,Sin snaps,0.0
+CHI,Coby Bryant,DB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+CHI,Zavier Scott,RB,Reserva,IR,15,Sin snaps,0.0
+CHI,Ruben Hyppolite II,LB,Reserva,IR,15,Sin snaps,0.0
+CHI,Squirrel White,WR,Retirado,Retirado,15,Sin snaps,0.0
+CIN,Cashius Howell,DL,Reserva,IR,15,Media,0.45
+CIN,Erick All,TE,Reserva,IR,15,Media,0.3
+CIN,Tanner Hudson,TE,Reserva,IR,15,Baja,0.24
+CIN,Oren Burks,LB,Reserva,IR · designado para volver,15,Baja,0.1
+CIN,Ke'Shawn Williams,WR,Baja,Se va a ARI,13,Sin snaps,0.0
+CIN,Ja'Sir Taylor,DB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+CLE,Deshaun Watson,QB,Reserva,IR,15,Alta,1.59
+CLE,Carson Schwesinger,LB,Reserva,IR,15,Alta,0.88
+CLE,Audric Estimé,RB,Alta,Llega desde NO,6,Media,0.38
+CLE,Audric Estimé,RB,Baja,Se va a NO,9,Media,0.38
+CLE,Chris Williams,DL,Baja,Se va a LV,11,Baja,0.28
+CLE,Michael Burton,RB,Reserva,IR,15,Baja,0.08
+CLE,Dillon Bell,WR,Alta,Llega desde MIN,13,Baja,0.03
+CLE,Elijah Chatman,DL,Baja,Sale de la plantilla (corte o liberación),11,Sin snaps,0.0
+CLE,Kendrick Green,OL,Baja,Se va a NYG,15,Sin snaps,0.0
+CLE,Jeremiah Owusu-Koramoah,LB,Reserva,PUP,15,Sin snaps,0.0
+CLE,Teven Jenkins,OL,Reserva,IR,15,Sin snaps,0.0
+CLE,Alex Wright,DL,Reserva,IR,15,Sin snaps,0.0
+CLE,Kalia Davis,DL,Reserva,IR,15,Sin snaps,0.0
+CLE,Damarri Mathis,DB,Reserva,IR,15,Sin snaps,0.0
+CLE,Edefuan Ulofoshio,LB,Reserva,IR,15,Sin snaps,0.0
+CLE,Joe Royer,TE,Reserva,Reserva (otra),15,Sin snaps,0.0
+DAL,DaRon Bland,DB,Reserva,IR,15,Alta,0.98
+DAL,TJ Bass,OL,Reserva,IR,15,Alta,0.94
+DAL,Marquez Valdes-Scantling,WR,Alta,Llega desde LAC,13,Media,0.36
+DAL,Kendre Miller,RB,Alta,Llega desde NO,13,Baja,0.28
+DAL,LT Overton,DL,Reserva,IR,15,Baja,0.27
+DAL,Von Miller,LB,Baja,Se va a NYG,13,Baja,0.22
+DAL,Emari Demercado,RB,Baja,Se va a HOU,9,Baja,0.17
+DAL,Tyler Goodson,RB,Reserva,IR,15,Baja,0.17
+DAL,Tyrus Wheat,LB,Baja,Se va a DET,13,Baja,0.14
+DAL,Matt Hennessy,OL,Reserva,IR,15,Sin snaps,0.0
+DAL,Malik Davis,RB,Reserva,IR,15,Sin snaps,0.0
+DAL,Princeton Fant,TE,Reserva,IR,15,Sin snaps,0.0
+DAL,Kelvin Gilliam,DL,Reserva,IR,15,Sin snaps,0.0
+DAL,Parris Campbell,WR,Retirado,Retirado,15,Sin snaps,0.0
+DEN,Jonah Elliss,LB,Reserva,IR,15,Media,0.52
+DEN,J.K. Dobbins,RB,Baja,Se va a JAX,14,Baja,0.3
+DEN,Sai'vion Jones,DL,Reserva,IR,15,Media,0.3
+DEN,Michael Deiter,OL,Reserva,IR,15,Sin snaps,0.0
+DEN,Matt Henningsen,DL,Reserva,IR,15,Sin snaps,0.0
+DEN,Nick Gargiulo,OL,Reserva,PUP,15,Sin snaps,0.0
+DEN,Levelle Bailey,LB,Reserva,IR,15,Sin snaps,0.0
+DEN,Frank Crum,OL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+DEN,Caleb Lohner,TE,Reserva,IR,15,Sin snaps,0.0
+DET,Penei Sewell,OL,Reserva,IR,15,Alta,1.1
+DET,Aidan Hutchinson,DL,Reserva,IR,15,Alta,0.94
+DET,Ben Bartch,OL,Reserva,IR,15,Alta,0.93
+DET,Jack Campbell,LB,Reserva,IR,15,Alta,0.87
+DET,Chuck Clark,DB,Reserva,Reserva,15,Alta,0.8
+DET,Cade Mays,OL,Reserva,IR,15,Alta,0.66
+DET,Avonte Maddox,DB,Reserva,IR,15,Alta,0.65
+DET,Thomas Harper,DB,Reserva,IR · designado para volver,15,Media,0.5
+DET,Skyler Gill-Howard,DL,Reserva,IR,15,Media,0.46
+DET,Malcolm Rodriguez,LB,Reserva,IR,15,Media,0.44
+DET,Andre Cisco,DB,Alta,Llega desde NYJ,10,Media,0.4
+DET,K.J. Britt,LB,Alta,Llega desde NE,9,Baja,0.27
+DET,Jalen Mills,DB,Baja,Sale de la plantilla (corte o liberación),6,Baja,0.18
+DET,Jimmy Rolder,LB,Reserva,IR,15,Baja,0.18
+DET,Tyrus Wheat,LB,Alta,Llega desde DAL,13,Baja,0.14
+DET,Joe Bachie,LB,Reserva,IR,15,Baja,0.02
+DET,Tom Kennedy,WR,Reserva,IR,15,Baja,0.01
+DET,Owen Pappoe,LB,Alta,Llega desde TEN,10,Sin snaps,0.0
+DET,Payton Turner,DL,Reserva,IR,15,Sin snaps,0.0
+DET,Damone Clark,LB,Reserva,IR,15,Sin snaps,0.0
+DET,Giovanni Manu,OL,Reserva,Reserva (otra),15,Sin snaps,0.0
+DET,Kendrick Law,WR,Reserva,IR,15,Sin snaps,0.0
+DET,Teddy Bridgewater,QB,Retirado,Retirado,15,Sin snaps,0.0
+GB,Tucker Kraft,TE,Reserva,IR,15,Alta,0.77
+GB,Edgerrin Cooper,LB,Reserva,IR,15,Alta,0.74
+GB,Karl Brooks,DL,Reserva,IR,15,Media,0.57
+GB,Zach Bako-Bewele,OL,Reserva,IR,15,Media,0.52
+GB,Javon Hargrave,DL,Reserva,IR,15,Media,0.46
+GB,Jayden Reed,WR,Reserva,IR,15,Media,0.32
+GB,Mazi Smith,DL,Alta,Llega desde MIA,13,Baja,0.28
+GB,Josh Whyle,TE,Reserva,IR,15,Baja,0.13
+GB,Coleman Owen,WR,Alta,Llega desde IND,6,Baja,0.07
+GB,McCallan Castles,TE,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+GB,Luke Musgrave,TE,Reserva,PUP,15,Sin snaps,0.0
+GB,Thomas Yassmin,TE,Reserva,IR,15,Sin snaps,0.0
+GB,Collin Oliver,LB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+GB,Warren Brinson,DL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+GB,Johnathan Baldwin,DB,Reserva,IR,15,Sin snaps,0.0
+HOU,Azeez Al-Shaair,LB,Reserva,IR,15,Alta,0.84
+HOU,Jacob Hummel,LB,Reserva,IR,15,Alta,0.64
+HOU,Marvin Harrison Jr.,WR,Alta,Llega desde ARI,6,Alta,0.6
+HOU,David Montgomery,RB,Reserva,IR,15,Media,0.49
+HOU,Christian Barmore,DL,Alta,Llega desde NE,15,Media,0.48
+HOU,Jaylin Noel,WR,Reserva,IR,15,Media,0.45
+HOU,Jared Wayne,WR,Baja,Se va a MIA,7,Media,0.34
+HOU,Mario Edwards,DL,Reserva,IR,15,Baja,0.3
+HOU,Naquan Jones,DL,Alta,Llega desde SF,9,Baja,0.26
+HOU,Blake Fisher,OL,Reserva,IR,15,Baja,0.25
+HOU,Emari Demercado,RB,Alta,Llega desde DAL,9,Baja,0.17
+HOU,Jamal Hill,LB,Baja,Se va a ATL,15,Baja,0.06
+HOU,Nikko Remigio,WR,Alta,Llega desde KC,10,Baja,0.02
+HOU,E.J. Speed,LB,Reserva,PUP,15,Sin snaps,0.0
+HOU,Ali Gaye,DL,Reserva,IR,15,Sin snaps,0.0
+HOU,Dylan Horton,DL,Reserva,IR,15,Sin snaps,0.0
+HOU,Solomon Byrd,DL,Reserva,IR,15,Sin snaps,0.0
+HOU,British Brooks,RB,Reserva,IR,15,Sin snaps,0.0
+HOU,Jayden Higgins,WR,Reserva,IR,15,Sin snaps,0.0
+HOU,Graham Mertz,QB,Reserva,IR,15,Sin snaps,0.0
+HOU,K.C. Ossai,LB,Reserva,IR,15,Sin snaps,0.0
+HOU,Sam Hagen,OL,Reserva,IR,15,Sin snaps,0.0
+IND,Daniel Jones,QB,Baja,Se va a ATL,14,Alta,1.56
+IND,Quenton Nelson,OL,Baja,Se va a SEA,8,Alta,0.98
+IND,Sauce Gardner,DB,Reserva,IR,15,Alta,0.92
+IND,Akeem Davis-Gaither,LB,Reserva,IR,15,Alta,0.83
+IND,DeForest Buckner,DL,Baja,Se va a SF,9,Alta,0.74
+IND,Josh Downs,WR,Baja,Se va a KC,10,Alta,0.67
+IND,Keenan Allen,WR,Baja,Se va a SF,10,Media,0.6
+IND,Alec Pierce,WR,Reserva,IR,15,Media,0.45
+IND,Jaylon Carlies,LB,Reserva,IR,15,Media,0.44
+IND,Mo Alie-Cox,TE,Reserva,IR,15,Media,0.36
+IND,Will Mallory,TE,Reserva,IR,15,Media,0.32
+IND,Kevin Givens,DL,Alta,Llega desde SF,9,Baja,0.26
+IND,Caden Curry,DL,Reserva,IR,15,Baja,0.23
+IND,Coleman Owen,WR,Baja,Se va a GB,6,Baja,0.07
+IND,Jacob Bobenmoyer,LS,Alta,Llega desde JAX,10,Sin snaps,0.0
+IND,Jacob Bobenmoyer,LS,Baja,Se va a SEA,13,Sin snaps,0.0
+IND,D.J. Montgomery,WR,Reserva,IR,15,Sin snaps,0.0
+IND,Carson Towt,TE,Reserva,IR,15,Sin snaps,0.0
+IND,Reuben Lowery,DB,Retirado,Retirado,15,Sin snaps,0.0
+JAX,Jessie Bates,DB,Alta,Llega desde ATL,11,Alta,0.93
+JAX,Anton Harrison,OL,Reserva,IR,15,Alta,0.92
+JAX,Eric Murray,DB,Reserva,IR,15,Alta,0.77
+JAX,Jarrian Jones,DB,Reserva,IR,15,Alta,0.76
+JAX,Walker Little,OL,Reserva,IR,15,Alta,0.69
+JAX,Jordan Davis,DL,Alta,Llega desde PHI,11,Media,0.51
+JAX,DaVon Hamilton,DL,Reserva,IR,15,Media,0.42
+JAX,Davon Godchaux,DL,Alta,Llega desde NO,10,Media,0.32
+JAX,J.K. Dobbins,RB,Alta,Llega desde DEN,14,Baja,0.3
+JAX,Matt Dickerson,DL,Reserva,IR,15,Baja,0.3
+JAX,Christian Braswell,DB,Baja,Se va a NO,15,Baja,0.14
+JAX,Jacob Bobenmoyer,LS,Baja,Se va a IND,10,Sin snaps,0.0
+JAX,Sam Mustipher,OL,Reserva,IR,15,Sin snaps,0.0
+JAX,BJ Green II,DL,Reserva,IR,15,Sin snaps,0.0
+JAX,Jared Bartlett,LB,Reserva,IR,15,Sin snaps,0.0
+JAX,Zach Durfee,DL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+JAX,Parker Hughes,LB,Reserva,IR,15,Sin snaps,0.0
+JAX,Garrett DiGiorgio,OL,Reserva,IR,15,Sin snaps,0.0
+JAX,Trystan Colon,OL,Retirado,Retirado,15,Sin snaps,0.0
+JAX,Dane Jackson,DB,Retirado,Retirado,15,Sin snaps,0.0
+JAX,Alex Bullock,WR,Retirado,Retirado,15,Sin snaps,0.0
+JAX,Jordan White,OL,Retirado,Retirado,15,Sin snaps,0.0
+KC,Josh Downs,WR,Alta,Llega desde IND,10,Alta,0.67
+KC,Tyquan Thornton,WR,Reserva,IR,15,Alta,0.62
+KC,Jalen Royals,WR,Reserva,IR,15,Media,0.39
+KC,Fred Johnson,OL,Alta,Llega desde PHI,12,Baja,0.24
+KC,Jared Wiley,TE,Reserva,IR,15,Baja,0.05
+KC,Brashard Smith,RB,Reserva,IR,15,Baja,0.05
+KC,Nikko Remigio,WR,Baja,Se va a HOU,10,Baja,0.02
+KC,Ben VanSumeren,RB,Reserva,IR,15,Baja,0.01
+KC,Chris Oladokun,QB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+KC,Matt Waletzko,OL,Reserva,IR,15,Sin snaps,0.0
+KC,Melvin Smith Jr.,DB,Reserva,IR,15,Sin snaps,0.0
+KC,Josh Simmons,OL,Reserva,IR,15,Sin snaps,0.0
+KC,Jimmy Holiday,WR,Reserva,IR,15,Sin snaps,0.0
+KC,Ethan Downs,LB,Reserva,IR,15,Sin snaps,0.0
+KC,Jeff Caldwell,WR,Reserva,IR,15,Sin snaps,0.0
+KC,John Michael Gyllenborg,TE,Reserva,IR,15,Sin snaps,0.0
+LA,Warren McClendon Jr.,OL,Reserva,IR,15,Alta,1.0
+LA,Jaylen Watson,DB,Reserva,IR,15,Alta,0.92
+LA,Puka Nacua,WR,Reserva,IR,15,Alta,0.91
+LA,Davante Adams,WR,Reserva,IR,15,Alta,0.78
+LA,Bill Murray,OL,Reserva,IR,15,Alta,0.68
+LA,Davis Allen,TE,Reserva,IR,15,Media,0.47
+LA,Terrance Ferguson,TE,Reserva,IR,15,Media,0.43
+LA,Poona Ford,DL,Reserva,IR,15,Media,0.39
+LA,Jordan Whittington,WR,Reserva,IR,15,Baja,0.23
+LA,Dylan McMahon,OL,Reserva,IR,15,Baja,0.08
+LA,Maximus Pulley,DB,Alta,Llega desde PHI,4,Baja,0.02
+LA,Jack Stoll,TE,Alta,Llega desde SF,13,Baja,0.01
+LA,Bryce Baringer,P,Alta,Llega desde NE,14,Sin snaps,0.0
+LA,David Long,DB,Alta,Llega desde NO,15,Sin snaps,0.0
+LA,Zech McPhearson,DB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+LA,Jake McQuaide,LS,Baja,Sale de la plantilla (corte o liberación),11,Sin snaps,0.0
+LA,Blake Grupe,K,Reserva,IR,15,Sin snaps,0.0
+LA,Ethan Evans,P,Reserva,IR,15,Sin snaps,0.0
+LA,Matthew Caldwell,QB,Reserva,IR,15,Sin snaps,0.0
+LA,Dean Connors,RB,Reserva,IR,15,Sin snaps,0.0
+LA,Eddie Walls III,LB,Reserva,IR,15,Sin snaps,0.0
+LA,Daniel Rickert,LB,Reserva,IR,15,Sin snaps,0.0
+LAC,Rashawn Slater,OL,Reserva,IR,15,Alta,1.16
+LAC,Trevor Penning,OL,Reserva,IR,15,Alta,0.68
+LAC,Deane Leonard,DB,Reserva,IR,15,Media,0.39
+LAC,Marquez Valdes-Scantling,WR,Baja,Se va a DAL,13,Media,0.36
+LAC,Avery Smith,DB,Alta,Llega desde SEA,12,Baja,0.27
+LAC,Alec Ingold,RB,Reserva,IR,15,Baja,0.21
+LAC,Brenen Thompson,WR,Reserva,IR,15,Baja,0.19
+LAC,Denzel Perryman,LB,Reserva,IR,15,Baja,0.17
+LAC,Rodney Shelley,DB,Reserva,IR,15,Baja,0.13
+LAC,Branson Taylor,OL,Reserva,IR,15,Baja,0.12
+LAC,Gregory Desrosiers,RB,Alta,Llega desde NYG,15,Baja,0.07
+LAC,Sincere Brown,WR,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+LAC,Tyler Biadasz,OL,Reserva,IR,15,Sin snaps,0.0
+LAC,Trey Lance,QB,Reserva,IR,15,Sin snaps,0.0
+LAC,Isaiah World,OL,Reserva,Reserva (otra),15,Sin snaps,0.0
+LV,Kirk Cousins,QB,Baja,Se va a MIN,10,Alta,1.57
+LV,Jackson Powers-Johnson,OL,Reserva,IR,15,Alta,0.98
+LV,Jonah Laulu,DL,Baja,Se va a TEN,8,Media,0.34
+LV,Cody White,WR,Baja,Se va a MIN,13,Baja,0.29
+LV,Tim Keenan III,DL,Reserva,IR,15,Baja,0.29
+LV,Chris Williams,DL,Alta,Llega desde CLE,11,Baja,0.28
+LV,Chase Roberts,WR,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+LV,Chigozie Anusiem,DB,Reserva,IR,15,Sin snaps,0.0
+LV,Brennan Jackson,LB,Reserva,IR,15,Sin snaps,0.0
+LV,Justin Pickett,OL,Reserva,IR,15,Sin snaps,0.0
+LV,Keyron Crawford,LB,Reserva,IR,15,Sin snaps,0.0
+LV,Joshua Miles,OL,Retirado,Retirado,15,Sin snaps,0.0
+MIA,Chris Johnson,DB,Reserva,IR,15,Alta,1.07
+MIA,Malik Washington,WR,Reserva,IR,15,Alta,0.8
+MIA,Zach Sieler,DL,Reserva,IR,15,Alta,0.76
+MIA,Chukwuebuka Godrick,OL,Reserva,IR,15,Alta,0.71
+MIA,Christian Haynes,OL,Alta,Llega desde SEA,10,Alta,0.6
+MIA,Jordan Phillips,DL,Reserva,IR,15,Media,0.59
+MIA,Zeek Biggers,DL,Reserva,IR,15,Media,0.55
+MIA,De'Von Achane,RB,Reserva,IR,15,Media,0.53
+MIA,Jared Wayne,WR,Alta,Llega desde HOU,7,Media,0.34
+MIA,Mazi Smith,DL,Baja,Se va a GB,13,Baja,0.28
+MIA,Clelin Ferrell,DL,Baja,Sale de la plantilla (corte o liberación),4,Baja,0.27
+MIA,Rodney McGraw,DL,Reserva,IR,15,Baja,0.21
+MIA,Kaytron Allen,RB,Alta,Llega desde WAS,7,Baja,0.19
+MIA,Jamree Kromah,DL,Alta,Llega desde CHI,9,Baja,0.16
+MIA,Ryan Miller,WR,Baja,Se va a NE,8,Baja,0.16
+MIA,Jamree Kromah,DL,Baja,Se va a CHI,15,Baja,0.16
+MIA,Seydou Traore,TE,Reserva,IR,15,Baja,0.09
+MIA,Daniel Carlson,K,Alta,Llega desde NO,11,Sin snaps,0.0
+MIA,Carter Warren,OL,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+MIA,Riley Patterson,K,Baja,Se va a BAL,10,Sin snaps,0.0
+MIA,Bradley Pinion,P,Reserva,IR,15,Sin snaps,0.0
+MIA,Ronnie Harrison,LB,Reserva,IR,15,Sin snaps,0.0
+MIA,Cole Turner,TE,Reserva,IR,15,Sin snaps,0.0
+MIA,Rene Konga,DL,Reserva,IR,15,Sin snaps,0.0
+MIA,Trey Moore,LB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+MIA,Le'Veon Moss,RB,Retirado,Retirado,15,Sin snaps,0.0
+MIN,Kirk Cousins,QB,Alta,Llega desde LV,10,Alta,1.57
+MIN,J.J. McCarthy,QB,Baja,Se va a NYG,4,Alta,1.26
+MIN,Donovan Jackson,OL,Reserva,IR,15,Alta,0.77
+MIN,Andrew Van Ginkel,LB,Reserva,IR,15,Alta,0.68
+MIN,Josh Oliver,TE,Reserva,IR,15,Media,0.53
+MIN,Cody White,WR,Alta,Llega desde LV,13,Baja,0.29
+MIN,Gavin Bartholomew,TE,Reserva,IR,15,Baja,0.25
+MIN,Jihad Ward,LB,Alta,Llega desde NYG,14,Baja,0.19
+MIN,Odell Beckham Jr.,WR,Alta,Llega desde NYG,9,Baja,0.09
+MIN,Demond Claiborne,RB,Reserva,IR,15,Baja,0.06
+MIN,Bo Richter,LB,Reserva,IR,15,Baja,0.05
+MIN,Dillon Bell,WR,Baja,Se va a CLE,13,Baja,0.03
+MIN,Jacob Roberts,LB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+MIN,Tavierre Thomas,DB,Baja,Se va a NYG,11,Sin snaps,0.0
+MIN,Jamal Adams,LB,Reserva,IR,15,Sin snaps,0.0
+MIN,Nick Samac,OL,Reserva,IR,15,Sin snaps,0.0
+MIN,Tyler Batty,LB,Reserva,IR,15,Sin snaps,0.0
+MIN,Adam Thielen,WR,Retirado,Retirado,15,Sin snaps,0.0
+MIN,C.J. Ham,RB,Retirado,Retirado,15,Sin snaps,0.0
+NE,A.J. Brown,WR,Reserva,IR,15,Alta,0.68
+NE,Mike Onwenu,OL,Reserva,IR,15,Alta,0.64
+NE,Christian Barmore,DL,Baja,Se va a HOU,15,Media,0.48
+NE,Caleb Lomu,OL,Reserva,Reserva,15,Media,0.33
+NE,TreVeyon Henderson,RB,Reserva,IR · designado para volver,15,Media,0.31
+NE,K.J. Britt,LB,Baja,Se va a DET,9,Baja,0.27
+NE,Quintayvious Hutchins,LB,Reserva,IR,15,Baja,0.21
+NE,Ryan Miller,WR,Alta,Llega desde MIA,8,Baja,0.16
+NE,Bryce Baringer,P,Baja,Se va a LA,14,Sin snaps,0.0
+NE,Harold Landry III,LB,Reserva,PUP,15,Sin snaps,0.0
+NE,Julian Hill,TE,Reserva,IR,15,Sin snaps,0.0
+NE,Khalil Jacobs,LB,Reserva,IR,15,Sin snaps,0.0
+NE,Myles Montgomery,RB,Reserva,IR,15,Sin snaps,0.0
+NO,Audric Estimé,RB,Alta,Llega desde CLE,9,Media,0.38
+NO,Audric Estimé,RB,Baja,Se va a CLE,6,Media,0.38
+NO,Davon Godchaux,DL,Baja,Se va a JAX,10,Media,0.32
+NO,Christen Miller,DL,Reserva,IR,15,Media,0.32
+NO,Kendre Miller,RB,Baja,Se va a DAL,13,Baja,0.28
+NO,CJ Donaldson,RB,Reserva,IR,15,Baja,0.25
+NO,Christian Braswell,DB,Alta,Llega desde JAX,15,Baja,0.14
+NO,Scott Daly,LS,Baja,Se va a CHI,3,Baja,0.01
+NO,Daniel Carlson,K,Baja,Se va a MIA,11,Sin snaps,0.0
+NO,David Long,DB,Baja,Se va a LA,15,Sin snaps,0.0
+NO,Dillon Radunz,OL,Reserva,IR,15,Sin snaps,0.0
+NO,Ty Chandler,RB,Reserva,IR,15,Sin snaps,0.0
+NO,Nick Saldiveri,OL,Reserva,PUP,15,Sin snaps,0.0
+NO,Rejzohn Wright,DB,Reserva,IR,15,Sin snaps,0.0
+NO,Bryan Bresee,DL,Reserva,IR,15,Sin snaps,0.0
+NO,Mason Tipton,WR,Reserva,PUP,15,Sin snaps,0.0
+NO,Moliki Matavao,TE,Reserva,IR,15,Sin snaps,0.0
+NO,Ja'Lynn Polk,WR,Retirado,Retirado,15,Sin snaps,0.0
+NYG,J.J. McCarthy,QB,Alta,Llega desde MIN,4,Alta,1.26
+NYG,Bryan Hudson,OL,Reserva,IR,15,Alta,1.0
+NYG,Greg Newsome II,DB,Reserva,IR,15,Alta,0.92
+NYG,Tremaine Edmunds,LB,Reserva,IR,15,Alta,0.9
+NYG,Jaxson Dart,QB,Reserva,IR,15,Alta,0.9
+NYG,Brian Burns,LB,Reserva,IR,15,Media,0.58
+NYG,Chauncey Golston,DL,Reserva,IR,15,Media,0.52
+NYG,Von Miller,LB,Alta,Llega desde DAL,13,Baja,0.22
+NYG,Jihad Ward,LB,Baja,Se va a MIN,14,Baja,0.19
+NYG,Braxton Berrios,WR,Reserva,IR,15,Baja,0.1
+NYG,Odell Beckham Jr.,WR,Baja,Se va a MIN,9,Baja,0.09
+NYG,Gregory Desrosiers,RB,Baja,Se va a LAC,15,Baja,0.07
+NYG,Tavierre Thomas,DB,Alta,Llega desde MIN,11,Sin snaps,0.0
+NYG,Kendrick Green,OL,Alta,Llega desde CLE,15,Sin snaps,0.0
+NYG,Roy Robertson-Harris,DL,Reserva,IR,15,Sin snaps,0.0
+NYG,Gunner Olszewski,WR,Reserva,IR,15,Sin snaps,0.0
+NYG,Calvin Austin III,WR,Reserva,IR,15,Sin snaps,0.0
+NYG,Jarrick Bernard-Converse,DB,Reserva,IR,15,Sin snaps,0.0
+NYG,Rico Payton,DB,Reserva,IR,15,Sin snaps,0.0
+NYG,Korie Black,DB,Reserva,IR · designado para volver,15,Sin snaps,0.0
+NYG,Thaddeus Dixon,DB,Reserva,IR,15,Sin snaps,0.0
+NYJ,Andre Cisco,DB,Baja,Se va a DET,10,Media,0.4
+NYJ,Braiden McGregor,LB,Reserva,IR,15,Baja,0.24
+NYJ,Arian Smith,WR,Reserva,IR,15,Baja,0.02
+NYJ,Dominic Richardson,RB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+NYJ,Connor Hulstein,TE,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+NYJ,Tre Brown,DB,Baja,Sale de la plantilla (corte o liberación),9,Sin snaps,0.0
+NYJ,Kingsley Jonathan,DL,Reserva,IR,15,Sin snaps,0.0
+NYJ,Blake Freeland,OL,Reserva,IR,15,Sin snaps,0.0
+NYJ,Francisco Mauigoa,LB,Reserva,IR,15,Sin snaps,0.0
+NYJ,Tyler Baron,LB,Reserva,PUP,15,Sin snaps,0.0
+NYJ,Anez Cooper,OL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+NYJ,Chip Trayanum,RB,Reserva,IR,15,Sin snaps,0.0
+PHI,Jalen Hurts,QB,Reserva,IR,15,Alta,1.57
+PHI,Andy Dalton,QB,Baja,Se va a ATL,12,Alta,1.21
+PHI,Cam Jurgens,OL,Baja,Se va a BAL,7,Alta,1.0
+PHI,Dontayvion Wicks,WR,Reserva,IR,15,Alta,0.84
+PHI,Zack Baun,LB,Reserva,IR,15,Alta,0.83
+PHI,Jordan Davis,DL,Baja,Se va a JAX,11,Media,0.51
+PHI,Jalyx Hunt,LB,Reserva,IR,15,Media,0.48
+PHI,Marquise Brown,WR,Baja,Sale de la plantilla (corte o liberación),10,Media,0.45
+PHI,Jonathan Greenard,LB,Reserva,IR,15,Media,0.39
+PHI,Fred Johnson,OL,Baja,Se va a KC,12,Baja,0.24
+PHI,AJ Dillon,RB,Alta,Llega desde CAR,13,Baja,0.12
+PHI,Maximus Pulley,DB,Baja,Se va a LA,4,Baja,0.02
+PHI,Johnny Wilson,WR,Reserva,IR,15,Sin snaps,0.0
+PHI,Andre' Sam,DB,Reserva,IR,15,Sin snaps,0.0
+PHI,Tucker Large,DB,Reserva,Reserva (otra),15,Sin snaps,0.0
+PHI,Joe Tryon,DL,Retirado,Retirado,15,Sin snaps,0.0
+PIT,Mason McCormick,OL,Reserva,IR,15,Alta,0.93
+PIT,Rayshawn Jenkins,DB,Baja,Se va a BAL,12,Media,0.47
+PIT,Derrick Harmon,DL,Reserva,IR,15,Media,0.39
+PIT,DeShon Elliott,DB,Reserva,IR,15,Baja,0.29
+PIT,Sebastian Joseph-Day,DL,Reserva,IR,15,Baja,0.28
+PIT,Ben Skowronek,WR,Reserva,IR,15,Baja,0.17
+PIT,Travis Homer,RB,Reserva,IR,15,Baja,0.03
+PIT,Jack Driscoll,OL,Reserva,IR · designado para volver,15,Sin snaps,0.0
+PIT,Logan Lee,DL,Reserva,IR,15,Sin snaps,0.0
+PIT,Cole Burgess,WR,Reserva,IR,15,Sin snaps,0.0
+PIT,Daequan Hardy,DB,Reserva,IR,15,Sin snaps,0.0
+PIT,Donte Kent,DB,Reserva,PUP,15,Sin snaps,0.0
+SEA,Drew Lock,QB,Reserva,IR,15,Alta,1.56
+SEA,Quenton Nelson,OL,Alta,Llega desde IND,8,Alta,0.98
+SEA,Anthony Bradford,OL,Reserva,IR,15,Alta,0.94
+SEA,Christian Haynes,OL,Baja,Se va a MIA,10,Alta,0.6
+SEA,Jadarian Price,RB,Reserva,IR,15,Media,0.35
+SEA,George Holani,RB,Reserva,IR,15,Media,0.32
+SEA,Avery Smith,DB,Baja,Se va a LAC,12,Baja,0.27
+SEA,Elijah Arroyo,TE,Reserva,IR,15,Baja,0.22
+SEA,Julian Neal,DB,Reserva,IR,15,Baja,0.04
+SEA,Jacob Bobenmoyer,LS,Alta,Llega desde IND,13,Sin snaps,0.0
+SEA,Jake Bobo,WR,Reserva,IR,15,Sin snaps,0.0
+SEA,Chris Stoll,LS,Reserva,IR,15,Sin snaps,0.0
+SEA,Robbie Ouzts,RB,Reserva,IR,15,Sin snaps,0.0
+SEA,Mason Richman,OL,Reserva,IR,15,Sin snaps,0.0
+SEA,Bud Clark,DB,Reserva,IR,15,Sin snaps,0.0
+SF,Colton McKivitz,OL,Reserva,IR,15,Alta,0.93
+SF,DeForest Buckner,DL,Alta,Llega desde IND,9,Alta,0.74
+SF,Keenan Allen,WR,Alta,Llega desde IND,10,Media,0.6
+SF,Malik Mustapha,DB,Reserva,IR,15,Media,0.54
+SF,Gracen Halton,DL,Reserva,IR,15,Media,0.44
+SF,De'Zhaun Stribling,WR,Reserva,IR,15,Media,0.34
+SF,C.J. West,DL,Reserva,IR,15,Media,0.33
+SF,Christian Kirk,WR,Reserva,IR,15,Media,0.32
+SF,Kevin Givens,DL,Baja,Se va a IND,9,Baja,0.26
+SF,Naquan Jones,DL,Baja,Se va a HOU,9,Baja,0.26
+SF,Jake Tonges,TE,Reserva,IR,15,Baja,0.11
+SF,Tatum Bethune,LB,Baja,Se va a TEN,13,Baja,0.09
+SF,Jack Stoll,TE,Baja,Se va a LA,13,Baja,0.01
+SF,Victor Dimukeje,DL,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+SF,Brett Toth,OL,Baja,Sale de la plantilla (corte o liberación),7,Sin snaps,0.0
+SF,Darrick Forrest,DB,Reserva,IR,15,Sin snaps,0.0
+SF,Sam Okuayinonu,DL,Reserva,IR,15,Sin snaps,0.0
+SF,Nick Zakelj,OL,Reserva,IR,15,Sin snaps,0.0
+SF,Andrew Farmer II,LB,Reserva,IR,15,Sin snaps,0.0
+SF,Isaac Guerendo,RB,Reserva,PUP,15,Sin snaps,0.0
+SF,Ricky Pearsall,WR,Reserva,IR,15,Sin snaps,0.0
+SF,Nick Martin,LB,Reserva,IR,15,Sin snaps,0.0
+SF,Alfred Collins,DL,Reserva,IR,15,Sin snaps,0.0
+SF,Mikail Kamara,DL,Reserva,IR,15,Sin snaps,0.0
+TB,Benjamin Morrison,DB,Reserva,IR,15,Alta,0.6
+TB,Kenny Gainwell,RB,Reserva,IR,15,Media,0.35
+TEN,Jackson Slater,OL,Reserva,IR · designado para volver,15,Alta,0.98
+TEN,Amani Hooker,DB,Baja,Se va a BUF,10,Alta,0.93
+TEN,Jeffery Simmons,DL,Baja,Se va a CHI,8,Alta,0.9
+TEN,Corey Thornton,DB,Alta,Llega desde CAR,13,Alta,0.83
+TEN,Wan'Dale Robinson,WR,Reserva,IR,15,Alta,0.69
+TEN,Chimere Dike,WR,Reserva,IR,15,Media,0.42
+TEN,James Williams,LB,Reserva,IR · designado para volver,15,Media,0.38
+TEN,Tyjae Spears,RB,Reserva,IR,15,Media,0.37
+TEN,Jonah Laulu,DL,Alta,Llega desde LV,8,Media,0.34
+TEN,Tatum Bethune,LB,Alta,Llega desde SF,13,Baja,0.09
+TEN,Owen Pappoe,LB,Baja,Se va a DET,10,Sin snaps,0.0
+TEN,Tommy Townsend,P,Reserva,IR · designado para volver,15,Sin snaps,0.0
+TEN,Kendell Brooks,DB,Reserva,IR,15,Sin snaps,0.0
+TEN,Jaylen Harrell,LB,Reserva,IR,15,Sin snaps,0.0
+TEN,Jaren Kanak,TE,Reserva,IR,15,Sin snaps,0.0
+WAS,Daron Payne,DL,Reserva,IR,15,Alta,0.74
+WAS,Terry McLaurin,WR,Reserva,IR,15,Alta,0.63
+WAS,Javon Kinlaw,DL,Reserva,IR,15,Alta,0.6
+WAS,Isaac Yiadom,DB,Baja,Se va a CHI,14,Media,0.57
+WAS,Dyami Brown,WR,Reserva,IR,15,Media,0.44
+WAS,Leo Chenal,LB,Reserva,IR,15,Media,0.44
+WAS,Kaytron Allen,RB,Baja,Se va a MIA,7,Baja,0.19
+WAS,Jeremy McNichols,RB,Reserva,IR,15,Baja,0.18
+WAS,Javontae Jean-Baptiste,LB,Reserva,IR,15,Baja,0.18
+WAS,Drake Jackson,LB,Baja,Se va a ATL,5,Baja,0.17
+WAS,Jaylin Lane,WR,Reserva,IR,15,Baja,0.13
+WAS,Luke McCaffrey,WR,Reserva,IR,15,Baja,0.12
+WAS,Ale Kaho,LB,Reserva,IR,15,Baja,0.02
+WAS,Darren Hall,DB,Alta,Llega desde ATL,5,Baja,0.01
+WAS,Malik Spencer,DB,Baja,Sale de la plantilla (corte o liberación),2,Sin snaps,0.0
+WAS,Laremy Tunsil,OL,Reserva,IR,15,Sin snaps,0.0
+WAS,Nick Bellore,LB,Retirado,Retirado,15,Sin snaps,0.0
+WAS,Ahkello Witherspoon,DB,Retirado,Retirado,15,Sin snaps,0.0
