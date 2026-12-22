@@ -215,14 +215,14 @@ KC,3,MIA,Fuera,V 24-10,Patrick Mahomes,0.286,0.42,Kristian Fulton,0.35
 KC,4,LV,Fuera,V 30-27,Patrick Mahomes,0.194,0.79,Kingsley Suamataia,0.39
 KC,6,LAC,Casa,V 22-6,Patrick Mahomes,0.394,0.5,Tyquan Thornton,0.46
 KC,7,SEA,Fuera,D 3-20,Patrick Mahomes,-0.223,0.5,Tyquan Thornton,0.5
-KC,8,DEN,Fuera,D 24-28,Patrick Mahomes,0.085,2.31,"L'Jarius Sneed, Joshua Ezeudu, Tyquan Thornton, Kingsley Suamataia",0.55
-KC,9,NYJ,Casa,V 35-12,Patrick Mahomes,0.403,1.06,"L'Jarius Sneed, Tyquan Thornton",0.59
-KC,10,ATL,Fuera,V 35-13,Patrick Mahomes,0.397,1.06,"L'Jarius Sneed, Tyquan Thornton",0.65
-KC,11,ARI,Casa,V 34-7,Patrick Mahomes,0.317,1.06,"L'Jarius Sneed, Tyquan Thornton",0.71
-KC,12,BUF,Fuera,D 10-13,Patrick Mahomes,0.012,1.06,"L'Jarius Sneed, Tyquan Thornton",0.77
-KC,13,LA,Fuera,V 17-10,Patrick Mahomes,0.094,1.37,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.84
-KC,14,CIN,Fuera,D 20-30,Patrick Mahomes,0.015,1.37,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.92
-KC,15,NE,Casa,D 20-23,Patrick Mahomes,0.106,5.0,"Travis Kelce, Chris Jones, Drue Tranquill, L'Jarius Sneed, Alohi Gilman, Kristian Fulton",1.0
+KC,8,DEN,Fuera,D 24-28,Patrick Mahomes,0.085,2.29,"L'Jarius Sneed, Joshua Ezeudu, Tyquan Thornton, Kingsley Suamataia",0.55
+KC,9,NYJ,Casa,V 35-12,Patrick Mahomes,0.403,1.01,"L'Jarius Sneed, Tyquan Thornton",0.59
+KC,10,ATL,Fuera,V 35-13,Patrick Mahomes,0.397,1.01,"L'Jarius Sneed, Tyquan Thornton",0.65
+KC,11,ARI,Casa,V 34-7,Patrick Mahomes,0.317,1.01,"L'Jarius Sneed, Tyquan Thornton",0.71
+KC,12,BUF,Fuera,D 10-13,Patrick Mahomes,0.012,1.01,"L'Jarius Sneed, Tyquan Thornton",0.77
+KC,13,LA,Fuera,V 17-10,Patrick Mahomes,0.094,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.84
+KC,14,CIN,Fuera,D 20-30,Patrick Mahomes,0.015,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.92
+KC,15,NE,Casa,D 20-23,Patrick Mahomes,0.106,1.59,"Kristian Fulton, Tyquan Thornton, Jaden Hicks, Jalen Royals",1.0
 LA,1,SF,Neutral,D 7-27,Matthew Stafford,-0.25,0.0,,0.3
 LA,2,NYG,Casa,V 28-6,Matthew Stafford,0.52,0.43,Myles Garrett,0.32
 LA,3,DEN,Fuera,D 26-30,Matthew Stafford,-0.041,0.43,Myles Garrett,0.35
@@ -297,16 +297,16 @@ NE,1,SEA,Fuera,D 10-13,Drake Maye,-0.087,0.0,,0.3
 NE,2,PIT,Casa,V 20-3,Drake Maye,0.343,0.0,,0.32
 NE,3,JAX,Fuera,D 6-35,Drake Maye,-0.22,0.51,Mike Onwenu,0.35
 NE,4,BUF,Fuera,V 29-26,Drake Maye,0.077,1.38,"Greg Van Roten, Mike Onwenu, Walter Rouse",0.39
-NE,5,LV,Casa,V 45-17,Drake Maye,0.162,1.99,"Greg Van Roten, Mack Hollins, Mike Onwenu, Walter Rouse",0.42
-NE,6,NYJ,Casa,V 26-19,Drake Maye,0.158,1.54,"Greg Van Roten, Mack Hollins, Mike Onwenu",0.46
-NE,7,CHI,Fuera,D 24-30,Drake Maye,-0.254,3.0,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.5
-NE,8,MIA,Fuera,V 24-19,Drake Maye,0.416,3.0,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.55
-NE,9,GB,Casa,D 27-45,Drake Maye,-0.511,2.13,"Greg Van Roten, Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs",0.59
-NE,10,DET,Neutral,D 10-35,Drake Maye,-0.606,1.96,"Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs, TreVeyon Henderson",0.65
-NE,12,LAC,Fuera,V 35-10,Tommy DeVito,0.333,2.19,"Greg Van Roten, A.J. Brown, Mike Onwenu, Romeo Doubs, TreVeyon Henderson",0.77
+NE,5,LV,Casa,V 45-17,Drake Maye,0.162,2.0,"Greg Van Roten, Mack Hollins, Mike Onwenu, Walter Rouse",0.42
+NE,6,NYJ,Casa,V 26-19,Drake Maye,0.158,1.56,"Greg Van Roten, Mack Hollins, Mike Onwenu",0.46
+NE,7,CHI,Fuera,D 24-30,Drake Maye,-0.254,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.5
+NE,8,MIA,Fuera,V 24-19,Drake Maye,0.416,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.55
+NE,9,GB,Casa,D 27-45,Drake Maye,-0.511,2.14,"Greg Van Roten, Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs",0.59
+NE,10,DET,Neutral,D 10-35,Drake Maye,-0.606,1.97,"Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs, TreVeyon Henderson",0.65
+NE,12,LAC,Fuera,V 35-10,Tommy DeVito,0.333,2.2,"Greg Van Roten, A.J. Brown, Mike Onwenu, Romeo Doubs, TreVeyon Henderson",0.77
 NE,13,BUF,Casa,V 26-24,Tommy DeVito,-0.019,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.84
 NE,14,MIN,Casa,D 9-10,Tommy DeVito,-0.127,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.92
-NE,15,KC,Fuera,V 23-20,Tommy DeVito,-0.106,5.0,"Morgan Moses, Hunter Henry, Kevin Byard, Mack Hollins, Matt Pryor, Robert Spillane",1.0
+NE,15,KC,Fuera,V 23-20,Tommy DeVito,-0.106,2.4,"A.J. Brown, Mike Onwenu, Charles Woods, Walter Rouse, TreVeyon Henderson, Caleb Lomu",1.0
 NO,1,DET,Fuera,D 30-31,Tyler Shough,-0.257,0.0,,0.3
 NO,2,BAL,Fuera,V 24-17,Tyler Shough,0.079,0.0,,0.32
 NO,3,LV,Casa,D 27-35,Tyler Shough,-0.144,0.92,Kelvin Banks Jr.,0.35
