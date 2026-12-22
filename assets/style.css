@@ -62,7 +62,7 @@ section.tab.active { display: block; }
 .card h2 { font-size: 15px; margin: 0 0 4px; }
 .card .hint { color: var(--text-secondary); font-size: 12px; margin: 0 0 12px; }
 .grid2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; }
-@media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .grid2 { grid-template-columns: minmax(0,1fr); } }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); font-weight: 600; }
@@ -146,3 +146,17 @@ footer { max-width: 1200px; margin: 8px auto 40px; padding: 0 16px; color: var(-
 th, td { white-space: nowrap; }
 td.muted, td.small, td.wrap { white-space: normal; min-width: 160px; }
 @media (prefers-color-scheme: dark) { .chip, .teamhead .big { box-shadow: 0 0 0 1px rgba(200,200,200,.55); } }
+
+/* Playoffs */
+td.heat { position: relative; }
+td.heat .fillh { position: absolute; inset: 1px; background: var(--accent); border-radius: 4px; }
+td.heat .valh { position: relative; }
+h3.conf { font-size: 13px; margin: 0 0 8px; }
+.match { border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; margin-bottom: 8px; }
+.match .row { display: flex; justify-content: space-between; padding: 3px 0; }
+table.dec { margin-top: 8px; }
+table.dec td, table.dec th { padding: 5px 4px; white-space: nowrap; min-width: 0; }
+@media (max-width: 480px) {
+  main { padding: 10px; } .card { padding: 12px; }
+  .games { grid-template-columns: minmax(0, 1fr); }
+}

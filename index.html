@@ -18,6 +18,7 @@
     <nav class="tabs" id="tabs">
       <a href="#liga" data-tab="liga">Liga</a>
       <a href="#clasificacion" data-tab="clasificacion">Clasificación</a>
+      <a href="#playoffs" data-tab="playoffs">Playoffs</a>
       <a href="#jornada" data-tab="jornada">Jornada</a>
       <a href="#revision" data-tab="revision">Revisión</a>
       <a href="#comparador" data-tab="comparador">Comparador</a>
@@ -31,13 +32,13 @@
   <section class="tab" id="tab-liga">
     <div class="card">
       <h2 id="liga-title">Power Ranking</h2>
-      <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). Pulsa un equipo para ver su ficha.</p>
+      <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). «Mov.» compara con el ranking publicado la jornada anterior. Pulsa un equipo para ver su ficha.</p>
       <div id="liga-pend"></div>
       <div class="tablewrap"><table id="rank-table"></table></div>
     </div>
     <div class="card">
       <h2>Evolución del Power Rating</h2>
-      <p class="hint">Elige hasta 6 equipos. Por defecto, el top 5 actual.</p>
+      <p class="hint">Elige hasta 6 equipos. Por defecto, el top 5 actual. Las semanas pasadas están recalculadas con el modelo actual, así que pueden diferir del ranking que se publicó entonces.</p>
       <div class="controls" id="evo-pills"></div>
       <div class="chart-box tall"><canvas id="evo-chart" role="img" aria-label="Evolución semanal del power rating de los equipos seleccionados"></canvas></div>
     </div>
@@ -45,6 +46,27 @@
 
   <section class="tab" id="tab-clasificacion">
     <div id="standings"></div>
+  </section>
+
+  <section class="tab" id="tab-playoffs">
+    <div class="card">
+      <h2>Hasta dónde llega cada equipo</h2>
+      <p class="hint" id="po-hint"></p>
+      <div class="tablewrap"><table id="po-table"></table></div>
+      <p class="hint" style="margin:10px 0 0">Proyección, no un hecho. Supone que el power rating y las bajas de hoy se mantienen, y no tiene en cuenta el descanso extra del seed 1 ni que un equipo reserve titulares. <span id="po-src"></span></p>
+    </div>
+    <div class="card">
+      <h2>El cuadro si la temporada acabara hoy</h2>
+      <p class="hint">Probabilidad de victoria del modelo en cada cruce de wild card, en casa del mejor seed. El seed 1 descansa.</p>
+      <div class="grid2" id="po-bracket"></div>
+    </div>
+    <div class="card">
+      <h2>Partidos decisivos</h2>
+      <p class="hint">Cómo cambian las opciones de cada equipo según gane o pierda, de más a menos en juego. Solo se muestran cambios de al menos 1 punto; «También afecta a» recoge a otros equipos con un cambio de 3 puntos o más.</p>
+      <div class="controls"><label class="small muted" for="dec-week">Semana</label><select id="dec-week"></select></div>
+      <div class="games" id="dec-games"></div>
+      <p class="hint" id="dec-none" style="margin:12px 0 0"></p>
+    </div>
   </section>
 
   <section class="tab" id="tab-jornada">
@@ -85,12 +107,12 @@
     </div>
     <div class="grid2">
       <div class="card"><h2>Evolución del PR</h2><div class="chart-box"><canvas id="team-chart" role="img" aria-label="Evolución semanal del power rating del equipo"></canvas></div></div>
-      <div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div id="team-cal"></div></div>
+      <div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div class="tablewrap" id="team-cal"></div></div>
     </div>
     <div class="card"><h2>Partidos</h2><p class="hint">EPA neto por jugada del partido, QB titular y ausencias relevantes.</p><div class="tablewrap" id="team-games"></div></div>
     <div class="grid2">
-      <div class="card"><h2>Depth chart</h2><div id="team-depth"></div></div>
-      <div class="card"><h2>Lesiones</h2><div id="team-inj"></div></div>
+      <div class="card"><h2>Depth chart</h2><div class="tablewrap" id="team-depth"></div></div>
+      <div class="card"><h2>Lesiones</h2><div class="tablewrap" id="team-inj"></div></div>
     </div>
     <div class="grid2">
       <div class="card"><h2>Oportunidades (últimas 5 semanas)</h2><div class="tablewrap" id="team-opp"></div></div>

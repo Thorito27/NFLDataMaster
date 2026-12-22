@@ -4,7 +4,7 @@
 
   const FILES = ["ranking", "pr_historico", "jornada", "jornada_detalle", "clasificacion", "calendario",
     "comparador", "unidades", "partidos", "depth_chart", "lesiones", "oportunidades", "movimientos",
-    "noticias", "revision", "revision_resumen", "equipos"];
+    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros"];
   const D = {};
   const charts = {};
   const TIERS = ["Élite", "Contender", "Sólido", "Mediocre", "Malo", "Fondo"];
@@ -26,6 +26,22 @@
     if (Math.abs(v) < 0.05) return "Pick";
     return v > 0 ? `${local} -${num(Math.abs(v))}` : `${visit} -${num(Math.abs(v))}`;
   };
+  // probabilidad simulada: solo se dice 100% o 0% si está decidido; si no, >99% y <1%
+  const pct = (v) => {
+    if (v === null || v === undefined || v === "" || isNaN(v)) return "—";
+    if (v > 99) return ">99%";
+    if (v > 0 && v < 1) return "<1%";
+    return `${num(v, 0)}%`;
+  };
+  const clinch = (t) => ((META.clasificados || {}).equipos || {})[t];   // "división" | "playoffs" | "seed 1"
+  const pctPO = (t, v) => clinch(t) ? `<b title="Clasificado">✓</b>` : pct(v);
+  const pctDiv = (t, v) => clinch(t) === "división" || clinch(t) === "seed 1" ? `<b title="División ganada">✓</b>` : pct(v);
+  const phi = (z) => {   // normal acumulada (Abramowitz-Stegun)
+    const k = 1 / (1 + 0.2316419 * Math.abs(z));
+    const p = 0.3989423 * Math.exp(-z * z / 2) * k * (0.3193815 + k * (-0.3565638 + k * (1.781478 + k * (-1.821256 + k * 1.330274))));
+    return z > 0 ? 1 - p : p;
+  };
+  const HFA = 1.8, SD = 13.5;
   const SLOTS = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6", "--s7", "--s8"];
   const form = (s) => `<span class="form">${String(s || "").split("").map((c) => `<b class="${c}">${c}</b>`).join("")}</span>`;
   const fmtDate = (iso) => {
@@ -144,14 +160,74 @@
         h += `<div class="tablewrap"><table><thead><tr><th>${esc(dv)}</th><th>Récord</th><th>Div</th><th class="num">Dif</th><th>Playoffs</th><th class="num">División</th><th class="num">Seed 1</th><th class="num">V proy.</th></tr></thead><tbody>`;
         dr.forEach((r) => {
           h += `<tr class="click" data-team="${esc(r.team)}"><td>${teamTag(r.team)}${r.seed_actual ? ` <span class="muted small">(${r.seed_actual})</span>` : ""}</td><td>${esc(r.record)}</td><td>${esc(r.div_record)}</td><td class="num">${sgn(r.dif, 0)}</td>
-            <td><span class="pbar"><span style="width:${r.p_playoffs}%"></span></span>${num(r.p_playoffs, 0)}%</td><td class="num">${num(r.p_division, 0)}%</td><td class="num">${num(r.p_seed1, 0)}%</td><td class="num">${num(r.victorias_proy, 1)}</td></tr>`;
+            <td><span class="pbar"><span style="width:${r.p_playoffs}%"></span></span>${pctPO(r.team, r.p_playoffs)}</td><td class="num">${pctDiv(r.team, r.p_division)}</td><td class="num">${pct(r.p_seed1)}</td><td class="num">${num(r.victorias_proy, 1)}</td></tr>`;
         });
         h += `</tbody></table></div><div style="height:10px"></div>`;
       });
-      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con el power rating y los criterios de desempate de la NFL. Es una proyección, no un hecho.</p></div>`;
+      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con el power rating y los criterios de desempate de la NFL. ✓ = ya conseguido. Es una proyección, no un hecho.</p></div>`;
     });
     $("#standings").innerHTML = out;
     $("#standings").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#equipo/${tr.dataset.team}`; }));
+  }
+
+  // ---------- Playoffs ----------
+  const PO = [["p_playoffs", "Playoffs"], ["p_division", "División"], ["p_seed1", "Seed 1"], ["p_ronda_div", "Divisional"],
+    ["p_final_conf", "Final conf."], ["p_super_bowl", "Super Bowl"], ["p_campeon", "Campeón"]];
+  function renderPlayoffs() {
+    const P = D.playoffs.filter((r) => r.p_playoffs > 0).sort((a, b) => b.p_campeon - a.p_campeon || b.p_playoffs - a.p_playoffs);
+    const n = P[0] ? P[0].simulaciones : 0;
+    $("#po-hint").textContent = `Probabilidad de alcanzar cada ronda en ${Number(n).toLocaleString("es-ES", { useGrouping: "always" })} simulaciones del resto de la temporada y del cuadro completo. El seed 1 pasa directo a la ronda divisional.`;
+    const cl = META.clasificados;
+    $("#po-src").innerHTML = cl ? `✓ = ya conseguido, según <a href="${esc(cl.url)}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(cl.fuente)}</a>.` : "";
+    const cell = (r, k) => {
+      const v = r[k], txt = k === "p_playoffs" ? pctPO(r.team, v) : k === "p_division" ? pctDiv(r.team, v) : k !== "p_seed1" && v === 0 ? "<1%" : pct(v);
+      return `<td class="num heat"><span class="fillh" style="opacity:${(Math.min(v, 100) / 100 * 0.42).toFixed(3)}"></span><span class="valh">${v === 0 ? `<span class="muted">${txt}</span>` : txt}</span></td>`;
+    };
+    $("#po-table").innerHTML = `<thead><tr><th>Equipo</th><th>Récord</th><th class="num">Seed hoy</th>${PO.map(([, l]) => `<th class="num">${l}</th>`).join("")}</tr></thead><tbody>` +
+      P.map((r) => `<tr class="click" data-team="${esc(r.team)}"><td>${teamTag(r.team)} <span class="muted small">${esc(r.conferencia)}</span></td><td>${esc(r.record)}</td><td class="num">${r.seed_actual || "—"}</td>${PO.map(([k]) => cell(r, k)).join("")}</tr>`).join("") + "</tbody>";
+    $("#po-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#equipo/${tr.dataset.team}`; }));
+
+    const PR = {}; D.ranking.forEach((r) => { PR[r.team] = r.pr; });
+    $("#po-bracket").innerHTML = ["AFC", "NFC"].map((c) => {
+      const s = {}; D.clasificacion.filter((r) => r.conferencia === c && r.seed_actual).forEach((r) => { s[r.seed_actual] = r.team; });
+      const rows = [[2, 7], [3, 6], [4, 5]].map(([h, a]) => {
+        const p = 100 * phi((PR[s[h]] - PR[s[a]] + HFA) / SD);
+        const side = (k, v) => `<div class="row"><span><span class="muted">${k}</span> ${teamTag(s[k])}</span><span>${v >= 50 ? `<b>${num(v, 0)}%</b>` : `${num(v, 0)}%`}</span></div>`;
+        return `<div class="match">${side(h, p)}${side(a, 100 - p)}</div>`;
+      }).join("");
+      return `<div><h3 class="conf">${c}</h3><div class="match"><div class="row"><span><span class="muted">1</span> ${teamTag(s[1])}</span><span class="muted">descansa</span></div></div>${rows}</div>`;
+    }).join("");
+
+    const weeks = [...new Set(D.decisivos.map((r) => r.semana))].sort((a, b) => a - b);
+    $("#dec-week").innerHTML = weeks.map((w) => `<option value="${w}">Semana ${w}</option>`).join("");
+    $("#dec-week").onchange = () => renderDec(+$("#dec-week").value);
+    if (weeks.length) renderDec(weeks[0]);
+  }
+  const OBJ = [["playoffs", "Playoffs"], ["division", "División"], ["seed1", "Seed 1"]];
+  const OBJ_TXT = { playoffs: "playoffs", division: "división", seed1: "seed 1" };
+  function renderDec(w) {
+    const rows = D.decisivos.filter((r) => r.semana === w);
+    const games = [...new Set(rows.map((r) => r.partido))];
+    const nada = [];
+    $("#dec-games").innerHTML = games.map((g) => {
+      const two = rows.filter((r) => r.partido === g);
+      const [vis, loc] = g.split("@");
+      const lines = [];
+      ["visitante", "local"].forEach((lado) => {
+        const r = two.find((x) => x.lado === lado);
+        OBJ.forEach(([k, l]) => {
+          const a = r[`${k}_gana`], b = r[`${k}_pierde`];
+          if (Math.abs(a - b) >= 1) lines.push(`<tr><td>${teamTag(r.team)}</td><td class="muted">${l}</td><td class="num"><b>${pct(a)}</b></td><td class="num">${pct(b)}</td></tr>`);
+        });
+      });
+      const ter = D.decisivos_terceros.filter((r) => r.semana === w && r.partido === g);
+      if (!lines.length && !ter.length) { nada.push(g); return ""; }
+      const pv = two.find((x) => x.lado === "visitante").p_victoria;
+      return `<div class="game"><div class="head"><div>${teamTag(vis)} <span class="muted">@</span> ${teamTag(loc)}</div><div class="when">Gana ${pv >= 50 ? esc(vis) : esc(loc)}: ${num(Math.max(pv, 100 - pv), 0)}%</div></div>
+        ${lines.length ? `<table class="small dec"><thead><tr><th></th><th></th><th class="num">Si gana</th><th class="num">Si pierde</th></tr></thead><tbody>${lines.join("")}</tbody></table>` : `<p class="muted small" style="margin:8px 0 0">Apenas cambia nada para los dos que juegan.</p>`}
+        ${ter.length ? `<div class="claves"><b>También afecta a:</b> ${ter.map((r) => `${esc(r.team)} (${OBJ_TXT[r.objetivo]}, +${num(r.cambio, 0)} si gana ${esc(r.le_conviene)})`).join(" · ")}</div>` : ""}</div>`;
+    }).join("");
+    $("#dec-none").textContent = nada.length ? `Sin efecto apreciable en playoffs, división o seed 1: ${nada.join(", ")}.` : "";
   }
 
   // ---------- Jornada ----------
@@ -316,7 +392,7 @@
         <div class="kpi"><div class="v">${R.rk}º</div><div class="l">Power ranking</div></div>
         <div class="kpi"><div class="v">${sgn(R.pr, 2)}</div><div class="l">Power rating</div></div>
         <div class="kpi"><div class="v">${esc(R.record)}</div><div class="l">Récord · ${esc(R.racha)}</div></div>
-        <div class="kpi"><div class="v">${num(C.p_playoffs, 0)}%</div><div class="l">Playoffs (proyección)</div></div>
+        <div class="kpi"><div class="v">${pctPO(t, C.p_playoffs)}</div><div class="l">${clinch(t) ? "Clasificado para playoffs" : "Playoffs (proyección)"}</div></div>
         <div class="kpi"><div class="v" style="font-size:16px">${esc(R.qb)}</div><div class="l">QB actual</div></div>
         <div class="kpi"><div class="v">${esc(R.ats)}</div><div class="l">ATS · O/U ${esc(R.over_under)}</div></div>
       </div>
@@ -370,13 +446,13 @@
   const rendered = {};
   function route() {
     const [tab, arg] = (location.hash.replace("#", "") || "liga").split("/");
-    const valid = ["liga", "clasificacion", "jornada", "revision", "comparador", "equipo", "noticias"];
+    const valid = ["liga", "clasificacion", "playoffs", "jornada", "revision", "comparador", "equipo", "noticias"];
     const t = valid.includes(tab) ? tab : "liga";
     document.querySelectorAll("section.tab").forEach((s) => s.classList.toggle("active", s.id === `tab-${t}`));
     document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("active", a.dataset.tab === t));
     if (t === "equipo") { renderEquipo(arg); window.scrollTo(0, 0); return; }
     if (!rendered[t]) {
-      ({ liga: renderLiga, clasificacion: renderStandings, jornada: renderJornada, revision: renderRevision, comparador: renderComparador, noticias: renderNoticias })[t]();
+      ({ liga: renderLiga, clasificacion: renderStandings, playoffs: renderPlayoffs, jornada: renderJornada, revision: renderRevision, comparador: renderComparador, noticias: renderNoticias })[t]();
       rendered[t] = true;
     }
   }
