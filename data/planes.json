@@ -7,39 +7,46 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de HOU, 15.º; defensa de PHI, 27.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "pase"
     },
     {
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de HOU, 7.º; defensa de PHI, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "motion"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Nico Collins (19% de los targets) y Xavier Hutchinson (16% de los targets).",
      "ev": "Pases a los WR: ataque de HOU, 13.º; defensa de PHI, 25.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Atacar la zona media",
      "x": "Rutas de 10 a 19 yardas, entre los linebackers y los safeties.",
      "ev": "Pase medio (10-19 yardas): ataque de HOU, 11.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "medio"
     }
    ],
    "evitar": {
     "t": "No insistir en: carrera por dentro",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por dentro: ataque de HOU, 32.º; defensa de PHI, 13.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "interior",
+    "n": "carrera por dentro"
    },
    "defensa": [
     {
      "t": "Cerrar la zona media",
      "x": "Linebackers con profundidad, para tapar las rutas de 10 a 19 yardas.",
      "ev": "Pase medio (10-19 yardas): ataque de PHI, 4.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     },
     {
      "t": "Mezclar la presión",
@@ -87,27 +94,32 @@
      "t": "Atacar la zona media",
      "x": "Rutas de 10 a 19 yardas, entre los linebackers y los safeties.",
      "ev": "Pase medio (10-19 yardas): ataque de PHI, 4.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase corto (hasta 9 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase corto (hasta 9 yardas): ataque de PHI, 32.º; defensa de HOU, 8.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "corto",
+    "n": "pase corto (hasta 9 yardas)"
    },
    "defensa": [
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Nico Collins (19% de los targets) y Xavier Hutchinson (16% de los targets).",
      "ev": "Pases a los WR: ataque de HOU, 13.º; defensa de PHI, 25.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Cerrar la zona media",
      "x": "Linebackers con profundidad, para tapar las rutas de 10 a 19 yardas.",
      "ev": "Pase medio (10-19 yardas): ataque de HOU, 11.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "medio"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -156,33 +168,39 @@
      "t": "Usar más play action",
      "x": "Fingir la carrera para mover a los linebackers y abrir el pase.",
      "ev": "Play action: ataque de GB, 2.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "play_action"
     },
     {
      "t": "Atacar la zona media",
      "x": "Rutas de 10 a 19 yardas, entre los linebackers y los safeties.",
      "ev": "Pase medio (10-19 yardas): ataque de GB, 6.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     }
    ],
    "evitar": {
     "t": "No insistir en: carrera por dentro",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por dentro: ataque de GB, 29.º; defensa de CHI, 23.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "interior",
+    "n": "carrera por dentro"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de CHI, 8.º; defensa de GB, 18.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Vigilar a los running backs en el pase",
      "x": "Un defensor asignado a cada salida del backfield. Jugador clave: D'Andre Swift (10% de los targets).",
      "ev": "Pases a los RB: ataque de CHI, 4.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_RB"
     },
     {
      "t": "Mandar más blitz",
@@ -228,19 +246,22 @@
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de CHI, 8.º; defensa de GB, 18.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Rome Odunze (22% de los targets) y Luther Burden III (20% de los targets).",
      "ev": "Pases a los WR: ataque de CHI, 8.º; defensa de GB, 14.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Kyle Monangai (53% de los carries).",
      "ev": "Carrera por fuera: ataque de CHI, 14.º; defensa de GB, 25.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "exterior"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -253,14 +274,17 @@
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de CHI, 23.º; defensa de GB, 5.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Cerrar la zona media",
      "x": "Linebackers con profundidad, para tapar las rutas de 10 a 19 yardas.",
      "ev": "Pase medio (10-19 yardas): ataque de GB, 6.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -309,19 +333,22 @@
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de BUF, 4.º; defensa de DEN, 9.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de BUF, 2.º; defensa de DEN, 12.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Correr por dentro",
      "x": "Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: James Cook (74% de los carries).",
      "ev": "Carrera por dentro: ataque de BUF, 1.º; defensa de DEN, 12.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "interior"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -334,20 +361,24 @@
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de BUF, 25.º; defensa de DEN, 26.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de DEN, 14.º; defensa de BUF, 21.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "corto"
     },
     {
      "t": "Cerrar el centro ante la carrera",
      "x": "Ganar la línea por dentro para que no avancen entre los guards. Jugador clave: Jonah Coleman (58% de los carries).",
      "ev": "Carrera por dentro: ataque de DEN, 8.º; defensa de BUF, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "interior"
     },
     {
      "t": "Mezclar la presión",
@@ -393,39 +424,46 @@
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de DEN, 14.º; defensa de BUF, 21.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "corto"
     },
     {
      "t": "Correr por dentro",
      "x": "Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: Jonah Coleman (58% de los carries).",
      "ev": "Carrera por dentro: ataque de DEN, 8.º; defensa de BUF, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "interior"
     },
     {
      "t": "Meter a los running backs en el pase",
      "x": "Salidas al flat y screens para que un linebacker tenga que cubrir en espacio. Jugador clave: RJ Harvey (13% de los targets).",
      "ev": "Pases a los RB: ataque de DEN, 6.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_RB"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase medio (10-19 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase medio (10-19 yardas): ataque de DEN, 27.º",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "medio",
+    "n": "pase medio (10-19 yardas)"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de BUF, 2.º; defensa de DEN, 12.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: James Cook (74% de los carries).",
      "ev": "Carrera: ataque de BUF, 7.º; defensa de DEN, 10.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Mandar más blitz",
@@ -473,19 +511,22 @@
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de LA, 7.º; defensa de SEA, 19.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Acelerar con no-huddle",
      "x": "Series sin reunirse, para que la defensa no pueda cambiar jugadores.",
      "ev": "No-huddle: ataque de LA, 1.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "no_huddle"
     },
     {
      "t": "Correr por dentro",
      "x": "Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: Blake Corum (72% de los carries).",
      "ev": "Carrera por dentro: ataque de LA, 3.º; defensa de SEA, 2.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "interior"
     },
     {
      "t": "Proteger al QB",
@@ -500,13 +541,15 @@
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Jaxon Smith-Njigba (34% de los targets) y Cooper Kupp (16% de los targets).",
      "ev": "Pases a los WR: ataque de SEA, 2.º; defensa de LA, 15.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     },
     {
      "t": "Evitar el pase largo",
      "x": "Dos safeties atrás: que tengan que avanzar con series largas.",
      "ev": "Pase largo (20 yardas o más): ataque de SEA, 1.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "largo"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -547,39 +590,46 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de SEA, 9.º; defensa de LA, 14.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "pase"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Jaxon Smith-Njigba (34% de los targets) y Cooper Kupp (16% de los targets).",
      "ev": "Pases a los WR: ataque de SEA, 2.º; defensa de LA, 15.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     },
     {
      "t": "Estirar el campo",
      "x": "Buscar varios pases de 20 yardas o más: basta con conectar uno o dos.",
      "ev": "Pase largo (20 yardas o más): ataque de SEA, 1.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "largo"
     }
    ],
    "evitar": {
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de SEA, 31.º; defensa de LA, 1.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de LA, 7.º; defensa de SEA, 19.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Blake Corum (72% de los carries).",
      "ev": "Carrera: ataque de LA, 2.º; defensa de SEA, 2.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "carrera"
     },
     {
      "t": "Mandar más blitz",
@@ -623,19 +673,22 @@
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Ja'Marr Chase (40% de los targets) y Tee Higgins (11% de los targets).",
      "ev": "Pases a los WR: ataque de CIN, 3.º; defensa de IND, 17.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de CIN, 12.º; defensa de IND, 17.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "corto"
     },
     {
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de CIN, 9.º; defensa de IND, 12.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "motion"
     }
    ],
    "evitar": null,
@@ -644,7 +697,8 @@
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Jonathan Taylor (65% de los carries).",
      "ev": "Carrera: ataque de IND, 11.º; defensa de CIN, 13.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -684,33 +738,39 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Jonathan Taylor (65% de los carries).",
      "ev": "Carrera: ataque de IND, 11.º; defensa de CIN, 13.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Jonathan Taylor (65% de los carries).",
      "ev": "Carrera por fuera: ataque de IND, 7.º; defensa de CIN, 27.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "exterior"
     }
    ],
    "evitar": {
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de IND, 32.º; defensa de CIN, 24.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Ja'Marr Chase (40% de los targets) y Tee Higgins (11% de los targets).",
      "ev": "Pases a los WR: ataque de CIN, 3.º; defensa de IND, 17.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     },
     {
      "t": "Evitar el pase largo",
      "x": "Dos safeties atrás: que tengan que avanzar con series largas.",
      "ev": "Pase largo (20 yardas o más): ataque de CIN, 3.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "largo"
     },
     {
      "t": "Mezclar la presión",
@@ -755,19 +815,22 @@
      "t": "Usar más play action",
      "x": "Fingir la carrera para mover a los linebackers y abrir el pase.",
      "ev": "Play action: ataque de WAS, 10.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "play_action"
     },
     {
      "t": "Correr por dentro",
      "x": "Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: Jacory Croskey-Merritt (65% de los carries).",
      "ev": "Carrera por dentro: ataque de WAS, 13.º; defensa de MIN, 25.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "interior"
     },
     {
      "t": "Atacar la zona media",
      "x": "Rutas de 10 a 19 yardas, entre los linebackers y los safeties.",
      "ev": "Pase medio (10-19 yardas): ataque de WAS, 13.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "medio"
     },
     {
      "t": "Proteger al QB",
@@ -786,14 +849,17 @@
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de WAS, 28.º; defensa de MIN, 6.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: T.J. Hockenson (18% de los targets).",
      "ev": "Pases a los TE: ataque de MIN, 6.º; defensa de WAS, 12.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Mandar más blitz",
@@ -841,13 +907,15 @@
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: T.J. Hockenson (18% de los targets).",
      "ev": "Pases a los TE: ataque de MIN, 6.º; defensa de WAS, 12.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Acelerar con no-huddle",
      "x": "Series sin reunirse, para que la defensa no pueda cambiar jugadores.",
      "ev": "No-huddle: ataque de MIN, 4.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "no_huddle"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -860,20 +928,24 @@
     "t": "No insistir en: pase medio (10-19 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase medio (10-19 yardas): ataque de MIN, 32.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "medio",
+    "n": "pase medio (10-19 yardas)"
    },
    "defensa": [
     {
      "t": "Cerrar el centro ante la carrera",
      "x": "Ganar la línea por dentro para que no avancen entre los guards. Jugador clave: Jacory Croskey-Merritt (65% de los carries).",
      "ev": "Carrera por dentro: ataque de WAS, 13.º; defensa de MIN, 25.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "interior"
     },
     {
      "t": "Cerrar la zona media",
      "x": "Linebackers con profundidad, para tapar las rutas de 10 a 19 yardas.",
      "ev": "Pase medio (10-19 yardas): ataque de WAS, 13.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "medio"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -917,27 +989,32 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Sean Tucker (27% de los carries).",
      "ev": "Carrera: ataque de TB, 9.º; defensa de ATL, 15.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Sean Tucker (27% de los carries).",
      "ev": "Carrera por fuera: ataque de TB, 6.º; defensa de ATL, 22.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "exterior"
     }
    ],
    "evitar": {
     "t": "No insistir en: play action",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Play action: ataque de TB, 29.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "play_action",
+    "n": "play action"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Bijan Robinson (74% de los carries).",
      "ev": "Carrera: ataque de ATL, 12.º; defensa de TB, 12.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "carrera"
     },
     {
      "t": "Mezclar la presión",
@@ -978,13 +1055,15 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Bijan Robinson (74% de los carries).",
      "ev": "Carrera: ataque de ATL, 12.º; defensa de TB, 12.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "carrera"
     },
     {
      "t": "Correr por dentro",
      "x": "Sin una ventaja clara en este cruce, es la vía menos mala. Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: Bijan Robinson (74% de los carries).",
      "ev": "Carrera por dentro: ataque de ATL, 18.º; defensa de TB, 30.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "interior"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -997,14 +1076,17 @@
     "t": "No insistir en: pase corto (hasta 9 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase corto (hasta 9 yardas): ataque de ATL, 31.º; defensa de TB, 4.ª",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "corto",
+    "n": "pase corto (hasta 9 yardas)"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Sean Tucker (27% de los carries).",
      "ev": "Carrera: ataque de TB, 9.º; defensa de ATL, 15.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Mezclar la presión",
@@ -1053,13 +1135,15 @@
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Harold Fannin Jr. (27% de los targets).",
      "ev": "Pases a los TE: ataque de CLE, 9.º; defensa de BAL, 23.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Estirar el campo",
      "x": "Buscar varios pases de 20 yardas o más: basta con conectar uno o dos.",
      "ev": "Pase largo (20 yardas o más): ataque de CLE, 11.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "largo"
     },
     {
      "t": "Proteger al QB",
@@ -1078,20 +1162,24 @@
     "t": "No insistir en: carrera por fuera",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por fuera: ataque de CLE, 18.º; defensa de BAL, 4.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "exterior",
+    "n": "carrera por fuera"
    },
    "defensa": [
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Zay Flowers (30% de los targets) y Ja'Kobi Lane (9% de los targets).",
      "ev": "Pases a los WR: ataque de BAL, 6.º; defensa de CLE, 10.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Contener las carreras por fuera",
      "x": "Los extremos mantienen la contención y devuelven la carrera hacia dentro. Jugador clave: Derrick Henry (60% de los carries).",
      "ev": "Carrera por fuera: ataque de BAL, 11.º; defensa de CLE, 15.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "exterior"
     },
     {
      "t": "Mezclar la presión",
@@ -1138,19 +1226,22 @@
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Zay Flowers (30% de los targets) y Ja'Kobi Lane (9% de los targets).",
      "ev": "Pases a los WR: ataque de BAL, 6.º; defensa de CLE, 10.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Usar más play action",
      "x": "Fingir la carrera para mover a los linebackers y abrir el pase.",
      "ev": "Play action: ataque de BAL, 5.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "play_action"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Derrick Henry (60% de los carries).",
      "ev": "Carrera por fuera: ataque de BAL, 11.º; defensa de CLE, 15.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "exterior"
     },
     {
      "t": "Proteger al QB",
@@ -1163,14 +1254,17 @@
     "t": "No insistir en: pases a los RB",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los RB: ataque de BAL, 30.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "a_RB",
+    "n": "pases a los RB"
    },
    "defensa": [
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: Harold Fannin Jr. (27% de los targets).",
      "ev": "Pases a los TE: ataque de CLE, 9.º; defensa de BAL, 23.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -1208,7 +1302,7 @@
  },
  "LAC@MIA": {
   "LAC": {
-   "idea": "Para ganar, Los Angeles Chargers tiene que evitar errores en ataque y mantener su plan habitual en defensa.",
+   "idea": "Para ganar, Los Angeles Chargers tiene que encontrar a sus wide receivers, su vía menos mala, en ataque y mantener su plan habitual en defensa.",
    "ataque": [
     {
      "t": "Mantener el equilibrio",
@@ -1220,14 +1314,17 @@
      "t": "Buscar a los wide receivers",
      "x": "Sin una ventaja clara en este cruce, es la vía menos mala. Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Ladd McConkey (21% de los targets) y Quentin Johnston (19% de los targets).",
      "ev": "Pases a los WR: ataque de LAC, 28.º; defensa de MIA, 28.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     }
    ],
    "evitar": {
     "t": "No insistir en: play action",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Play action: ataque de LAC, 32.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "play_action",
+    "n": "play action"
    },
    "defensa": [
     {
@@ -1270,7 +1367,7 @@
    ]
   },
   "MIA": {
-   "idea": "Para ganar, Miami Dolphins tiene que evitar errores en ataque y mantener su plan habitual en defensa.",
+   "idea": "Para ganar, Miami Dolphins tiene que usar a los running backs en el pase, su vía menos mala, en ataque y mantener su plan habitual en defensa.",
    "ataque": [
     {
      "t": "Mantener el equilibrio",
@@ -1280,16 +1377,19 @@
     },
     {
      "t": "Meter a los running backs en el pase",
-     "x": "Sin una ventaja clara en este cruce, es la vía menos mala. Salidas al flat y screens para que un linebacker tenga que cubrir en espacio. Jugador clave: Ollie Gordon II (8% de los targets).",
+     "x": "Sin una ventaja clara en este cruce, es la vía menos mala. Salidas al flat y screens para que un linebacker tenga que cubrir en espacio. Jugador clave: Jaylen Wright (6% de los targets).",
      "ev": "Pases a los RB: ataque de MIA, 17.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_RB"
     }
    ],
    "evitar": {
     "t": "No insistir en: carrera por fuera",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por fuera: ataque de MIA, 28.º; defensa de LAC, 21.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "exterior",
+    "n": "carrera por fuera"
    },
    "defensa": [
     {
@@ -1341,25 +1441,29 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Tyler Allgeier (63% de los carries).",
      "ev": "Carrera: ataque de ARI, 27.º; defensa de NO, 30.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "carrera"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Tyler Allgeier (63% de los carries).",
      "ev": "Carrera por fuera: ataque de ARI, 9.º; defensa de NO, 20.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "exterior"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Trey McBride (31% de los targets).",
      "ev": "Pases a los TE: ataque de ARI, 22.º; defensa de NO, 32.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_TE"
     },
     {
      "t": "Acelerar con no-huddle",
      "x": "Series sin reunirse, para que la defensa no pueda cambiar jugadores.",
      "ev": "No-huddle: ataque de ARI, 3.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "no_huddle"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -1372,20 +1476,24 @@
     "t": "No insistir en: pases a los RB",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los RB: ataque de ARI, 31.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "a_RB",
+    "n": "pases a los RB"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NO, 16.º; defensa de ARI, 29.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Chris Olave (28% de los targets) y Jordyn Tyson (16% de los targets).",
      "ev": "Pases a los WR: ataque de NO, 15.º; defensa de ARI, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Mandar más blitz",
@@ -1429,39 +1537,46 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de NO, 24.º; defensa de ARI, 31.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "pase"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NO, 16.º; defensa de ARI, 29.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Chris Olave (28% de los targets) y Jordyn Tyson (16% de los targets).",
      "ev": "Pases a los WR: ataque de NO, 15.º; defensa de ARI, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Usar más play action",
      "x": "Fingir la carrera para mover a los linebackers y abrir el pase.",
      "ev": "Play action: ataque de NO, 7.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "play_action"
     }
    ],
    "evitar": {
     "t": "No insistir en: carrera por fuera",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por fuera: ataque de NO, 25.º; defensa de ARI, 5.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "exterior",
+    "n": "carrera por fuera"
    },
    "defensa": [
     {
      "t": "Contener las carreras por fuera",
      "x": "Los extremos mantienen la contención y devuelven la carrera hacia dentro. Jugador clave: Tyler Allgeier (63% de los carries).",
      "ev": "Carrera por fuera: ataque de ARI, 9.º; defensa de NO, 20.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "exterior"
     },
     {
      "t": "Mandar más blitz",
@@ -1505,25 +1620,29 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de NE, 16.º; defensa de NYJ, 23.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "pase"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NE, 5.º; defensa de NYJ, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Hunter Henry (17% de los targets).",
      "ev": "Pases a los TE: ataque de NE, 1.º; defensa de NYJ, 14.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_TE"
     },
     {
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de NE, 14.º; defensa de NYJ, 29.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "motion"
     },
     {
      "t": "Proteger al QB",
@@ -1542,20 +1661,24 @@
     "t": "No insistir en: carrera por dentro",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por dentro: ataque de NE, 27.º; defensa de NYJ, 8.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "interior",
+    "n": "carrera por dentro"
    },
    "defensa": [
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Garrett Wilson (25% de los targets) y Adonai Mitchell (15% de los targets).",
      "ev": "Pases a los WR: ataque de NYJ, 12.º; defensa de NE, 27.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Evitar el pase largo",
      "x": "Dos safeties atrás: que tengan que avanzar con series largas.",
      "ev": "Pase largo (20 yardas o más): ataque de NYJ, 9.º",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "largo"
     },
     {
      "t": "Mezclar la presión",
@@ -1603,7 +1726,8 @@
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Garrett Wilson (25% de los targets) y Adonai Mitchell (15% de los targets).",
      "ev": "Pases a los WR: ataque de NYJ, 12.º; defensa de NE, 27.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Preparar respuestas al blitz",
@@ -1616,20 +1740,24 @@
     "t": "No insistir en: pases a los TE",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pases a los TE: ataque de NYJ, 14.º; defensa de NE, 4.ª",
-    "f": "Ligera"
+    "f": "Ligera",
+    "s": "a_TE",
+    "n": "pases a los TE"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NE, 5.º; defensa de NYJ, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: Hunter Henry (17% de los targets).",
      "ev": "Pases a los TE: ataque de NE, 1.º; defensa de NYJ, 14.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_TE"
     },
     {
      "t": "Mezclar la presión",
@@ -1672,39 +1800,46 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Chuba Hubbard (79% de los carries).",
      "ev": "Carrera: ataque de CAR, 6.º; defensa de PIT, 14.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Tommy Tremble (17% de los targets).",
      "ev": "Pases a los TE: ataque de CAR, 8.º; defensa de PIT, 16.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Chuba Hubbard (79% de los carries).",
      "ev": "Carrera por fuera: ataque de CAR, 3.º; defensa de PIT, 12.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "exterior"
     },
     {
      "t": "Estirar el campo",
      "x": "Buscar varios pases de 20 yardas o más: basta con conectar uno o dos.",
      "ev": "Pase largo (20 yardas o más): ataque de CAR, 5.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "largo"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase corto (hasta 9 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase corto (hasta 9 yardas): ataque de CAR, 18.º; defensa de PIT, 3.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "corto",
+    "n": "pase corto (hasta 9 yardas)"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Jaylen Warren (60% de los carries).",
      "ev": "Carrera: ataque de PIT, 19.º; defensa de CAR, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Mandar más blitz",
@@ -1745,39 +1880,46 @@
      "t": "Apoyarse en la carrera",
      "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Jaylen Warren (60% de los carries).",
      "ev": "Carrera: ataque de PIT, 19.º; defensa de CAR, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Correr por dentro",
      "x": "Carreras entre los guards, con ayudas dobles en el centro de la línea. Jugador clave: Jaylen Warren (60% de los carries).",
      "ev": "Carrera por dentro: ataque de PIT, 2.º; defensa de CAR, 18.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "interior"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Pat Freiermuth (15% de los targets).",
      "ev": "Pases a los TE: ataque de PIT, 15.º; defensa de CAR, 27.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_TE"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase medio (10-19 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase medio (10-19 yardas): ataque de PIT, 25.º",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "medio",
+    "n": "pase medio (10-19 yardas)"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Chuba Hubbard (79% de los carries).",
      "ev": "Carrera: ataque de CAR, 6.º; defensa de PIT, 14.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: Tommy Tremble (17% de los targets).",
      "ev": "Pases a los TE: ataque de CAR, 8.º; defensa de PIT, 16.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Mezclar la presión",
@@ -1826,39 +1968,46 @@
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de TEN, 21.º; defensa de LV, 32.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Carnell Tate (24% de los targets) y Xavier Restrepo (18% de los targets).",
      "ev": "Pases a los WR: ataque de TEN, 19.º; defensa de LV, 32.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Tony Pollard (90% de los carries).",
      "ev": "Carrera por fuera: ataque de TEN, 15.º; defensa de LV, 30.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "exterior"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase largo (20 yardas o más)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase largo (20 yardas o más): ataque de TEN, 31.º",
-    "f": "Clara"
+    "f": "Clara",
+    "s": "largo",
+    "n": "pase largo (20 yardas o más)"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de LV, 15.º; defensa de TEN, 30.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: Michael Mayer (17% de los targets).",
      "ev": "Pases a los TE: ataque de LV, 4.º; defensa de TEN, 10.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Mezclar la presión",
@@ -1899,45 +2048,53 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de LV, 13.º; defensa de TEN, 28.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "pase"
     },
     {
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de LV, 5.º; defensa de TEN, 31.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de LV, 15.º; defensa de TEN, 30.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Michael Mayer (17% de los targets).",
      "ev": "Pases a los TE: ataque de LV, 4.º; defensa de TEN, 10.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     }
    ],
    "evitar": {
     "t": "No insistir en: carrera por fuera",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por fuera: ataque de LV, 32.º; defensa de TEN, 28.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "exterior",
+    "n": "carrera por fuera"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de TEN, 21.º; defensa de LV, 32.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Carnell Tate (24% de los targets) y Xavier Restrepo (18% de los targets).",
      "ev": "Pases a los WR: ataque de TEN, 19.º; defensa de LV, 32.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_WR"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -1979,25 +2136,29 @@
      "t": "Cargar el plan en el pase",
      "x": "Pasar también en primer down, antes de que la defensa lo espere.",
      "ev": "Pase: ataque de SF, 1.º; defensa de KC, 4.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "pase"
     },
     {
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de SF, 1.º; defensa de KC, 5.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de SF, 1.º; defensa de KC, 5.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Mike Evans (19% de los targets) y Deebo Samuel Sr. (16% de los targets).",
      "ev": "Pases a los WR: ataque de SF, 1.º; defensa de KC, 1.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     }
    ],
    "evitar": null,
@@ -2006,13 +2167,15 @@
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de KC, 3.º; defensa de SF, 23.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Kenneth Walker III (68% de los carries).",
      "ev": "Carrera: ataque de KC, 4.º; defensa de SF, 19.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Mezclar la presión",
@@ -2058,19 +2221,22 @@
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de KC, 3.º; defensa de SF, 23.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Usar más play action",
      "x": "Fingir la carrera para mover a los linebackers y abrir el pase.",
      "ev": "Play action: ataque de KC, 4.º",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "play_action"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Travis Kelce (26% de los targets).",
      "ev": "Pases a los TE: ataque de KC, 2.º; defensa de SF, 9.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Proteger al QB",
@@ -2083,20 +2249,24 @@
     "t": "No insistir en: pase largo (20 yardas o más)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase largo (20 yardas o más): ataque de KC, 25.º",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "largo",
+    "n": "pase largo (20 yardas o más)"
    },
    "defensa": [
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de SF, 1.º; defensa de KC, 5.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "corto"
     },
     {
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Mike Evans (19% de los targets) y Deebo Samuel Sr. (16% de los targets).",
      "ev": "Pases a los WR: ataque de SF, 1.º; defensa de KC, 1.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "a_WR"
     },
     {
      "t": "Presionar con cuatro y cubrir",
@@ -2138,19 +2308,22 @@
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de JAX, 2.º; defensa de DAL, 30.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de JAX, 9.º; defensa de DAL, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Correr por fuera",
      "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Bhayshul Tuten (35% de los carries).",
      "ev": "Carrera por fuera: ataque de JAX, 10.º; defensa de DAL, 32.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "exterior"
     }
    ],
    "evitar": null,
@@ -2159,13 +2332,15 @@
      "t": "Quitarles a los wide receivers",
      "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: George Pickens (32% de los targets) y CeeDee Lamb (31% de los targets).",
      "ev": "Pases a los WR: ataque de DAL, 7.º; defensa de JAX, 5.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Cerrar la zona media",
      "x": "Linebackers con profundidad, para tapar las rutas de 10 a 19 yardas.",
      "ev": "Pase medio (10-19 yardas): ataque de DAL, 9.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     },
     {
      "t": "Mandar más blitz",
@@ -2211,39 +2386,46 @@
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de DAL, 3.º; defensa de JAX, 4.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "motion"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: George Pickens (32% de los targets) y CeeDee Lamb (31% de los targets).",
      "ev": "Pases a los WR: ataque de DAL, 7.º; defensa de JAX, 5.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Atacar la zona media",
      "x": "Rutas de 10 a 19 yardas, entre los linebackers y los safeties.",
      "ev": "Pase medio (10-19 yardas): ataque de DAL, 9.º",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "medio"
     }
    ],
    "evitar": {
     "t": "No insistir en: pase corto (hasta 9 yardas)",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Pase corto (hasta 9 yardas): ataque de DAL, 6.º; defensa de JAX, 1.ª",
-    "f": "Moderada"
+    "f": "Moderada",
+    "s": "corto",
+    "n": "pase corto (hasta 9 yardas)"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Bhayshul Tuten (35% de los carries).",
      "ev": "Carrera: ataque de JAX, 17.º; defensa de DAL, 32.ª",
-     "f": "Clara"
+     "f": "Clara",
+     "s": "carrera"
     },
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de JAX, 9.º; defensa de DAL, 31.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Mandar más blitz",
@@ -2285,19 +2467,22 @@
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de NYG, 6.º; defensa de DET, 21.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NYG, 10.º; defensa de DET, 24.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Atacar con los tight ends",
      "x": "Trabajar el centro del campo y las costuras, sobre todo en tercer down. Jugador clave: Isaiah Likely (29% de los targets).",
      "ev": "Pases a los TE: ataque de NYG, 7.º; defensa de DET, 18.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Proteger al QB",
@@ -2310,20 +2495,24 @@
     "t": "No insistir en: carrera por fuera",
     "x": "Es donde peor cruce tiene este ataque. Usarlo solo para no ser previsible.",
     "ev": "Carrera por fuera: ataque de NYG, 20.º; defensa de DET, 19.ª",
-    "f": "Ligera"
+    "f": "Ligera",
+    "s": "exterior",
+    "n": "carrera por fuera"
    },
    "defensa": [
     {
      "t": "Parar primero la carrera",
      "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Jahmyr Gibbs (57% de los carries).",
      "ev": "Carrera: ataque de DET, 3.º; defensa de NYG, 29.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "carrera"
     },
     {
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de DET, 4.º; defensa de NYG, 11.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "corto"
     },
     {
      "t": "Mezclar la presión",
@@ -2365,19 +2554,22 @@
      "t": "Mover piezas antes del snap",
      "x": "El motion ayuda a leer la cobertura y a crear mejores emparejamientos.",
      "ev": "Pases con motion: ataque de DET, 8.º; defensa de NYG, 16.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "motion"
     },
     {
      "t": "Pase corto y rápido",
      "x": "Sacar el balón pronto y sumar yardas después de la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de DET, 4.º; defensa de NYG, 11.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "corto"
     },
     {
      "t": "Buscar a los wide receivers",
      "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Amon-Ra St. Brown (29% de los targets) y Jameson Williams (24% de los targets).",
      "ev": "Pases a los WR: ataque de DET, 5.º; defensa de NYG, 6.ª",
-     "f": "Ligera"
+     "f": "Ligera",
+     "s": "a_WR"
     },
     {
      "t": "Castigar el blitz",
@@ -2392,13 +2584,15 @@
      "t": "Cerrar el pase corto",
      "x": "Cornerbacks cerca de la línea y buen placaje: que no sumen tras la recepción.",
      "ev": "Pase corto (hasta 9 yardas): ataque de NYG, 10.º; defensa de DET, 24.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "corto"
     },
     {
      "t": "Tapar a los tight ends",
      "x": "Un safety o un linebacker rápido sobre ellos, y contacto en la línea. Jugador clave: Isaiah Likely (29% de los targets).",
      "ev": "Pases a los TE: ataque de NYG, 7.º; defensa de DET, 18.ª",
-     "f": "Moderada"
+     "f": "Moderada",
+     "s": "a_TE"
     },
     {
      "t": "Mezclar la presión",

@@ -298,3 +298,9 @@ table.opp td, table.opp th { padding-left: 5px; padding-right: 5px; min-width: 0
 .nums > summary { font-size: 14px; font-weight: 600; color: var(--text-primary); margin: 0; }
 .nums { margin-top: 0; }
 .nums .grid2 { margin-top: 14px; }
+#ficha .res { margin-top: 14px; padding-top: 4px; border-top: 1px solid var(--line); }
+#ficha .res .keys { font-size: 13px; }
+#ficha .res h3 .chip { margin-right: 6px; }
+#ficha .res h3 { font-size: 14px; }
+#ficha .res .keys li > span.V { color: var(--vt); }
+#ficha .res .keys li > span.L { color: var(--lt); }

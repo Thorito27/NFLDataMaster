@@ -5,9 +5,13 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const item = (i, cls) => `<li class="${cls || ""}"><div class="ph"><b>${esc(i.t)}</b><span class="tag">${esc(i.f)}</span></div><div>${esc(i.x)}</div><div class="muted small">${esc(i.ev)}</div></li>`;
   // base = ruta hasta data/; nombre(t) = nombre completo; version = para no servir datos antiguos
+  window.cargaPlanes = async function (base, version) {
+    if (!datos) { try { const r = await fetch(`${base}data/planes.json?v=${encodeURIComponent(version || "")}`); datos = r.ok ? await r.json() : {}; } catch (e) { datos = {}; } }
+    return datos;
+  };
   window.renderPlan = async function (el, partido, vis, loc, base, nombre, version) {
     el.dataset.partido = partido;
-    if (!datos) { try { const r = await fetch(`${base}data/planes.json?v=${encodeURIComponent(version || "")}`); datos = r.ok ? await r.json() : {}; } catch (e) { datos = {}; } }
+    await window.cargaPlanes(base, version);
     if (el.dataset.partido !== partido) return;   // se cambió de partido mientras cargaba
     const P = datos[partido];
     if (!P) { el.innerHTML = `<h2>Plan de juego</h2><p class="empty">Todavía no hay plan para este partido.</p>`; return; }
