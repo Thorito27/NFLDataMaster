@@ -206,3 +206,9 @@ a.more { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--
 @media (max-width: 480px) { .unit { grid-template-columns: 110px 1fr 88px; } }
 .grid2 { margin-bottom: 16px; } .grid2 > .card, .stack > .card:last-child { margin-bottom: 0; } .card .grid2 { margin-bottom: 0; }
 table.opp td, table.opp th { padding-left: 5px; padding-right: 5px; min-width: 0; }
+.lead { margin: 0 0 12px; font-size: 14px; }
+.calc { max-width: 1168px; margin: 0 auto 8px; } .calc summary { font-size: 14px; font-weight: 600; margin: 0; color: var(--text-primary); }
+.calc dt { font-weight: 600; margin-top: 12px; } .calc dd { margin: 2px 0 0; color: var(--text-secondary); font-size: 13px; max-width: 90ch; }
+@media (max-width: 1200px) { .calc { margin: 0 16px 8px; } }
+.news h3.day { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); margin: 10px 0 0; }
+.newsitem a.tl { color: inherit; text-decoration: none; }

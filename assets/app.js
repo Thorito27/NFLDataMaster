@@ -90,6 +90,8 @@
   function renderLiga() {
     const R = [...D.ranking].sort((a, b) => a.rk - b.rk);
     $("#liga-title").textContent = `Power Ranking · jornada ${META.jornada || ""} (datos hasta la semana ${META.semana_datos || ""})`;
+    const mx = Math.max(...R.map((r) => r.mov)), mn = Math.min(...R.map((r) => r.mov)), quien = (m) => R.filter((r) => r.mov === m).map((r) => esc(r.team)).join(", ");
+    $("#liga-res").innerHTML = `<b>${esc(teamName(R[0].team))}</b> lidera con un PR de ${sgn(R[0].pr, 2)}.${mx > 0 ? ` Mayor subida: <b>${quien(mx)}</b> (▲${mx}).` : ""}${mn < 0 ? ` Mayor bajada: <b>${quien(mn)}</b> (▼${-mn}).` : ""}`;
     const pend = META.pendientes || [];
     $("#liga-pend").innerHTML = pend.length ? `<div class="kpi" style="margin-bottom:12px"><div class="l">Pendiente de confirmar</div><ul class="small" style="margin:6px 0 0;padding-left:18px">${pend.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>` : "";
     const maxAbs = 15;
@@ -119,7 +121,7 @@
   // nombre de cada equipo al final de su línea, separando los que se pisarían
   const endLabels = { id: "endLabels", afterDatasetsDraw(ch) {
     const { ctx, chartArea } = ch, H = 14;
-    const L = ch.data.datasets.map((d, i) => { const p = ch.getDatasetMeta(i).data.at(-1); return p && { t: d.label, y: p.y, y0: p.y, x: p.x, c: d.borderColor }; }).filter(Boolean).sort((a, b) => a.y - b.y);
+    const L = ch.data.datasets.map((d, i) => { if (d.fondo) return null; const p = ch.getDatasetMeta(i).data.at(-1); return p && !isNaN(p.y) && { t: d.label, y: p.y, y0: p.y, x: p.x, c: d.borderColor }; }).filter(Boolean).sort((a, b) => a.y - b.y);
     for (let i = 1; i < L.length; i++) L[i].y = Math.max(L[i].y, L[i - 1].y + H);
     let lim = chartArea.bottom; for (let i = L.length - 1; i >= 0; i--) { L[i].y = Math.min(L[i].y, lim); lim = L[i].y - H; }
     ctx.save(); ctx.font = `600 11px ${Chart.defaults.font.family}`; ctx.textBaseline = "middle"; ctx.lineWidth = 1;
@@ -151,15 +153,19 @@
       const c = evoColor(evoSlot[t]);
       return { label: t, data: weeks.map((w) => m[w] ?? null), borderColor: c, backgroundColor: c, borderDash: evoDash(evoSlot[t]), borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, tension: 0 };
     });
+    const gris = [...new Set(D.pr_historico.map((r) => r.team))].filter((t) => !evoSel.includes(t)).map((t) => {
+      const m = {}; D.pr_historico.filter((r) => r.team === t).forEach((r) => { m[r.semana] = r.pr; });
+      return { label: t, fondo: true, data: weeks.map((w) => m[w] ?? null), borderColor: css("--line"), borderWidth: 1, pointRadius: 0, pointHoverRadius: 0, order: 10 };
+    });
     $("#evo-n").textContent = `${evoSel.length} de ${EVO_MAX}${evoSel.length >= EVO_MAX ? " · quita uno para añadir otro" : ""}`;
     mkChart("evo-chart", {
       type: "line", plugins: [endLabels],
-      data: { labels: weeks.map((w) => `S${w}`), datasets: ds },
+      data: { labels: weeks.map((w) => `S${w}`), datasets: [...ds, ...gris] },
       options: {
         interaction: { mode: "index", intersect: false },
         layout: { padding: { right: 44 } },
         plugins: { legend: { display: false },
-          tooltip: { itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
+          tooltip: { filter: (c) => !c.dataset.fondo, itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
         scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } },
       },
     });
@@ -469,7 +475,7 @@
       ${factRow("Bajas importantes (puntos)", num(RA.bajas_hoy), num(RB.bajas_hoy))}
       <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr></tbody></table></div>`;
     $("#pv-tables").innerHTML = unidadesCard(v, l) + duo("forma", A, B, true) + duo("presion", A, B, true) + duo("volumen", A, B, true) + llegadaCard(v, l, true) + duo("esquema", A, B, true);
-    $("#pv-people").innerHTML = [v, l].map((t) => `<div class="card"><h2>${teamTag(t, true)}</h2><p class="hint" style="margin-top:6px">Reparto de oportunidades en los últimos 4 partidos. Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap">${oppTable(t)}</div><p class="hint" style="margin-top:14px">Informe de práctica, día a día.</p><div class="tablewrap">${pracTable(t)}</div></div>`).join("");
+    $("#pv-people").innerHTML = [v, l].map((t) => `<div class="card"><h2>${teamTag(t, true)}</h2><p class="hint" style="margin-top:6px">Reparto de oportunidades en los últimos 4 partidos. Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap">${oppTable(t)}</div><p class="hint" style="margin-top:14px">Informe de práctica, día a día. Quien progresa hacia entrenamiento completo suele jugar; quien empeora al final de la semana, no.</p><div class="tablewrap">${pracTable(t)}</div></div>`).join("");
   }
   function renderJornada() {
     const J = D.jornada;
@@ -558,7 +564,8 @@
   function renderRevWeek(w) {
     const rows = D.revision.filter((r) => r.semana === w && r.lado === "local");
     const tipo = rows[0] ? rows[0].tipo : "";
-    $("#rev-week-tag").innerHTML = tipo ? `<span class="tag ${esc(tipo)}">${esc(tipo)}</span>${rows[0].congelado_utc ? ` <span class="muted small">congelada ${fmtDate(rows[0].congelado_utc)}</span>` : ""}` : "";
+    const jg = rows.filter(esJug).length;
+    $("#rev-week-tag").innerHTML = (jg < rows.length ? `<span class="tag Pendiente">${jg} de ${rows.length} partidos jugados</span> ` : "") + (tipo ? `<span class="tag ${esc(tipo)}">${esc(tipo)}</span>${rows[0].congelado_utc ? ` <span class="muted small">congelada ${fmtDate(rows[0].congelado_utc)}</span>` : ""}` : "");
     let h = `<thead><tr><th>Partido</th><th>Resultado</th><th>Modelo</th><th>Línea publ.</th><th>Línea cierre</th><th>Real</th><th class="num">Error modelo</th><th class="num">Error línea</th><th class="num">CLV</th><th>Lectura</th></tr></thead><tbody>`;
     rows.forEach((r) => {
       const loc = r.team, vis = r.rival;
@@ -568,7 +575,7 @@
     });
     $("#rev-table").innerHTML = h + "</tbody>";
     const q = D.revision_resumen.find((x) => x.semana === w);
-    $("#rev-week-kpis").innerHTML = q ? [[`${q.aciertos_modelo} de ${q.decididos}`, `Ganadores · línea ${q.aciertos_linea}`], [num(q.mae_modelo, 2), `Error medio · línea ${num(q.mae_linea, 2)}`], [esc(q.ats_modelo), "Contra el spread"], [has(q.clv_medio) ? sgn(q.clv_medio, 2) : "—", "CLV medio"]].map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("") : "";
+    $("#rev-week-kpis").innerHTML = q ? [[`${q.aciertos_modelo} de ${q.decididos}`, `Ganadores · línea ${q.aciertos_linea}`], [num(q.mae_modelo, 2), `Error medio · línea ${num(q.mae_linea, 2)}`], [esc(q.ats_modelo), "Contra el spread"], [q.leans ? esc(q.leans) : "—", "Leans de confianza media o alta"], [has(q.clv_medio) ? sgn(q.clv_medio, 2) : "—", "CLV medio"]].map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("") : "";
     $("#rev-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { renderRevDetail(w, tr.dataset.g); $("#rev-detail").scrollIntoView({ behavior: "smooth" }); }));
     renderRevDetail(w, rows[0] && rows[0].partido);
   }
@@ -675,21 +682,26 @@
   }
 
   // ---------- Noticias ----------
-  let newsTipo = "Todas", newsTeam = "";
+  let newsTipo = "Todas", newsTeam = "", newsAlta = false;
   function renderNoticias() {
     const N = D.noticias;
     const tipos = ["Todas", ...new Set(N.map((r) => r.tipo))];
     const teams = [...new Set(N.map((r) => r.team).filter(Boolean))].sort();
     $("#news-filters").innerHTML = tipos.map((t) => `<button class="${t === newsTipo ? "on" : ""}" data-tipo="${esc(t)}">${esc(t)}</button>`).join("") +
-      `<select id="news-team"><option value="">Todos los equipos</option>${teams.map((t) => `<option value="${esc(t)}" ${t === newsTeam ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>`;
+      `<select id="news-team"><option value="">Todos los equipos</option>${teams.map((t) => `<option value="${esc(t)}" ${t === newsTeam ? "selected" : ""}>${esc(t)}</option>`).join("")}</select><label class="small muted"><input type="checkbox" id="news-alta" ${newsAlta ? "checked" : ""}> Solo importancia alta</label><span class="small muted" id="news-n"></span>`;
     $("#news-filters").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { newsTipo = b.dataset.tipo; renderNoticias(); }));
     $("#news-team").onchange = () => { newsTeam = $("#news-team").value; renderNoticias(); };
-    const list = N.filter((r) => (newsTipo === "Todas" || r.tipo === newsTipo) && (!newsTeam || r.team === newsTeam))
-      .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)) || String(a.id).localeCompare(String(b.id)));
+    $("#news-alta").onchange = () => { newsAlta = $("#news-alta").checked; renderNoticias(); };
+    const list = N.filter((r) => (!newsAlta || r.importancia === "Alta") && (newsTipo === "Todas" || r.tipo === newsTipo) && (!newsTeam || r.team === newsTeam))
+      .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)) || (a.importancia === "Alta" ? 0 : 1) - (b.importancia === "Alta" ? 0 : 1) || String(a.id).localeCompare(String(b.id)));
+    const pd = list.filter((r) => r.estado === "Pendiente").length;
+    $("#news-n").textContent = `${list.length} de ${N.length} noticias${pd ? ` · ${pd} pendiente${pd > 1 ? "s" : ""} de confirmar` : ""}`;
+    const dia = (f) => { const d = new Date(`${f}T12:00:00`); return isNaN(d) ? f : d.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" }); };
+    let prev = null;
     $("#news").innerHTML = list.length ? list.map((r) => {
       const src = r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente);
-      const f = String(r.fecha || "").split("-");
-      return `<div class="newsitem"><div class="meta"><span>${f.length === 3 ? `${f[2]}/${f[1]}` : esc(r.fecha)}</span>${r.team ? teamTag(r.team) : ""}<span>${esc(r.tipo)}</span><span class="tag ${esc(r.estado)}">${esc(r.estado)}</span>${r.importancia === "Alta" ? "<b>Importancia alta</b>" : ""}</div>
+      const cab = r.fecha !== prev ? `<h3 class="day">${esc(dia(r.fecha))}</h3>` : ""; prev = r.fecha;
+      return `${cab}<div class="newsitem"><div class="meta">${r.team ? `<a class="tl" href="#equipo/${esc(r.team)}">${teamTag(r.team)}</a>` : ""}<span>${esc(r.tipo)}</span><span class="tag ${esc(r.estado)}">${esc(r.estado)}</span>${r.importancia === "Alta" ? "<b>Importancia alta</b>" : ""}</div>
         <h3>${esc(r.titular)}</h3><p>${esc(r.detalle || "")}</p><p class="small" style="margin-top:6px">Fuente: ${src}</p></div>`;
     }).join("") : `<p class="empty">No hay noticias con este filtro.</p>`;
   }

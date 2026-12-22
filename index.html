@@ -40,12 +40,13 @@
     <div class="card">
       <h2 id="liga-title">Power Ranking</h2>
       <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). Suerte = victorias reales menos las que tocarían por puntos (pitagóricas): +2 o más, le han ido mejor los resultados que el juego; −2 o menos, al revés. Ajustados = partidos a 8 puntos o menos. «Mov.» compara con el ranking publicado la jornada anterior. Pulsa un equipo para ver su ficha.</p>
+      <p class="lead" id="liga-res"></p>
       <div id="liga-pend"></div>
       <div class="tablewrap"><table id="rank-table"></table></div>
     </div>
     <div class="card">
       <h2>Evolución del Power Rating</h2>
-      <p class="hint">Elige hasta 10 equipos. Por defecto, el top 5 actual. Las semanas pasadas están recalculadas con el modelo actual, así que pueden diferir del ranking que se publicó entonces.</p>
+      <p class="hint">Elige hasta 10 equipos. Por defecto, el top 5 actual. En gris, el resto de la liga. Las semanas pasadas están recalculadas con el modelo actual, así que pueden diferir del ranking que se publicó entonces.</p>
       <div class="controls"><button id="evo-5">Top 5</button><button id="evo-10">Top 10</button><button id="evo-0">Quitar todos</button><span class="small muted" id="evo-n"></span></div>
       <div class="controls" id="evo-pills"></div>
       <div class="chart-box tall"><canvas id="evo-chart" role="img" aria-label="Evolución semanal del power rating de los equipos seleccionados"></canvas></div>
@@ -98,7 +99,7 @@
   <section class="tab" id="tab-jornada">
     <div class="card">
       <h2 id="jornada-title">Jornada</h2>
-      <p class="hint">Línea y total de mercado frente al margen del modelo. Los leans son opinión, con su nivel de confianza; las predicciones se congelan antes del primer partido de la jornada.</p>
+      <p class="hint">Línea y total de mercado frente al margen del modelo. Horas de Madrid. Los leans son opinión del modelo, con su nivel de confianza, no una recomendación de apuesta; las predicciones se congelan antes del primer partido de la jornada.</p>
       <div class="chart-box" style="height:360px"><canvas id="diff-chart" role="img" aria-label="Diferencia entre el modelo y el mercado por partido"></canvas></div>
     </div>
     <div class="games" id="games"></div>
@@ -155,7 +156,7 @@
       <div class="stack">
 <div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div class="tablewrap" id="team-cal"></div></div>
 <div class="card"><h2>Lesiones</h2><div class="tablewrap" id="team-inj"></div></div>
-<div class="card"><h2>Movimientos de plantilla</h2><label class="small muted"><input type="checkbox" id="mov-rel" checked> Solo importancia alta o media</label><div class="tablewrap" id="team-mov"></div></div>
+<div class="card"><h2>Movimientos de plantilla</h2><p class="hint">De los rosters oficiales semanales. Un cambio de equipo no distingue entre traspaso y corte seguido de fichaje.</p><label class="small muted"><input type="checkbox" id="mov-rel" checked> Solo importancia alta o media</label><div class="tablewrap" id="team-mov"></div></div>
 </div>
     </div>
     <div class="grid2">
@@ -167,13 +168,30 @@
   <section class="tab" id="tab-noticias">
     <div class="card">
       <h2>Últimas noticias</h2>
-      <p class="hint">Verificadas con su fuente. <span class="tag Pendiente">Pendiente</span> = aún sin confirmación oficial.</p>
+      <p class="hint">Titulares de resumen propio, con su fuente. <span class="tag">Dato oficial</span> informes y rosters de la liga · <span class="tag Confirmado">Confirmado</span> anuncio del equipo o del entrenador · <span class="tag Pendiente">Pendiente</span> sin confirmación oficial.</p>
       <div class="controls" id="news-filters"></div>
     </div>
     <div class="news" id="news"></div>
   </section>
 </main>
 
+<details class="card calc" id="definiciones"><summary>Cómo se calcula</summary>
+    <dl>
+      <dt>Power Rating (PR)</dt><dd>0,60 × rating de mercado + 0,40 × Base; normalizado a media 0. Tope de ±3 puntos por semana salvo cambio de QB. Parámetros calibrados con un backtest de 2016-2025 (error medio de 10,2 puntos por partido fuera de muestra, frente a 9,9 de la línea de cierre).</dd>
+      <dt>Base</dt><dd>Mezcla del previo de pretemporada (win totals) y los datos (1,2 × [0,35 × EPA por jugada ajustado por rival + 0,65 × SRS]), con más peso en los datos según avanza la temporada (con 14 partidos, ~50 %), más ajustes de QB, disponibilidad y plantilla.</dd>
+      <dt>Recencia</dt><dd>Cada partido pesa la mitad cada 8 semanas hacia atrás: el último vale 1 y el de hace 8 semanas 0,5. A mitad de temporada, los 4 últimos pesan unas 1,8 veces más que los 4 primeros. El backtest mostró que más recencia empeora las predicciones.</dd>
+      <dt>Disponibilidad</dt><dd>Valor de un jugador = 0,8 × importancia. Ausencias de un partido: titulares importantes (no QB) que estaban en plantilla y no jugaron. Se compara quién falta hoy (IR, reserva, Out/Doubtful; Questionable cuenta un 25 %) con quién faltó en los partidos de la muestra: si hoy faltan más, el equipo baja; si vuelven, sube. Las altas y bajas de plantilla (traspasos, cortes) suman o restan su valor. El QB se ajusta aparte con su propia escala, y el titular de cada partido sale del play-by-play. Tope ±5 puntos. Un partido sin snap counts publicados queda sin dato, no como ausencias.</dd>
+      <dt>Mercado</dt><dd>Rating implícito en los spreads de las últimas semanas y de la próxima.</dd>
+      <dt>Suerte</dt><dd>Victorias reales menos victorias pitagóricas (exponente 2,37). Ajustados = récord en partidos decididos por 8 puntos o menos.</dd>
+      <dt>Simulación de playoffs</dt><dd>40.000 temporadas: cada partido restante se decide con el margen del PR (más ventaja de campo) y una desviación de 13,5 puntos; cada equipo recibe además un error de ±1,5 puntos por simulación. En las mismas temporadas se juega el cuadro: local el mejor seed, nuevos cruces tras la wild card y Super Bowl en campo neutral. No cuenta el descanso extra del seed 1 ni que se reserven titulares. El simulador interactivo hace 10.000 en tu navegador.</dd>
+      <dt>Desempates</dt><dd>División: head-to-head, % en la división, % en partidos comunes (mínimo 4), % en la conferencia, fuerza de victoria, fuerza de calendario y sorteo. Wild card y orden de campeones: primero se deja un equipo por división; después head-to-head (entre dos, si se enfrentaron; entre tres o más, solo si uno ganó o perdió contra todos), % en la conferencia, % en partidos comunes (mínimo 4), fuerza de victoria, fuerza de calendario y sorteo. Cuando un criterio separa a parte del grupo, el proceso se reinicia con los que quedan. Se omiten los criterios de puntos anotados, que casi nunca deciden.</dd>
+      <dt>Importancia de una baja</dt><dd>Valor posicional (QB 1,6; tackle 1,2; edge 1,15; CB 1,1; WR 1,05; resto entre 0,9 y 1; especialistas menos) × % medio de snaps en los partidos jugados esta temporada. Alta ≥ 0,6 · Media ≥ 0,3 · Baja &lt; 0,3 · Sin snaps = no ha jugado.</dd>
+      <dt>Revisión</dt><dd>Cada martes, al publicar el ranking, la predicción de la jornada se congela (margen del modelo, línea y total de ese momento, métricas previstas) y no se modifica después. CLV: si entre la publicación y el cierre la línea se movió hacia el lado que señalaba el modelo, el modelo captó información antes que el mercado. Lectura de cada partido: compara quién ganó con quién jugó mejor por jugada (EPA neto) para separar fallos de previsión de resultados decididos por ruido (pérdidas, red zone, jugadas sueltas).</dd>
+      <dt>Mov.</dt><dd>Puestos ganados o perdidos frente al ranking publicado la jornada anterior.</dd>
+      <dt>Partidos decisivos</dt><dd>En las temporadas simuladas, diferencia entre las opciones de cada equipo cuando gana ese partido y cuando lo pierde.</dd>
+      <dt>Tiers</dt><dd>Élite ≥ +5 · Contender +2,5/+5 · Sólido 0/+2,5 · Mediocre −2,5/0 · Malo −5/−2,5 · Fondo &lt; −5.</dd>
+    </dl>
+  </details>
 <footer>
   Proyecto personal no oficial, sin relación con la NFL ni con sus equipos. Datos: nflverse (resultados, play-by-play, lesiones, rosters, depth charts) y líneas de mercado; noticias contrastadas con la fuente citada en cada una. Hecho y proyección se distinguen en cada pestaña; los leans son opinión.
 </footer>
