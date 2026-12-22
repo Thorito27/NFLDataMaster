@@ -741,6 +741,16 @@
       if (rendered.comparador) drawCmp();
       if (charts["team-chart"]) renderEquipo($("#team-select").value);
     };
+    // buscador del glosario: sin distinguir mayúsculas ni tildes
+    const plain = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    $("#gl-q").oninput = (e) => {
+      const q = plain(e.target.value.trim()); let n = 0;
+      document.querySelectorAll(".gl section").forEach((sec) => {
+        let k = 0; sec.querySelectorAll("dl > div").forEach((d) => { d.hidden = q !== "" && !plain(d.textContent).includes(q); if (!d.hidden) k++; });
+        sec.hidden = k === 0; n += k;
+      });
+      $("#gl-0").hidden = n > 0;
+    };
     label();
     $("#theme-btn").onclick = () => { const t = dark() ? "light" : "dark"; try { localStorage.setItem("nfldm-tema", t); } catch (e) { /* solo esta visita */ } setTheme(t); };
     // sin elección guardada, sigue al sistema

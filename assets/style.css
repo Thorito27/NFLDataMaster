@@ -212,3 +212,11 @@ table.opp td, table.opp th { padding-left: 5px; padding-right: 5px; min-width: 0
 @media (max-width: 1200px) { .calc { margin: 0 16px 8px; } }
 .news h3.day { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); margin: 10px 0 0; }
 .newsitem a.tl { color: inherit; text-decoration: none; }
+
+.gl-h { font-size: 15px; margin: 22px 0 8px; } .calc summary + .gl-h { margin-top: 14px; }
+#gl-q { width: 100%; max-width: 360px; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-1); color: var(--text-primary); }
+.gl { columns: 2; column-gap: 36px; margin-top: 6px; } .gl h4 { font-size: 13px; margin: 18px 0 4px; break-after: avoid; } .gl dl { margin: 0; }
+.gl dl > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 12px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 13px; break-inside: avoid; }
+.gl dt { margin: 0; } .gl dd { margin: 0; } .gl [hidden] { display: none !important; }
+.gl .eq dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; } .gl .eq dl > div { grid-template-columns: 38px minmax(0, 1fr); gap: 6px; }
+@media (max-width: 860px) { .gl { columns: 1; } } @media (max-width: 480px) { .gl dl > div { grid-template-columns: 104px minmax(0, 1fr); } }
