@@ -107,21 +107,38 @@
     });
     $("#rank-table").innerHTML = h + "</tbody>";
     $("#rank-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#equipo/${tr.dataset.team}`; }));
-    renderEvo(R.slice(0, 5).map((r) => r.team));
+    const top = (n) => () => renderEvo(R.slice(0, n).map((r) => r.team));
+    $("#evo-5").onclick = top(5); $("#evo-10").onclick = top(10); $("#evo-0").onclick = top(0);
+    top(5)();
   }
+  const EVO_MAX = 10;
   let evoSel = [], evoSlot = {};
+  // 8 colores distinguibles; del 9.º en adelante se repite color con línea discontinua
+  const evoColor = (i) => css(SLOTS[i % SLOTS.length]);
+  const evoDash = (i) => (i >= SLOTS.length ? [6, 4] : []);
+  // nombre de cada equipo al final de su línea, separando los que se pisarían
+  const endLabels = { id: "endLabels", afterDatasetsDraw(ch) {
+    const { ctx, chartArea } = ch, H = 14;
+    const L = ch.data.datasets.map((d, i) => { const p = ch.getDatasetMeta(i).data.at(-1); return p && { t: d.label, y: p.y, y0: p.y, x: p.x, c: d.borderColor }; }).filter(Boolean).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < L.length; i++) L[i].y = Math.max(L[i].y, L[i - 1].y + H);
+    let lim = chartArea.bottom; for (let i = L.length - 1; i >= 0; i--) { L[i].y = Math.min(L[i].y, lim); lim = L[i].y - H; }
+    ctx.save(); ctx.font = `600 11px ${Chart.defaults.font.family}`; ctx.textBaseline = "middle"; ctx.lineWidth = 1;
+    L.forEach((l) => { ctx.strokeStyle = l.c; ctx.beginPath(); ctx.moveTo(l.x + 3, l.y0); ctx.lineTo(l.x + 12, l.y); ctx.stroke(); ctx.fillStyle = css("--text-primary"); ctx.fillText(l.t, l.x + 15, l.y); });
+    ctx.restore();
+  } };
   function renderEvo(init) {
     if (init) { evoSel = init; evoSlot = {}; init.forEach((t, i) => { evoSlot[t] = i; }); }
     const R = [...D.ranking].sort((a, b) => a.rk - b.rk);
     $("#evo-pills").innerHTML = R.map((r) => {
       const on = evoSel.includes(r.team);
-      const sw = on ? `<span class="sw" style="background:${css(SLOTS[evoSlot[r.team]])}"></span>` : "";
-      return `<span class="pill ${on ? "on" : ""}" data-team="${esc(r.team)}">${sw}${esc(r.team)}</span>`;
+      const sl = evoSlot[r.team];
+      const sw = on ? `<span class="sw ${sl >= SLOTS.length ? "ring" : ""}" style="background:${evoColor(sl)};border-color:${evoColor(sl)}"></span>` : "";
+      return `<button type="button" class="pill ${on ? "on" : ""}" aria-pressed="${on}" ${!on && evoSel.length >= EVO_MAX ? 'aria-disabled="true"' : ""} data-team="${esc(r.team)}">${sw}${esc(r.team)}</button>`;
     }).join("");
     $("#evo-pills").querySelectorAll(".pill").forEach((p) => p.addEventListener("click", () => {
       const t = p.dataset.team;
       if (evoSel.includes(t)) { evoSel = evoSel.filter((x) => x !== t); delete evoSlot[t]; }
-      else if (evoSel.length < 6) {
+      else if (evoSel.length < EVO_MAX) {
         const used = new Set(Object.values(evoSlot));
         let s = 0; while (used.has(s)) s++;
         evoSel.push(t); evoSlot[t] = s;
@@ -131,15 +148,17 @@
     const weeks = [...new Set(D.pr_historico.map((r) => r.semana))].sort((a, b) => a - b);
     const ds = evoSel.map((t) => {
       const m = {}; D.pr_historico.filter((r) => r.team === t).forEach((r) => { m[r.semana] = r.pr; });
-      const c = css(SLOTS[evoSlot[t]]);
-      return { label: t, data: weeks.map((w) => m[w] ?? null), borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, tension: 0 };
+      const c = evoColor(evoSlot[t]);
+      return { label: t, data: weeks.map((w) => m[w] ?? null), borderColor: c, backgroundColor: c, borderDash: evoDash(evoSlot[t]), borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, tension: 0 };
     });
+    $("#evo-n").textContent = `${evoSel.length} de ${EVO_MAX}${evoSel.length >= EVO_MAX ? " · quita uno para añadir otro" : ""}`;
     mkChart("evo-chart", {
-      type: "line",
+      type: "line", plugins: [endLabels],
       data: { labels: weeks.map((w) => `S${w}`), datasets: ds },
       options: {
         interaction: { mode: "index", intersect: false },
-        plugins: { legend: { position: "top", align: "start", labels: { boxWidth: 12, boxHeight: 3 } },
+        layout: { padding: { right: 44 } },
+        plugins: { legend: { display: false },
           tooltip: { itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
         scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } },
       },
@@ -593,8 +612,22 @@
     window.addEventListener("hashchange", route);
     route();
     // repinta los gráficos si cambia el modo claro/oscuro
-    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-      chartDefaults(); Object.keys(rendered).forEach((k) => { rendered[k] = false; }); route();
+    const root = document.documentElement, dark = () => root.getAttribute("data-theme") === "dark";
+    const label = () => { $("#theme-btn").textContent = dark() ? "☀ Fondo blanco" : "☾ Fondo negro"; };
+    const setTheme = (t) => {
+      root.setAttribute("data-theme", t); label(); chartDefaults();
+      // solo se repintan los gráficos: se conservan equipos, semana y filtros elegidos
+      if (rendered.liga) renderEvo();
+      if (rendered.jornada) renderJornada();
+      if (rendered.revision) { const w = +$("#rev-week").value; renderRevision(); $("#rev-week").value = w; renderRevWeek(w); }
+      if (charts["team-chart"]) renderEquipo($("#team-select").value);
+    };
+    label();
+    $("#theme-btn").onclick = () => { const t = dark() ? "light" : "dark"; try { localStorage.setItem("nfldm-tema", t); } catch (e) { /* solo esta visita */ } setTheme(t); };
+    // sin elección guardada, sigue al sistema
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+      let t = null; try { t = localStorage.getItem("nfldm-tema"); } catch (x) { /* nada guardado */ }
+      if (!t) setTheme(e.matches ? "dark" : "light");
     });
   }
   init();

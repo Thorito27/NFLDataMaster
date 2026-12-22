@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFL Data Master 2026</title>
 <meta name="description" content="Power ranking NFL 2026 con modelo propio: ranking semanal, jornada, clasificación, revisión de predicciones y noticias verificadas.">
+<script>
+  /* antes de pintar: tema guardado o, si no hay, el del sistema */
+  (function () { var t = null; try { t = localStorage.getItem("nfldm-tema"); } catch (e) {}
+    if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t); })();
+</script>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23257de0'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>PR</text></svg>">
 </head>
@@ -14,6 +20,7 @@
     <div class="brand">
       <h1>NFL Data Master 2026</h1>
       <span class="sub" id="meta-line">Cargando datos…</span>
+      <button class="theme" id="theme-btn" type="button"></button>
     </div>
     <nav class="tabs" id="tabs">
       <a href="#liga" data-tab="liga">Liga</a>
@@ -38,7 +45,8 @@
     </div>
     <div class="card">
       <h2>Evolución del Power Rating</h2>
-      <p class="hint">Elige hasta 6 equipos. Por defecto, el top 5 actual. Las semanas pasadas están recalculadas con el modelo actual, así que pueden diferir del ranking que se publicó entonces.</p>
+      <p class="hint">Elige hasta 10 equipos. Por defecto, el top 5 actual. Las semanas pasadas están recalculadas con el modelo actual, así que pueden diferir del ranking que se publicó entonces.</p>
+      <div class="controls"><button id="evo-5">Top 5</button><button id="evo-10">Top 10</button><button id="evo-0">Quitar todos</button><span class="small muted" id="evo-n"></span></div>
       <div class="controls" id="evo-pills"></div>
       <div class="chart-box tall"><canvas id="evo-chart" role="img" aria-label="Evolución semanal del power rating de los equipos seleccionados"></canvas></div>
     </div>
