@@ -231,3 +231,70 @@ table.opp td, table.opp th { padding-left: 5px; padding-right: 5px; min-width: 0
 .pl .ph { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-size: 14px; margin-bottom: 2px; } .pl .ph .tag { flex: none; } .pl .no b { color: var(--neg, var(--text-primary)); }
 .pd { margin: 0; font-size: 13px; } .pd > div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); line-height: 1.45; } .pd dt { font-weight: 600; } .pd dd { margin: 0; }
 @media (max-width: 760px) { .pg { grid-template-columns: minmax(0, 1fr); } .pm button { flex: 1; } }
+
+/* ficha de partido */
+#ficha-tira { display: flex; gap: 6px; overflow-x: auto; margin-top: 10px; padding-bottom: 2px; }
+#ficha-tira a { flex: none; text-decoration: none; color: var(--text-primary); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; font-size: 12px; line-height: 1.35; }
+#ficha-tira a.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+#ficha-tira span { display: block; color: var(--text-secondary); font-size: 11px; }
+#ficha .hero { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px 20px; align-items: center; }
+#ficha .hero .t { display: flex; flex-direction: column; gap: 2px; }
+#ficha .hero .t.r { text-align: right; align-items: flex-end; }
+#ficha .hero .n { font-size: 24px; font-weight: 700; line-height: 1.15; }
+#ficha .hero .c { text-align: center; font-size: 13px; color: var(--text-secondary); }
+#ficha .hero .c b { display: block; font-size: 17px; color: var(--text-primary); }
+#ficha .sideV { border-left: 5px solid var(--v); padding-left: 12px; }
+#ficha .sideL { border-right: 5px solid var(--l); padding-right: 12px; }
+#ficha .pw { display: flex; height: 34px; border-radius: 8px; overflow: hidden; margin: 16px 0 6px; gap: 2px; color: #fff; font-weight: 700; font-size: 14px; }
+#ficha .pw div { display: flex; align-items: center; padding: 0 12px; min-width: 52px; }
+#ficha .pw .a { background: var(--v); color: var(--vo); }
+#ficha .pw .b { background: var(--l); color: var(--lo); justify-content: flex-end; }
+#ficha .facts { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13px; margin-top: 10px; }
+#ficha .facts span { color: var(--text-secondary); }
+#ficha .keys { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 14px; }
+#ficha .keys li { display: grid; grid-template-columns: 116px 1fr; gap: 12px; }
+#ficha .keys li > span { color: var(--text-secondary); font-size: 12px; padding-top: 2px; }
+#ficha .V { color: var(--vt); font-weight: 600; }
+#ficha .L { color: var(--lt); font-weight: 600; }
+#ficha .duel { display: grid; grid-template-columns: 128px minmax(0, 1fr) 104px; gap: 10px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+#ficha .duel .m small { display: block; color: var(--text-secondary); font-size: 11px; }
+#ficha .duel .r { text-align: right; font-size: 12px; }
+#ficha .duel svg, #ficha .full { display: block; width: 100%; height: auto; }
+#ficha .axis { display: grid; grid-template-columns: 128px minmax(0, 1fr) 104px; gap: 10px; font-size: 11px; color: var(--text-secondary); }
+#ficha .axis div { display: flex; justify-content: space-between; }
+#ficha .card h2 .chip { margin-right: 8px; }
+#ficha svg text { font-family: inherit; fill: var(--text-primary); }
+#ficha svg .mu { fill: var(--text-secondary); }
+#ficha .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+#ficha .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+#ficha .qb { display: grid; grid-template-columns: 1fr 132px 1fr; gap: 6px 10px; align-items: center; font-size: 13px; }
+#ficha .qb .lb { text-align: center; color: var(--text-secondary); font-size: 12px; }
+#ficha .hb { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; display: flex; }
+#ficha .hb i { display: block; height: 100%; border-radius: 4px; }
+#ficha .qb .l1 { text-align: right; }
+#ficha .qb .rv .hb { justify-content: flex-end; }
+#ficha .bars { display: grid; grid-template-columns: 120px 1fr 44px; gap: 6px 8px; align-items: center; font-size: 12px; }
+#ficha .bars .num { text-align: right; }
+#ficha .chk { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13px; }
+#ficha .chk li { display: grid; grid-template-columns: 84px 1fr; gap: 10px; align-items: start; }
+#ficha h3.s { font-size: 13px; margin: 14px 0 6px; }
+@media (max-width: 760px) {
+#ficha .two { grid-template-columns: 1fr; }
+#ficha .hero .n { font-size: 17px; }
+#ficha .hero { gap: 8px 10px; }
+#ficha .duel { grid-template-columns: 1fr auto; gap: 2px 8px; padding: 8px 0; }
+#ficha .duel svg { grid-column: 1 / -1; grid-row: 2; }
+#ficha .duel .r { grid-row: 1; grid-column: 2; }
+#ficha .duel .m small { display: inline; margin-left: 6px; }
+#ficha .axis { grid-template-columns: 1fr; }
+#ficha .axis > span { display: none; }
+#ficha .hero { grid-template-columns: 1fr 1fr; }
+#ficha .hero .c { grid-column: 1 / -1; grid-row: 1; margin-bottom: 6px; }
+#ficha .keys li { grid-template-columns: 1fr; gap: 0; }
+#ficha .qb { grid-template-columns: 1fr 92px 1fr; }
+#ficha .bars { grid-template-columns: 104px 1fr 40px; }
+}
+#ficha { margin-top: 16px; }
+.nums > summary { font-size: 14px; font-weight: 600; color: var(--text-primary); margin: 0; }
+.nums { margin-top: 0; }
+.nums .grid2 { margin-top: 14px; }

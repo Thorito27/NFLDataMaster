@@ -15,7 +15,7 @@
       elegido[partido] = t; const p = P[t], riv = t === vis ? loc : vis;
       el.innerHTML = `<h2>Plan de juego</h2>
         <p class="hint">Cómo podría ganar cada equipo según sus fortalezas y las debilidades del rival. Es una lectura de los datos (opinión), no una predicción.</p>
-        <div class="pm" role="tablist" aria-label="Plan de cada equipo">${[vis, loc].map((x) => `<button type="button" role="tab" data-t="${esc(x)}" aria-selected="${x === t}" tabindex="${x === t ? 0 : -1}">Plan de ${esc(nombre(x))}</button>`).join("")}</div>
+        <div class="pm" role="tablist" aria-label="Plan de cada equipo">${[vis, loc].map((x) => `<button type="button" role="tab" style="--accent:var(--${x === vis ? "vt" : "lt"})" data-t="${esc(x)}" aria-selected="${x === t}" tabindex="${x === t ? 0 : -1}">Plan de ${esc(nombre(x))}</button>`).join("")}</div>
         <div role="tabpanel"><p class="pidea">${esc(p.idea)}</p>
         <div class="pg"><section><h3>Con el balón</h3><ul class="pl">${p.ataque.map((i) => item(i)).join("")}${p.evitar ? item(p.evitar, "no") : ""}</ul></section>
         <section><h3>Contra el ataque de ${esc(riv)}</h3><ul class="pl">${p.defensa.map((i) => item(i)).join("")}</ul></section></div>

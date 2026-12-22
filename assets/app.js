@@ -4,7 +4,8 @@
 
   const FILES = ["ranking", "pr_historico", "jornada", "jornada_detalle", "clasificacion", "calendario",
     "comparador", "unidades", "partidos", "depth_chart", "lesiones", "oportunidades", "movimientos",
-    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros", "temporada", "practica"];
+    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros", "temporada", "practica",
+    "duelos", "mapa_pase", "qbs", "contexto", "antecedentes"];
   const D = {};
   const charts = {};
   const TIERS = ["Élite", "Contender", "Sólido", "Mediocre", "Malo", "Fondo"];
@@ -458,23 +459,12 @@
       factRow("División · conferencia", `${esc(CA.div_record)} · ${esc(CA.conf_record)}`, `${esc(CB.div_record)} · ${esc(CB.conf_record)}`), factRow("Contra el spread", esc(A.ats), esc(B.ats)), factRow("Over/under", esc(A.over_under), esc(B.over_under)),
       factRow("Suerte (reales − pitagóricas)", sgn(A.suerte), sgn(B.suerte))], casa ? "En negrita, el split que cuenta en este partido." : "");
   }
+  const oscuro = () => document.documentElement.getAttribute("data-theme") === "dark";
   let pvGame = null;
   function renderPrevia(g) {
     const J = D.jornada, G = J.find((x) => x.partido === g) || J[0]; if (!G) return; pvGame = G.partido;
-    $("#pv-sel").innerHTML = J.map((x) => `<option value="${esc(x.partido)}" ${x.partido === pvGame ? "selected" : ""}>${esc(x.partido)} · ${esc(x.hora_madrid)}</option>`).join("");
-    $("#pv-sel").onchange = () => renderPrevia($("#pv-sel").value);
-    $("#pv-sub").textContent = G.sede || "";
-    const v = G.visitante, l = G.local, A = perfil(v), B = perfil(l), RA = rkOf(v), RB = rkOf(l), CA = D.clasificacion.find((x) => x.team === v), CB = D.clasificacion.find((x) => x.team === l);
-    const kp = (x, y) => `<div class="kpi"><div class="v" style="font-size:18px">${x}</div><div class="l">${y}</div></div>`;
-    $("#pv-top").innerHTML = `<div class="kpis">${kp(fmtLine(l, v, G.linea_local), "Mercado")}${kp(fmtLine(l, v, G.modelo_local), "Modelo")}${kp(num(G.total), "Total")}${kp(`${num(G.implied_visitante)} – ${num(G.implied_local)}`, `Puntos implícitos ${esc(v)} – ${esc(l)}`)}</div>
-      ${G.lean ? `<div class="lean">Lean (opinión): ${esc(G.lean)}</div>` : ""}${G.claves ? `<p class="small" style="margin:10px 0 0">${esc(G.claves)}</p>` : ""}
-      <div class="tablewrap" style="margin-top:10px"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(v)}</th><th class="num">${teamTag(l)}</th></tr></thead><tbody>
-      ${factRow("Power rating", `${sgn(RA.pr, 2)} <span class="muted">(${RA.rk}.º)</span>`, `${sgn(RB.pr, 2)} <span class="muted">(${RB.rk}.º)</span>`, RA.pr > RB.pr ? 0 : 1)}
-      ${factRow("Récord · playoffs", `${esc(RA.record)} · ${pctPO(v, CA.p_playoffs)}`, `${esc(RB.record)} · ${pctPO(l, CB.p_playoffs)}`)}
-      ${factRow("QB", esc(RA.qb), esc(RB.qb))}
-      ${factRow("Bajas importantes (puntos)", num(RA.bajas_hoy), num(RB.bajas_hoy))}
-      <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr></tbody></table></div>`;
-    window.renderPlan($("#plan"), G.partido, v, l, "", (t) => (TEAM[t] || {}).nombre || t, META.actualizado);
+    const v = G.visitante, l = G.local, A = perfil(v), B = perfil(l);
+    window.renderFicha($("#ficha"), $("#ficha-tira"), G.partido, { D, META, TEAM, playoffs: pctPO }, oscuro());
     $("#pv-tables").innerHTML = unidadesCard(v, l) + duo("forma", A, B, true) + duo("presion", A, B, true) + duo("volumen", A, B, true) + llegadaCard(v, l, true) + duo("esquema", A, B, true);
     $("#pv-people").innerHTML = [v, l].map((t) => `<div class="card"><h2>${teamTag(t, true)}</h2><p class="hint" style="margin-top:6px">Reparto de oportunidades en los últimos 4 partidos. Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap">${oppTable(t)}</div><p class="hint" style="margin-top:14px">Informe de práctica, día a día. Quien progresa hacia entrenamiento completo suele jugar; quien empeora al final de la semana, no.</p><div class="tablewrap">${pracTable(t)}</div></div>`).join("");
   }
@@ -503,10 +493,11 @@
         <div class="muted small" style="margin-bottom:6px">${esc(g.sede || "")}</div>
         <div class="row"><span class="muted">Mercado</span><span>${fmtLine(g.local, g.visitante, g.linea_local)} · total ${num(g.total)}</span></div>
         <div class="row"><span class="muted">Modelo</span><span><b>${fmtLine(g.local, g.visitante, g.modelo_local)}</b></span></div>
+        ${has(g.datos_local) ? `<div class="row"><span class="muted">Solo datos</span><span>${fmtLine(g.local, g.visitante, g.datos_local)}</span></div>` : ""}
         <div class="row"><span class="muted">Diferencia</span><span>${diff}</span></div>
         <div class="row"><span class="muted">Puntos implícitos</span><span>${esc(g.visitante)} ${num(g.implied_visitante)} · ${esc(g.local)} ${num(g.implied_local)}</span></div>
         ${g.lean ? `<div class="lean">Lean (opinión): ${esc(g.lean)}</div>` : ""}
-        ${g.claves ? `<div class="claves">${esc(g.claves)}</div>` : ""}<a class="more" href="#jornada/${esc(g.partido)}">Ver previa detallada</a></div>`;
+        ${g.claves ? `<div class="claves">${esc(g.claves)}</div>` : ""}<a class="more" href="#jornada/${esc(g.partido)}">Abrir la ficha del partido</a></div>`;
     }).join("");
     renderPrevia(pvGame);
   }
@@ -576,7 +567,7 @@
     });
     $("#rev-table").innerHTML = h + "</tbody>";
     const q = D.revision_resumen.find((x) => x.semana === w);
-    $("#rev-week-kpis").innerHTML = q ? [[`${q.aciertos_modelo} de ${q.decididos}`, `Ganadores · línea ${q.aciertos_linea}`], [num(q.mae_modelo, 2), `Error medio · línea ${num(q.mae_linea, 2)}`], [esc(q.ats_modelo), "Contra el spread"], [q.leans ? esc(q.leans) : "—", "Leans de confianza media o alta"], [has(q.clv_medio) ? sgn(q.clv_medio, 2) : "—", "CLV medio"]].map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("") : "";
+    $("#rev-week-kpis").innerHTML = q ? [[`${q.aciertos_modelo} de ${q.decididos}`, `Ganadores · línea ${q.aciertos_linea}`], [num(q.mae_modelo, 2), `Error medio · línea ${num(q.mae_linea, 2)}${has(q.mae_datos) ? ` · solo datos ${num(q.mae_datos, 2)}` : ""}`], [esc(q.ats_modelo), "Contra el spread"], [q.leans ? esc(q.leans) : "—", "Leans de confianza media o alta"], [has(q.clv_medio) ? sgn(q.clv_medio, 2) : "—", "CLV medio"]].map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("") : "";
     $("#rev-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { renderRevDetail(w, tr.dataset.g); $("#rev-detail").scrollIntoView({ behavior: "smooth" }); }));
     renderRevDetail(w, rows[0] && rows[0].partido);
   }
@@ -624,8 +615,9 @@
   }
   function cmpChart(a, b) {
     const W = [...new Set(D.pr_historico.map((r) => r.semana))].sort((x, y) => x - y);
+    const kk = window.coloresPartido(a, b, oscuro()), K = [kk.v, kk.l];
     mkChart("cmp-chart", { type: "line", plugins: [endLabels],
-      data: { labels: W.map((w) => `S${w}`), datasets: [a, b].map((t, i) => ({ label: t, data: W.map((w) => (D.pr_historico.find((r) => r.team === t && r.semana === w) || {}).pr ?? null), borderColor: css(SLOTS[i]), backgroundColor: css(SLOTS[i]), borderWidth: 2, pointRadius: 0, pointHoverRadius: 5 })) },
+      data: { labels: W.map((w) => `S${w}`), datasets: [a, b].map((t, i) => ({ label: t, data: W.map((w) => (D.pr_historico.find((r) => r.team === t && r.semana === w) || {}).pr ?? null), borderColor: K[i], backgroundColor: K[i], borderWidth: 2, pointRadius: 0, pointHoverRadius: 5 })) },
       options: { interaction: { mode: "index", intersect: false }, layout: { padding: { right: 44 } }, plugins: { legend: { position: "top", align: "start", labels: { boxWidth: 12, boxHeight: 3 } }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
         scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } } } });
   }
@@ -652,7 +644,7 @@
         <div class="kpi"><div class="v" style="font-size:16px">${esc(R.qb)}</div><div class="l">QB actual</div></div>
         <div class="kpi"><div class="v">${esc(R.ats)}</div><div class="l">ATS · O/U ${esc(R.over_under)}</div></div>
       </div>
-      <p class="small muted" style="margin:0">Casa ${esc(R.casa)} · fuera ${esc(R.fuera)} · últimos 4 ${esc(R.ult4)} (margen ${sgn(R.margen_ult4)}) · contra equipos con récord ganador ${esc(R.vs_ganadores)} · división ${esc(C.div_record)} · conferencia ${esc(C.conf_record)} · puntos ${C.pf}-${C.pa}${R.bajas_nombres ? ` · Bajas: ${esc(R.bajas_nombres)}` : ""}</p>${nx ? `<div class="nx"><b>Próximo partido:</b> ${teamTag(nx.visitante)} @ ${teamTag(nx.local)} · ${esc(nx.hora_madrid)} · mercado ${fmtLine(nx.local, nx.visitante, nx.linea_local)} · modelo ${fmtLine(nx.local, nx.visitante, nx.modelo_local)} · <a href="#jornada/${esc(nx.partido)}">Ver previa detallada</a></div>` : ""}`;
+      <p class="small muted" style="margin:0">Casa ${esc(R.casa)} · fuera ${esc(R.fuera)} · últimos 4 ${esc(R.ult4)} (margen ${sgn(R.margen_ult4)}) · contra equipos con récord ganador ${esc(R.vs_ganadores)} · división ${esc(C.div_record)} · conferencia ${esc(C.conf_record)} · puntos ${C.pf}-${C.pa}${R.bajas_nombres ? ` · Bajas: ${esc(R.bajas_nombres)}` : ""}</p>${nx ? `<div class="nx"><b>Próximo partido:</b> ${teamTag(nx.visitante)} @ ${teamTag(nx.local)} · ${esc(nx.hora_madrid)} · mercado ${fmtLine(nx.local, nx.visitante, nx.linea_local)} · modelo ${fmtLine(nx.local, nx.visitante, nx.modelo_local)} · <a href="#jornada/${esc(nx.partido)}">Abrir la ficha del partido</a></div>` : ""}`;
     const U = D.unidades.find((x) => x.team === t) || {};
     $("#team-units").innerHTML = [["Ataque de pase", "pase_ataque"], ["Ataque de carrera", "carrera_ataque"], ["Defensa contra el pase", "pase_defensa"], ["Defensa contra la carrera", "carrera_defensa"]].map(([l, k]) => `<div class="unit"><span>${l}</span><span class="ubar"><span style="width:${(33 - U[`${k}_rk`]) / 32 * 100}%"></span></span><span class="num"><b>${U[`${k}_rk`]}.º</b> <span class="muted small">${sgn(U[k], 3)}</span></span></div>`).join("");
     const PF = perfil(t);
@@ -660,7 +652,7 @@
     const H = D.pr_historico.filter((r) => r.team === t).sort((a, b) => a.semana - b.semana);
     mkChart("team-chart", {
       type: "line",
-      data: { labels: H.map((r) => `S${r.semana}`), datasets: [{ label: t, data: H.map((r) => r.pr), borderColor: css("--s1"), backgroundColor: css("--s1"), borderWidth: 2, pointRadius: 3, pointHoverRadius: 6, tension: 0 }] },
+      data: { labels: H.map((r) => `S${r.semana}`), datasets: [{ label: t, data: H.map((r) => r.pr), borderColor: window.colorEquipo(t, oscuro()), backgroundColor: window.colorEquipo(t, oscuro()), borderWidth: 2, pointRadius: 3, pointHoverRadius: 6, tension: 0 }] },
       options: { interaction: { mode: "index", intersect: false }, plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` PR ${sgn(c.parsed.y, 2)} · ${H[c.dataIndex].rk}º` } } },
         scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } } },
     });

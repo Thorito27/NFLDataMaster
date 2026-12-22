@@ -1,12 +1,11 @@
-/* Propuesta de ficha visual para preparar un partido. Azul = visitante, naranja = local. */
+/* Ficha visual para preparar un partido. Cada equipo lleva su color (colores.js); visitante a la izquierda, local a la derecha. */
 (function () {
   "use strict";
-  const F = ["jornada", "jornada_detalle", "ranking", "clasificacion", "decisivos", "partidos", "duelos", "mapa_pase", "qbs", "contexto", "antecedentes", "oportunidades", "practica", "temporada", "equipos", "lesiones"];
-  const D = {}, TM = {}; let META = {};
-  const $ = (s) => document.querySelector(s), esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let D = {}, TM = {}, META = {}, PAR = {};
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ok = (v) => v !== null && v !== undefined && v !== "" && !isNaN(v);
   const n = (v, d = 1) => (ok(v) ? Number(v).toFixed(d).replace(".", ",") : "—"), s = (v, d = 1) => (ok(v) ? (v > 0 ? "+" : "") + n(v, d) : "—");
-  const chip = (t) => `<span class="chip" style="display:inline-block;background:${esc((TM[t] || {}).color || "#888")}"></span>`, name = (t) => (TM[t] || {}).nombre || t;
+  const chip = (t) => `<span class="chip" style="display:inline-block;background:${t === PAR.v ? "var(--v)" : t === PAR.l ? "var(--l)" : esc((TM[t] || {}).color || "#888")}"></span>`, name = (t) => (TM[t] || {}).nombre || t;
   const line = (l, v, x) => (Math.abs(x) < 0.05 ? "Igualado" : x > 0 ? `${l} −${n(x)}` : `${v} −${n(-x)}`);
   const phi = (z) => { const k = 1 / (1 + 0.2316419 * Math.abs(z)), p = 0.3989423 * Math.exp(-z * z / 2) * k * (0.3193815 + k * (-0.3565638 + k * (1.781478 + k * (-1.821256 + k * 1.330274)))); return z > 0 ? 1 - p : p; };
   const SD = 13.5, low = (x) => (x.startsWith("TD") ? x : x[0].toLowerCase() + x.slice(1));
@@ -24,7 +23,7 @@
     const rows = duel(at, df).map(({ m, o, d, dif }) => {
       const W = 420, x = (rk) => 16 + (32 - rk) / 31 * (W - 32), xo = x(o.rk), xd = x(d.rk), near = Math.abs(xo - xd) < 25, yo = near ? 14 : 21, yd = near ? 31 : 21;
       const c = Math.abs(dif) < 8 ? "" : dif > 0 ? ca : cd, col = c ? `var(--${c.toLowerCase()})` : "var(--line)";
-      const p = (cx, cy, k, rk) => `<circle cx="${cx}" cy="${cy}" r="12" fill="var(--${k.toLowerCase()})" stroke="var(--surface-1)" stroke-width="2"/><text x="${cx}" y="${cy + 4}" text-anchor="middle" font-size="11.5" font-weight="700" style="fill:var(--surface-1)">${rk}</text>`;
+      const p = (cx, cy, k, rk) => `<circle cx="${cx}" cy="${cy}" r="12" fill="var(--${k.toLowerCase()})" stroke="var(--surface-1)" stroke-width="2"/><text x="${cx}" y="${cy + 4}" text-anchor="middle" font-size="11.5" font-weight="700" style="fill:var(--${k.toLowerCase()}o)">${rk}</text>`;
       return `<div class="duel"><div class="m">${m[1]}<small>${fv(m, o.valor)} · ${fv(m, d.valor)}</small></div><svg viewBox="0 0 ${W} 45" role="img" aria-label="${esc(m[1])}: ataque de ${at} ${o.rk}.º, defensa de ${df} ${d.rk}.º"><line x1="16" x2="${W - 16}" y1="22" y2="22" stroke="var(--line)"/>${near ? "" : `<line x1="${xo}" x2="${xd}" y1="22" y2="22" stroke="${col}" stroke-width="5" opacity=".55"/>`}${p(xd, yd, cd, d.rk)}${p(xo, yo, ca, o.rk)}</svg><div class="r">${c ? `<span class="${c}">Ventaja ${dif > 0 ? at : df}</span>` : `<span class="muted">Parejo</span>`}</div></div>`;
     }).join("");
     return card(`Cuando ataca &nbsp;${chip(at)}${at}`, `<div class="axis"><span></span><div><span>32.º, el peor</span><span>1.º, el mejor</span></div><span></span></div>${rows}<p class="hint" style="margin:8px 0 0"><span class="dot" style="background:var(--${ca.toLowerCase()})"></span>ataque de ${at} · <span class="dot" style="background:var(--${cd.toLowerCase()})"></span>defensa de ${df}. Debajo de cada nombre: lo que hace el ataque · lo que permite la defensa.</p>`);
@@ -95,46 +94,39 @@
     const A = G(v), B = G(l), op = [...new Set(A.map((g) => g.o))].filter((o) => o !== l && B.some((g) => g.o === o)).sort(), f = (L, o) => L.filter((g) => g.o === o).map((g) => `${s(g.d, 0)}${g.f ? " (f)" : ""}`).join(", ");
     return op.length ? `<div class="tablewrap"><table class="small duo"><thead><tr><th>Rival común</th><th class="num">${v}</th><th class="num">${l}</th></tr></thead><tbody>${op.map((o) => `<tr><td class="lab">${chip(o)} ${o}</td><td class="num">${f(A, o)}</td><td class="num">${f(B, o)}</td></tr>`).join("")}</tbody></table></div><p class="hint" style="margin:8px 0 0">Margen final en puntos; (f) = fuera.</p>` : `<p class="empty">Sin rivales comunes esta temporada.</p>`;
   }
-  function draw() {
-    const id = decodeURIComponent(location.hash.slice(1)), G = D.jornada.find((g) => g.partido === id) || D.jornada.find((g) => g.partido === "BUF@DEN") || D.jornada[0], v = G.visitante, l = G.local;
-    $("#strip").innerHTML = D.jornada.map((g) => `<a href="#${esc(g.partido)}" class="${g === G ? "on" : ""}">${esc(g.partido)}<span>${esc(g.hora_madrid)}</span></a>`).join("");
-    const on = $("#strip .on"); if (on) $("#strip").scrollLeft = on.offsetLeft - 60;
+  // op: { D, META, TEAM, version, elegir(id) }; oscuro = tema
+  window.renderFicha = function (el, tira, id, op, oscuro) {
+    D = op.D; META = op.META; TM = op.TEAM;
+    const G = D.jornada.find((g) => g.partido === id) || D.jornada[0], v = G.visitante, l = G.local, K = window.coloresPartido(v, l, oscuro); PAR = { v, l };
+    [["v", K.v], ["l", K.l], ["vt", K.vt], ["lt", K.lt], ["vo", K.vo], ["lo", K.lo]].forEach(([k, c]) => el.style.setProperty(`--${k}`, c));
+    tira.innerHTML = D.jornada.map((g) => `<a href="#jornada/${esc(g.partido)}" class="${g === G ? "on" : ""}" ${g === G ? 'aria-current="true"' : ""}>${esc(g.partido)}<span>${esc(g.hora_madrid)}</span></a>`).join("");
+    const on = tira.querySelector(".on"); if (on) tira.scrollLeft = on.offsetLeft - tira.offsetLeft - 60;
     const rk = (t) => D.ranking.find((r) => r.team === t), RA = rk(v), RB = rk(l), CA = D.clasificacion.find((r) => r.team === v), CB = D.clasificacion.find((r) => r.team === l), X = D.contexto.find((r) => r.partido === G.partido) || {}, JA = D.jornada_detalle.find((r) => r.team === v), JB = D.jornada_detalle.find((r) => r.team === l);
-    const pl = 100 * phi(G.modelo_local / SD), pend = (META.pendientes || []).filter((p) => new RegExp(`\\b(${v}|${l})\\b`).test(p)), techo = { outdoors: "Al aire libre", dome: "Cubierto" }[X.roof] || "Techo retráctil";
+    const pl = 100 * phi(G.modelo_local / SD), pend = (META.pendientes || []).filter((p) => new RegExp(`^(${v}|${l})\\b`).test(p)), techo = { outdoors: "Al aire libre", dome: "Cubierto" }[X.roof] || "Techo retráctil";
     const top = (at, df, c) => { const d = duel(at, df), a = d.filter((x) => x.dif >= 8)[0], b = d.filter((x) => x.dif <= -8)[0]; const t = [];
       if (a) t.push(`<span class="${c}">Donde puede hacer daño:</span> ${low(a.m[1])} (${a.o.rk}.º contra ${a.d.rk}.º)`); if (b) t.push(`<span class="${c === "V" ? "L" : "V"}">donde lo pueden frenar:</span> ${low(b.m[1])} (${b.o.rk}.º contra ${b.d.rk}.º)`); return t.length ? `${t.join("; ")}.` : "Sin una ventaja clara en ningún aspecto."; };
     const dx = G.diferencia, keys = [["Favorito", `${line(l, v, G.modelo_local)} según el modelo; ${line(l, v, G.linea_local)} en el mercado. ${Math.abs(dx) < 2 ? "Coinciden." : `El modelo ve ${n(Math.abs(dx))} puntos mejor a ${dx > 0 ? l : v}.`}`], [`Ataque de ${v}`, top(v, l, "V")], [`Ataque de ${l}`, top(l, v, "L")],
       ["Momento", `En los últimos 4 partidos, ${v} es ${JA.epa_net_ult_rk}.º en EPA neto y ${l}, ${JB.epa_net_ult_rk}.º (en la temporada, ${JA.epa_net_temp_rk}.º y ${JB.epa_net_temp_rk}.º).`]];
     if (Math.abs(X.away_rest - X.home_rest) >= 2) keys.push(["Descanso", `${X.away_rest > X.home_rest ? v : l} llega con ${Math.abs(X.away_rest - X.home_rest)} días más.`]);
+    if (G.claves) keys.push(["Contexto", esc(G.claves)]);
     if (pend.length) keys.push(["Pendiente", pend.map(esc).join("<br>")]);
-    const side = (t, R, C, r, coach, rest) => `<div class="t ${r ? "r sideL" : "sideV"}"><span class="muted small">${r ? "Local" : "Visitante"} · ${R.rk}.º del ranking</span><span class="n">${esc(name(t))}</span><span class="small">${esc(R.record)} · ${r ? `en casa ${esc(R.casa)}` : `fuera ${esc(R.fuera)}`} · ${esc(R.racha)}</span><span class="muted small">${esc(coach || "")} · ${rest} días de descanso</span></div>`;
+    const side = (t, R, C, r, coach, rest) => `<div class="t ${r ? "r sideL" : "sideV"}"><span class="muted small">${r ? "Local" : "Visitante"} · ${R.rk}.º del ranking (PR ${s(R.pr, 1)})</span><span class="n">${esc(name(t))}</span><span class="small">${esc(R.record)} · ${r ? `en casa ${esc(R.casa)}` : `fuera ${esc(R.fuera)}`} · ${esc(R.racha)} · playoffs ${op.playoffs(t, C.p_playoffs)}</span><span class="muted small">${esc(coach || "")} · ${rest} días de descanso</span></div>`;
     const an = D.antecedentes.filter((r) => r.partido === G.partido).sort((a, b) => b.temporada - a.temporada || b.semana - a.semana), T = { REG: "", WC: " · wild card", DIV: " · divisional", CON: " · final de conferencia", SB: " · Super Bowl" };
     const pr = (t) => D.practica.filter((r) => r.team === t).length, chk = [[pr(v) && pr(l), "Informe de práctica", pr(v) && pr(l) ? "Publicado." : "Aún sin publicar para esta semana."], [!pend.length, "QB y dudas", pend.length ? pend.map(esc).join(" ") : "Sin dudas señaladas de QB titular."], [X.roof === "dome", "Tiempo", X.roof === "dome" ? "Estadio cubierto: no influye." : `${techo}. Mirar viento y lluvia el mismo día; la fuente no da previsión.`], [false, "Inactivos", "Se anuncian 90 minutos antes del partido."], [false, "Línea", `Ahora ${line(l, v, G.linea_local)}, total ${n(G.total)}. Comprobar si se ha movido.`]];
-    $("#ficha").innerHTML = `
+    el.innerHTML = `
       <section class="card"><div class="hero">${side(v, RA, CA, false, X.away_coach, X.away_rest)}<div class="c"><b>${esc(G.hora_madrid)}</b>${esc(G.sede)}<br>${techo}</div>${side(l, RB, CB, true, X.home_coach, X.home_rest)}</div>
         <div class="pw" role="img" aria-label="Probabilidad de victoria: ${v} ${n(100 - Math.round(pl), 0)}%, ${l} ${n(Math.round(pl), 0)}%"><div class="a" style="flex:${100 - pl}">${v} ${100 - Math.round(pl)}%</div><div class="b" style="flex:${pl}">${l} ${Math.round(pl)}%</div></div>
-        <div class="facts"><div><span>Mercado</span> <b>${line(l, v, G.linea_local)}</b></div><div><span>Modelo</span> <b>${line(l, v, G.modelo_local)}</b></div><div><span>Total</span> <b>${n(G.total)}</b></div><div><span>Marcador implícito</span> <b>${v} ${n(G.implied_visitante, 0)} – ${n(G.implied_local, 0)} ${l}</b></div></div></section>
+        <div class="facts"><div><span>Mercado</span> <b>${line(l, v, G.linea_local)}</b></div><div><span>Modelo</span> <b>${line(l, v, G.modelo_local)}</b></div>${ok(G.datos_local) ? `<div><span>Solo datos</span> <b>${line(l, v, G.datos_local)}</b></div>` : ""}<div><span>Total</span> <b>${n(G.total)}</b></div><div><span>Marcador implícito</span> <b>${v} ${n(G.implied_visitante, 0)} – ${n(G.implied_local, 0)} ${l}</b></div></div></section>
       ${card("En 30 segundos", `<ul class="keys">${keys.map(([k, t]) => `<li><span>${k}</span><div>${t}</div></li>`).join("")}${G.lean ? `<li><span>Lean (opinión)</span><div>${esc(G.lean)}</div></li>` : ""}</ul>`)}
-      <section class="card" id="plan"></section>
+      <section class="card plan"></section>
       <div class="grid2">${duelCard(v, l, "V", "L")}${duelCard(l, v, "L", "V")}</div>
-      ${card("Dónde lanzar", `<div class="two"><div><h3 class="s">${v} contra la defensa de ${l}</h3>${passMap(v, l, "V", "L")}</div><div><h3 class="s">${l} contra la defensa de ${v}</h3>${passMap(l, v, "L", "V")}</div></div>`, `EPA por pase del ataque más lo que permite la defensa en esa zona, frente a la media de la liga y corregido por muestra. <span class="V">Azul</span> favorece a ${v}, <span class="L">naranja</span> a ${l}; cuanto más intenso, más ventaja. Ojo: el rendimiento por lado del campo casi no se repite de un partido a otro, así que describe lo ocurrido, no lo que pasará. Por eso el plan de juego no lo usa.`)}
+      ${card("Dónde lanzar", `<div class="two"><div><h3 class="s">${v} contra la defensa de ${l}</h3>${passMap(v, l, "V", "L")}</div><div><h3 class="s">${l} contra la defensa de ${v}</h3>${passMap(l, v, "L", "V")}</div></div>`, `EPA por pase del ataque más lo que permite la defensa en esa zona, frente a la media de la liga y corregido por muestra. El color de <span class="V">${v}</span> o de <span class="L">${l}</span> indica a quién favorece; cuanto más intenso, más ventaja. Ojo: el rendimiento por lado del campo casi no se repite de un partido a otro, así que describe lo ocurrido, no lo que pasará. Por eso el plan de juego no lo usa.`)}
       ${card("Quarterbacks", qbCard(G, RA, RB), "Barra más larga = mejor puesto entre los QB con 150 dropbacks o más. En profundidad, más larga = lanza más lejos, que no siempre es mejor.")}
       ${card("El camino hasta aquí", `<div class="two"><div><h3 class="s">${chip(v)} ${v}</h3>${pathChart(v, "V")}</div><div><h3 class="s">${chip(l)} ${l}</h3>${pathChart(l, "L")}</div></div>`, "EPA neto por jugada en cada partido: hacia arriba, jugó mejor que el rival. Barra llena = victoria; vacía = derrota o empate.")}
       <div class="grid2">${card("Cómo juegan", styleChart(v, l), "Las rayas son los 32 equipos: cuanto más cerca del borde, más extremo.")}${card("Quién juega", `<div class="two">${people(v, "v")}${people(l, "l")}</div>`, "Reparto de los últimos 4 partidos.")}</div>
       <div class="grid2">${card("Escenarios", curve(G), "Margen final según el modelo, con la dispersión habitual de la NFL (13,5 puntos).")}${card("Lo que se juega", stake(v, l))}</div>
       <div class="grid2">${card("Antecedentes", an.length ? `<div class="tablewrap"><table class="small"><tbody>${an.map((r) => `<tr><td>${r.temporada}, semana ${r.semana}${T[r.tipo] || ""}</td><td class="num">${r.visitante} ${r.pts_v} – ${r.pts_l} ${r.local}</td></tr>`).join("")}</tbody></table></div>` : `<p class="empty">Sin partidos previos.</p>`, "Últimos cinco cruces. Con otras plantillas pesan poco: son contexto.")}${card("Contra los mismos rivales", common(v, l))}</div>
       ${card("Antes del kickoff", `<ul class="chk">${chk.map(([o, a, b]) => `<li><span class="tag ${o ? "Confirmado" : "Pendiente"}">${o ? "Listo" : "Pendiente"}</span><div><b>${a}.</b> ${b}</div></li>`).join("")}</ul>`)}`;
-    window.renderPlan($("#plan"), G.partido, v, l, "../", name, META.actualizado);
-    document.title = `${G.partido} · Preparar el partido`; window.scrollTo(0, 0);
-  }
-  async function init() {
-    try { META = await (await fetch("../data/meta.json", { cache: "no-store" })).json(); } catch (e) { /* sin meta */ }
-    const q = encodeURIComponent(META.actualizado || "");
-    await Promise.all(F.map(async (f) => { try { const r = await fetch(`../data/${f}.csv?v=${q}`); D[f] = r.ok ? Papa.parse(await r.text(), { header: true, dynamicTyping: true, skipEmptyLines: true }).data : []; } catch (e) { D[f] = []; } }));
-    D.equipos.forEach((r) => { TM[r.team] = r; });
-    const h = document.documentElement, lb = () => { $("#theme-btn").textContent = h.getAttribute("data-theme") === "dark" ? "☀ Fondo blanco" : "☾ Fondo negro"; }; lb();
-    $("#theme-btn").onclick = () => { const t = h.getAttribute("data-theme") === "dark" ? "light" : "dark"; h.setAttribute("data-theme", t); try { localStorage.setItem("nfldm-tema", t); } catch (e) { /* solo esta visita */ } lb(); };
-    addEventListener("hashchange", draw); draw();
-  }
-  init();
+    window.renderPlan(el.querySelector(".plan"), G.partido, v, l, "", name, META.actualizado);
+  };
 })();
