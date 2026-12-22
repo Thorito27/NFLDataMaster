@@ -9,6 +9,7 @@ Web estática con el power ranking NFL 2026 de un modelo propio: ranking semanal
 - `data/*.csv` — datos que genera el modelo en cada actualización (martes, jueves, viernes y sábado).
 - `data/meta.json` — jornada, fecha de actualización y puntos pendientes de confirmar.
 - `data/playoffs.csv`, `data/decisivos*.csv` — simulación del cuadro completo y efecto de cada partido pendiente.
+- `assets/simulador.js`, `data/temporada.csv` — simulador interactivo: seeds con los desempates de la NFL y cuadro según los resultados que elija el usuario.
 - `data/rankings/` — ranking publicado en cada jornada; la columna «Mov.» compara con el anterior.
 - `data/predicciones/` — predicciones congeladas antes del primer partido de cada jornada. No se reescriben.
 

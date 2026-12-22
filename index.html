@@ -55,10 +55,27 @@
       <div class="tablewrap"><table id="po-table"></table></div>
       <p class="hint" style="margin:10px 0 0">Proyección, no un hecho. Supone que el power rating y las bajas de hoy se mantienen, y no tiene en cuenta el descanso extra del seed 1 ni que un equipo reserve titulares. <span id="po-src"></span></p>
     </div>
+    <div class="card" id="sim-card">
+      <h2>Simulador: elige los resultados</h2>
+      <p class="hint">Pulsa el equipo que gana cada partido (otra vez para quitarlo). Los seeds y el cuadro se recalculan al momento con los desempates de la NFL. Los partidos sin elegir no cuentan: si no tocas nada, ves el cuadro de hoy.</p>
+      <div class="controls" id="sim-weeks"></div>
+      <div class="picks" id="sim-games"></div>
+      <div class="controls" style="margin:12px 0 0">
+        <button id="sim-fav">Completar con favoritos</button><button id="sim-rnd">Completar al azar</button><button id="sim-clear">Borrar resultados</button>
+      </div>
+    </div>
     <div class="card">
-      <h2>El cuadro si la temporada acabara hoy</h2>
-      <p class="hint">Probabilidad de victoria del modelo en cada cruce de wild card, en casa del mejor seed. El seed 1 descansa.</p>
-      <div class="grid2" id="po-bracket"></div>
+      <h2 id="sim-title">Cuadro de playoffs</h2>
+      <p class="hint">Pulsa quién pasa en cada cruce. El % es la probabilidad del modelo, en casa del mejor seed y en campo neutral en la Super Bowl. Tras la wild card, el mejor seed recibe al peor que siga vivo.</p>
+      <div id="sim-note"></div>
+      <div class="bracket" id="sim-bracket"></div>
+      <div class="controls" style="margin:12px 0 0"><button id="br-fav">Completar cuadro con favoritos</button><button id="br-clear">Borrar cuadro</button></div>
+      <div class="grid2" id="sim-out" style="margin-top:14px"></div>
+    </div>
+    <div class="card" id="sim-odds-card" hidden>
+      <h2>Probabilidades con tus resultados</h2>
+      <p class="hint" id="sim-odds-hint"></p>
+      <div class="tablewrap"><table id="sim-odds"></table></div>
     </div>
     <div class="card">
       <h2>Partidos decisivos</h2>
@@ -136,6 +153,7 @@
 
 <script src="assets/vendor/papaparse.min.js"></script>
 <script src="assets/vendor/chart.umd.js"></script>
+<script src="assets/simulador.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

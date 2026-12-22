@@ -4,7 +4,7 @@
 
   const FILES = ["ranking", "pr_historico", "jornada", "jornada_detalle", "clasificacion", "calendario",
     "comparador", "unidades", "partidos", "depth_chart", "lesiones", "oportunidades", "movimientos",
-    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros"];
+    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros", "temporada"];
   const D = {};
   const charts = {};
   const TIERS = ["Élite", "Contender", "Sólido", "Mediocre", "Malo", "Fondo"];
@@ -187,16 +187,7 @@
       P.map((r) => `<tr class="click" data-team="${esc(r.team)}"><td>${teamTag(r.team)} <span class="muted small">${esc(r.conferencia)}</span></td><td>${esc(r.record)}</td><td class="num">${r.seed_actual || "—"}</td>${PO.map(([k]) => cell(r, k)).join("")}</tr>`).join("") + "</tbody>";
     $("#po-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#equipo/${tr.dataset.team}`; }));
 
-    const PR = {}; D.ranking.forEach((r) => { PR[r.team] = r.pr; });
-    $("#po-bracket").innerHTML = ["AFC", "NFC"].map((c) => {
-      const s = {}; D.clasificacion.filter((r) => r.conferencia === c && r.seed_actual).forEach((r) => { s[r.seed_actual] = r.team; });
-      const rows = [[2, 7], [3, 6], [4, 5]].map(([h, a]) => {
-        const p = 100 * phi((PR[s[h]] - PR[s[a]] + HFA) / SD);
-        const side = (k, v) => `<div class="row"><span><span class="muted">${k}</span> ${teamTag(s[k])}</span><span>${v >= 50 ? `<b>${num(v, 0)}%</b>` : `${num(v, 0)}%`}</span></div>`;
-        return `<div class="match">${side(h, p)}${side(a, 100 - p)}</div>`;
-      }).join("");
-      return `<div><h3 class="conf">${c}</h3><div class="match"><div class="row"><span><span class="muted">1</span> ${teamTag(s[1])}</span><span class="muted">descansa</span></div></div>${rows}</div>`;
-    }).join("");
+    initSim();
 
     const weeks = [...new Set(D.decisivos.map((r) => r.semana))].sort((a, b) => a - b);
     $("#dec-week").innerHTML = weeks.map((w) => `<option value="${w}">Semana ${w}</option>`).join("");
@@ -229,6 +220,143 @@
     }).join("");
     $("#dec-none").textContent = nada.length ? `Sin efecto apreciable en playoffs, división o seed 1: ${nada.join(", ")}.` : "";
   }
+
+  // ---------- Simulador ----------
+  // picks: {"16|BUF|DEN": "BUF"}; br: {"BUF-NE": "BUF"} (cruce de playoffs -> ganador; se conserva si el cruce se repite)
+  const LS = "nfldm-sim-2026";
+  let sim = { picks: {}, br: {} }, simWeek = null, simRun = 0, BASE_J = [], REM = [], PRT = {};
+  const gkey = (g) => `${g.semana}|${g.visitante}|${g.local}`;
+  const saveSim = () => { try { localStorage.setItem(LS, JSON.stringify(sim)); } catch (e) { /* sin almacenamiento: solo dura la visita */ } };
+  function initSim() {
+    if (!D.temporada.length) { $("#sim-card").hidden = true; return; }
+    try { const x = JSON.parse(localStorage.getItem(LS)); if (x && x.picks && x.br) sim = x; } catch (e) { /* nada guardado */ }
+    D.ranking.forEach((r) => { PRT[r.team] = r.pr; });
+    const jug = (g) => g.pts_local !== null && g.pts_local !== "" && g.pts_local !== undefined;
+    BASE_J = D.temporada.filter(jug).map((g) => [SIM.IDX[g.local], SIM.IDX[g.visitante], g.pts_local > g.pts_visitante ? 1 : g.pts_local < g.pts_visitante ? 0 : 0.5]);
+    REM = D.temporada.filter((g) => !jug(g));
+    const vivas = new Set(REM.map(gkey));
+    Object.keys(sim.picks).forEach((k) => { if (!vivas.has(k)) delete sim.picks[k]; });   // partidos ya jugados: manda el resultado real
+    const ws = [...new Set(REM.map((g) => g.semana))];
+    simWeek = ws[0] ?? null;
+    if (!REM.length) $("#sim-card").hidden = true;
+    const fill = (f) => { REM.forEach((g) => { const k = gkey(g); if (!sim.picks[k]) sim.picks[k] = f(g) ? g.local : g.visitante; }); drawSim(); };
+    $("#sim-fav").onclick = () => fill((g) => g.p_local >= 50);
+    $("#sim-rnd").onclick = () => fill((g) => Math.random() * 100 < g.p_local);
+    $("#sim-clear").onclick = () => { sim.picks = {}; drawSim(); };
+    $("#br-clear").onclick = () => { sim.br = {}; drawSim(); };
+    $("#br-fav").onclick = () => { const b = buildBracket(simSeeds().seeds, true); b.forEach((m) => { if (m.a) sim.br[m.key] = m.win; }); drawSim(); };
+    drawSim();
+  }
+  function simGames() {
+    const extra = REM.filter((g) => sim.picks[gkey(g)]).map((g) => [SIM.IDX[g.local], SIM.IDX[g.visitante], sim.picks[gkey(g)] === g.local ? 1 : 0]);
+    return BASE_J.concat(extra);
+  }
+  function simSeeds() {
+    const dif = {}; D.clasificacion.forEach((r) => { dif[SIM.IDX[r.team]] = r.dif; });
+    let azar = false;
+    const s = SIM.seeds(simGames(), (G) => { azar = true; return [...G].sort((a, b) => dif[b] - dif[a])[0]; });
+    return { seeds: s.map((l) => l.map((i) => SIM.TEAMS[i])), azar };
+  }
+  const pWin = (a, b, hfa) => 100 * phi((PRT[a] - PRT[b] + hfa) / SD);
+  // lista de cruces; a = mejor seed (local). auto: completa los que falten con el favorito
+  function buildBracket(S, auto) {
+    const out = [], champs = [];
+    const play = (id, c, a, b, hfa) => {
+      const m = { id, c, a: a && a.t, b: b && b.t, sa: a && a.n, sb: b && b.n };
+      if (a && b) {
+        m.key = [a.t, b.t].sort().join("-"); m.p = pWin(a.t, b.t, hfa);
+        const w = sim.br[m.key]; m.win = w === a.t || w === b.t ? w : auto ? (m.p >= 50 ? a.t : b.t) : null;
+      }
+      out.push(m); return m.win ? (m.win === a.t ? a : b) : null;
+    };
+    S.forEach((l, c) => {
+      const s = l.map((t, i) => ({ t, n: i + 1 }));
+      const w = SIM.WC.map(([i, j], k) => play(`wc${k}`, c, s[i], s[j], HFA));
+      const v = w.every(Boolean) ? [s[0], ...w].sort((x, y) => x.n - y.n) : null;
+      const pares = v ? SIM.ronda(v) : [[s[0], null], [null, null]];
+      const d = pares.map(([x, y], k) => play(`div${k}`, c, x, y, HFA));
+      const f = d.every(Boolean) ? d.sort((x, y) => x.n - y.n) : [d.find(Boolean) || null, null];
+      champs[c] = play("conf", c, f[0], f[1], HFA);
+    });
+    play("sb", 2, champs[0] || null, champs[1] || null, 0);
+    return out;
+  }
+  function drawSim() {
+    saveSim();
+    // resultados
+    const ws = [...new Set(REM.map((g) => g.semana))];
+    const n = (w) => REM.filter((g) => g.semana === w && sim.picks[gkey(g)]).length;
+    $("#sim-weeks").innerHTML = ws.map((w) => `<button class="${w === simWeek ? "on" : ""}" data-w="${w}">Semana ${w} <span class="muted small">${n(w)}/${REM.filter((g) => g.semana === w).length}</span></button>`).join("");
+    $("#sim-weeks").querySelectorAll("button").forEach((b) => { b.onclick = () => { simWeek = +b.dataset.w; drawSim(); }; });
+    $("#sim-games").innerHTML = REM.filter((g) => g.semana === simWeek).map((g) => {
+      const k = gkey(g), p = sim.picks[k];
+      const bt = (t, pr) => `<button class="pk ${p === t ? "win" : p ? "lose" : ""}" aria-pressed="${p === t}" data-k="${esc(k)}" data-t="${esc(t)}">${teamTag(t)}<span class="pp">${num(pr, 0)}%</span></button>`;
+      return `<div class="pick">${bt(g.visitante, 100 - Math.round(g.p_local))}<span class="at">@</span>${bt(g.local, Math.round(g.p_local))}</div>`;
+    }).join("");
+    $("#sim-games").querySelectorAll("button").forEach((b) => { b.onclick = () => { const k = b.dataset.k; if (sim.picks[k] === b.dataset.t) delete sim.picks[k]; else sim.picks[k] = b.dataset.t; drawSim(); }; });
+
+    // seeds y cuadro
+    const { seeds: S, azar } = simSeeds();
+    const np = Object.keys(sim.picks).length;
+    $("#sim-title").textContent = !np ? "Cuadro de playoffs de hoy" : np === REM.length ? "Cuadro final con tus resultados" : `Cuadro con tus resultados (${np} de ${REM.length} partidos elegidos)`;
+    $("#sim-note").innerHTML = azar ? `<p class="hint">Hay un empate que llega a los criterios de puntos de la NFL, que aquí no se simulan: se ha resuelto con la diferencia de puntos de hoy.</p>` : "";
+    const rec = {}; const add = (t, r) => { const x = rec[t] || (rec[t] = [0, 0, 0]); x[r === 1 ? 0 : r === 0 ? 1 : 2]++; };
+    simGames().forEach(([h, a, r]) => { add(SIM.TEAMS[h], r); add(SIM.TEAMS[a], 1 - r); });
+    const recs = (t) => { const x = rec[t]; return `${x[0]}-${x[1]}${x[2] ? `-${x[2]}` : ""}`; };
+    const B = buildBracket(S, false);
+    const row = (m, t, seed, p, espera) => !t ? `<div class="bt empty-slot">${espera}</div>` :
+      `<button class="bt ${m.win === t ? "win" : m.win ? "lose" : ""}" ${m.a && m.b ? "" : "disabled"} aria-pressed="${m.win === t}" data-key="${esc(m.key || "")}" data-t="${esc(t)}"><span class="sd">${seed}</span>${teamTag(t)}<span class="pp">${p === undefined ? "" : `${num(p, 0)}%`}</span></button>`;
+    const box = (m, espera) => `<div class="bm">${row(m, m.a, m.sa, m.p === undefined ? undefined : Math.round(m.p), espera)}${row(m, m.b, m.sb, m.p === undefined ? undefined : 100 - Math.round(m.p), espera)}</div>`;
+    const of = (c, pre) => B.filter((m) => m.c === c && m.id.startsWith(pre));
+    const sb = B.find((m) => m.id === "sb");
+    const conf = (c, name) => `<div class="rd wc c${c}"><h3>${name} · Wild card</h3><div class="bm bye"><div class="bt"><span class="sd">1</span>${teamTag(S[c][0])}<span class="pp">descansa</span></div></div>${of(c, "wc").map((m) => box(m)).join("")}</div>
+      <div class="rd dv c${c}"><h3>Divisional</h3>${of(c, "div").map((m) => box(m, "Por decidir")).join("")}</div>
+      <div class="rd cf c${c}"><h3>Final ${name}</h3>${of(c, "conf").map((m) => box(m, "Por decidir")).join("")}</div>`;
+    $("#sim-bracket").innerHTML = conf(0, "AFC") + conf(1, "NFC") +
+      `<div class="rd sb"><h3>Super Bowl</h3>${box({ ...sb }, "Por decidir")}${sb.win ? `<div class="champ"><span class="muted small">Campeón</span>${teamTag(sb.win, true)}</div>` : ""}</div>`;
+    $("#sim-bracket").querySelectorAll("button.bt").forEach((b) => { b.onclick = () => { const k = b.dataset.key; if (sim.br[k] === b.dataset.t) delete sim.br[k]; else sim.br[k] = b.dataset.t; drawSim(); }; });
+    const hoy = {}; D.clasificacion.forEach((r) => { if (r.seed_actual) hoy[r.team] = r.seed_actual; });
+    $("#sim-out").innerHTML = S.map((l, c) => {
+      const entra = l.filter((t) => !hoy[t]), sale = D.clasificacion.filter((r) => r.conferencia === (c ? "NFC" : "AFC") && r.seed_actual && !l.includes(r.team)).map((r) => r.team);
+      return `<div><h3 class="conf">Seeds ${c ? "NFC" : "AFC"}</h3><p class="small" style="margin:0">${l.map((t, i) => `${i + 1}. <b>${esc(t)}</b> ${recs(t)}`).join(" · ")}</p>${entra.length || sale.length ? `<p class="small muted" style="margin:4px 0 0">Respecto a hoy: ${entra.length ? `entra ${entra.join(", ")}` : ""}${entra.length && sale.length ? "; " : ""}${sale.length ? `sale ${sale.join(", ")}` : ""}.</p>` : ""}</div>`;
+    }).join("");
+    odds(np);
+  }
+  // Monte Carlo en el navegador: respeta los resultados elegidos y simula el resto y el cuadro
+  function odds(np) {
+    const id = ++simRun, card = $("#sim-odds-card");
+    card.hidden = !np; if (!np) return;
+    const N = 10000, T = 32, K = ["p_playoffs", "p_division", "p_seed1", "p_super_bowl", "p_campeon"];
+    const cnt = K.map(() => new Float64Array(T)), pr = SIM.TEAMS.map((t) => PRT[t]);
+    const G = REM.map((g) => { const p = sim.picks[gkey(g)]; return { h: SIM.IDX[g.local], a: SIM.IDX[g.visitante], f: p ? (p === g.local ? 1 : 0) : null, x: g.neutral ? 0 : HFA }; });
+    const nor = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+    const rnd = (g) => g[Math.floor(Math.random() * g.length)];
+    $("#sim-odds-hint").textContent = "Calculando…";
+    let n = 0;
+    const paso = () => {
+      if (id !== simRun) return;
+      for (let q = 0; q < 1000; q++, n++) {
+        const r = pr.map((v) => v + 1.5 * nor());
+        const S = SIM.seeds(BASE_J.concat(G.map((g) => [g.h, g.a, g.f !== null ? g.f : (r[g.h] - r[g.a] + g.x + SD * nor() > 0 ? 1 : 0)])), rnd);
+        const fin = S.map((l) => {
+          l.forEach((t, i) => { cnt[0][t]++; if (i < 4) cnt[1][t]++; }); cnt[2][l[0]]++;
+          const g = (i, j) => (r[l[i]] - r[l[j]] + HFA + SD * nor() > 0 ? i : j);
+          let v = [0, ...SIM.WC.map(([i, j]) => g(i, j))].sort((a, b) => a - b);
+          v = SIM.ronda(v).map(([i, j]) => g(i, j)).sort((a, b) => a - b);
+          const w = l[g(v[0], v[1])]; cnt[3][w]++; return w;
+        });
+        cnt[4][r[fin[0]] - r[fin[1]] + SD * nor() > 0 ? fin[0] : fin[1]]++;
+      }
+      if (n < N) { setTimeout(paso, 0); return; }
+      const base = {}; D.playoffs.forEach((r) => { base[r.team] = r; });
+      const rows = SIM.TEAMS.map((t, i) => ({ t, v: cnt.map((c) => 100 * c[i] / N) })).filter((r) => r.v[0] > 0 || base[r.t].p_playoffs > 0).sort((a, b) => b.v[4] - a.v[4] || b.v[0] - a.v[0]);
+      const dl = (v, b) => { const d = v - b; return Math.abs(d) < 2 ? "" : ` <span class="${d > 0 ? "mov-up" : "mov-down"} small">${d > 0 ? "▲" : "▼"}${num(Math.abs(d), 0)}</span>`; };
+      $("#sim-odds-hint").textContent = `${N.toLocaleString("es-ES", { useGrouping: "always" })} simulaciones que respetan los ${np} resultados que has elegido. Las flechas son el cambio en puntos frente a la proyección actual (solo de 2 o más). No usa lo que marques en el cuadro.`;
+      $("#sim-odds").innerHTML = `<thead><tr><th>Equipo</th>${["Playoffs", "División", "Seed 1", "Super Bowl", "Campeón"].map((l) => `<th class="num">${l}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr><td>${teamTag(r.t)}</td>${r.v.map((v, k) => `<td class="num">${pctSim(v, np === REM.length && k < 3)}${dl(v, base[r.t][K[k]])}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    };
+    setTimeout(paso, 150);
+  }
+  const pctSim = (v, cerrado) => (cerrado && v === 100 ? "100%" : pct(v));   // 100% solo si ya no queda nada por jugar
 
   // ---------- Jornada ----------
   const DET = [
