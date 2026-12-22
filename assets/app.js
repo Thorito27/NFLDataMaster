@@ -4,7 +4,7 @@
 
   const FILES = ["ranking", "pr_historico", "jornada", "jornada_detalle", "clasificacion", "calendario",
     "comparador", "unidades", "partidos", "depth_chart", "lesiones", "oportunidades", "movimientos",
-    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros", "temporada"];
+    "noticias", "revision", "revision_resumen", "equipos", "playoffs", "decisivos", "decisivos_terceros", "temporada", "practica"];
   const D = {};
   const charts = {};
   const TIERS = ["Élite", "Contender", "Sólido", "Mediocre", "Malo", "Fondo"];
@@ -93,16 +93,16 @@
     const pend = META.pendientes || [];
     $("#liga-pend").innerHTML = pend.length ? `<div class="kpi" style="margin-bottom:12px"><div class="l">Pendiente de confirmar</div><ul class="small" style="margin:6px 0 0;padding-left:18px">${pend.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>` : "";
     const maxAbs = 15;
-    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th>Récord</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
+    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th>Récord</th><th class="num" title="Victorias que tocarían por puntos a favor y en contra">Pitag.</th><th class="num">Suerte</th><th title="Partidos a 8 puntos o menos">Ajustados</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
     let tier = null;
     R.forEach((r) => {
-      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="12"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
+      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="15"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
       const w = Math.min(Math.abs(r.pr), maxAbs) / maxAbs * 50;
       const fill = r.pr >= 0 ? `left:50%;width:${w}%;background:var(--pos)` : `left:${50 - w}%;width:${w}%;background:var(--neg)`;
       const mov = r.mov > 0 ? `<span class="mov-up">▲${r.mov}</span>` : r.mov < 0 ? `<span class="mov-down">▼${-r.mov}</span>` : `<span class="muted">=</span>`;
       h += `<tr class="click" data-team="${esc(r.team)}"><td class="num">${r.rk}</td><td class="num">${mov}</td><td>${teamTag(r.team)} <span class="muted small">${esc(teamName(r.team))}</span></td>
         <td><div class="bar"><div class="mid"></div><div class="fill" style="${fill}"></div></div></td><td class="num"><b>${sgn(r.pr, 2)}</b></td>
-        <td>${esc(r.record)}</td><td>${form(r.ultimos5)}</td><td>${esc(r.racha)}</td><td class="small">${esc(r.qb)}</td>
+        <td>${esc(r.record)}</td><td class="num">${num(r.pitagoricas)}</td><td class="num">${Math.abs(r.suerte) >= 2 ? `<b>${sgn(r.suerte)}</b>` : sgn(r.suerte)}</td><td>${esc(r.ajustados)}</td><td>${form(r.ultimos5)}</td><td>${esc(r.racha)}</td><td class="small">${esc(r.qb)}</td>
         <td class="num" title="${esc(r.bajas_nombres)}">${num(r.bajas_hoy, 2)}</td><td>${esc(r.ats)}</td><td>${esc(r.over_under)}</td></tr>`;
     });
     $("#rank-table").innerHTML = h + "</tbody>";
@@ -176,18 +176,29 @@
       const divs = [...new Set(rows.map((r) => r.division))].sort();
       divs.forEach((dv) => {
         const dr = rows.filter((r) => r.division === dv).sort((a, b) => b.pct - a.pct || b.dif - a.dif);
-        h += `<div class="tablewrap"><table><thead><tr><th>${esc(dv)}</th><th>Récord</th><th>Div</th><th class="num">Dif</th><th>Playoffs</th><th class="num">División</th><th class="num">Seed 1</th><th class="num">V proy.</th></tr></thead><tbody>`;
+        h += `<div class="tablewrap"><table><thead><tr><th>${esc(dv)}</th><th>Récord</th><th>Div</th><th>Conf</th><th class="num">PF</th><th class="num">PC</th><th class="num">Dif</th><th>Playoffs</th><th class="num">División</th><th class="num">Seed 1</th><th class="num">V proy.</th><th class="num" title="PR medio de los rivales que quedan: positivo = calendario difícil">Cal. rest.</th></tr></thead><tbody>`;
         dr.forEach((r) => {
-          h += `<tr class="click" data-team="${esc(r.team)}"><td>${teamTag(r.team)}${r.seed_actual ? ` <span class="muted small">(${r.seed_actual})</span>` : ""}</td><td>${esc(r.record)}</td><td>${esc(r.div_record)}</td><td class="num">${sgn(r.dif, 0)}</td>
-            <td><span class="pbar"><span style="width:${r.p_playoffs}%"></span></span>${pctPO(r.team, r.p_playoffs)}</td><td class="num">${pctDiv(r.team, r.p_division)}</td><td class="num">${pct(r.p_seed1)}</td><td class="num">${num(r.victorias_proy, 1)}</td></tr>`;
+          h += `<tr class="click" data-team="${esc(r.team)}"><td>${teamTag(r.team)}${r.seed_actual ? ` <span class="muted small">(${r.seed_actual})</span>` : ""}</td><td>${esc(r.record)}</td><td>${esc(r.div_record)}</td><td>${esc(r.conf_record)}</td><td class="num">${r.pf}</td><td class="num">${r.pa}</td><td class="num">${sgn(r.dif, 0)}</td>
+            <td><span class="pbar"><span style="width:${r.p_playoffs}%"></span></span>${pctPO(r.team, r.p_playoffs)}</td><td class="num">${pctDiv(r.team, r.p_division)}</td><td class="num">${pct(r.p_seed1)}</td><td class="num">${num(r.victorias_proy, 1)}</td><td class="num">${sgn(r.sos_restante)}</td></tr>`;
         });
         h += `</tbody></table></div><div style="height:10px"></div>`;
       });
-      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con el power rating y los criterios de desempate de la NFL. ✓ = ya conseguido. Es una proyección, no un hecho.</p></div>`;
+      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con el power rating y los criterios de desempate de la NFL. ✓ = ya conseguido. Cal. rest. = PR medio de los rivales que quedan (positivo = difícil). Es una proyección, no un hecho.</p></div>`;
     });
     $("#standings").innerHTML = out;
+    renderSeedDist();
     $("#standings").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#equipo/${tr.dataset.team}`; }));
   }
+
+  function renderSeedDist() {
+    $("#seed-dist").innerHTML = ["AFC", "NFC"].map((c) => {
+      const rows = D.clasificacion.filter((r) => r.conferencia === c && r.p_playoffs > 0);
+      const med = (r) => [1, 2, 3, 4, 5, 6, 7].reduce((s, k) => s + k * r[`p_s${k}`], 0) + 8 * (100 - r.p_playoffs);
+      rows.sort((a, b) => med(a) - med(b));
+      return `<div class="tablewrap"><table class="small"><thead><tr><th>${c}</th>${[1, 2, 3, 4, 5, 6, 7].map((k) => `<th class="num">${k}</th>`).join("")}<th class="num">Fuera</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${teamTag(r.team)}</td>${[1, 2, 3, 4, 5, 6, 7].map((k) => heat(r[`p_s${k}`], r[`p_s${k}`] ? pct(r[`p_s${k}`]) : `<span class="muted">·</span>`)).join("")}<td class="num muted">${r.p_playoffs >= 100 || clinch(r.team) ? "·" : pct(100 - r.p_playoffs)}</td></tr>`).join("")}</tbody></table></div>`;
+    }).join("");
+  }
+  const heat = (v, txt) => `<td class="num heat"><span class="fillh" style="opacity:${(Math.min(v, 100) / 100 * 0.42).toFixed(3)}"></span><span class="valh">${txt}</span></td>`;
 
   // ---------- Playoffs ----------
   const PO = [["p_playoffs", "Playoffs"], ["p_division", "División"], ["p_seed1", "Seed 1"], ["p_ronda_div", "Divisional"],
@@ -378,12 +389,88 @@
   const pctSim = (v, cerrado) => (cerrado && v === 100 ? "100%" : pct(v));   // 100% solo si ya no queda nada por jugar
 
   // ---------- Jornada ----------
-  const DET = [
-    ["EPA neto (temporada)", "epa_net_temp", 3], ["EPA neto (últimas 4)", "epa_net_ult", 3],
-    ["EPA ataque", "epa_off_temp", 3], ["EPA defensa (menos es mejor)", "epa_def_temp", 3],
-    ["Pase en situación neutral %", "pase_neutral", 1], ["PROE %", "proe", 1], ["Segundos por jugada", "seg_jugada", 1],
-    ["Presión generada %", "presion_gen", 1], ["Presión permitida %", "presion_perm", 1], ["Blitz defensivo %", "blitz_def", 1],
-  ];
+  // [etiqueta, columna, decimales, dir, signo]  dir: 1 más es mejor · -1 menos es mejor · 0 descriptivo · 2 descriptivo, puesto 1 = más rápido · null sin puesto
+  const MET = {
+    volumen: ["Volumen y ritmo", [["Jugadas por partido", "jugadas_pp", 1, 0], ["Jugadas permitidas por partido", "jugadas_permitidas_pp", 1, 0], ["Segundos por jugada (1.º = más rápido)", "seg_jugada", 1, 2],
+      ["Pase total %", "pase_total", 1, 0], ["Pase en situación neutral %", "pase_neutral", 1, 0], ["PROE (pase sobre lo esperado)", "proe", 1, 0, 1]],
+      [["Jugadas proyectadas", "jugadas_proy", 0, null], ["Pases proyectados", "pases_proy", 0, null]],
+      "Neutral: 1.er y 2.º down, partido abierto (20-80%) y fuera de los dos últimos minutos de cada parte."],
+    presion: ["Protección y presión", [["Presión permitida %", "presion_perm", 1, -1], ["Sacks permitidos %", "sack_perm", 1, -1], ["Presión que genera %", "presion_gen", 1, 1], ["Sacks que genera %", "sack_gen", 1, 1], ["Blitz de su defensa %", "blitz_def", 1, 0]],
+      [["Cruce de presión", "cruce_presion", 1, null, 1], ["Cruce de sacks", "cruce_sack", 1, null, 1], ["Blitz que le hace el rival %", "blitz_rival", 1, null]],
+      "Cruce: lo que concede su línea más lo que genera la defensa rival, en puntos porcentuales frente a la media. Positivo = su QB recibirá más presión de lo habitual."],
+    forma: ["Forma (EPA por jugada)", [["Neto, temporada", "epa_net_temp", 3, 1, 1], ["Neto, últimos 4", "epa_net_ult", 3, 1, 1], ["Tendencia (últimos 4 − temporada)", "tendencia", 3, 1, 1], ["Ataque, temporada", "epa_off_temp", 3, 1, 1], ["Ataque, últimos 4", "epa_off_ult", 3, 1, 1],
+      ["Defensa permitida, temporada", "epa_def_temp", 3, -1, 1], ["Defensa permitida, últimos 4", "epa_def_ult", 3, -1, 1]], [], "Sin garbage time. En defensa, cuanto más bajo, mejor."],
+    esquema: ["Esquema", [["Play action %", "play_action", 1, 0], ["Motion %", "motion", 1, 0], ["Screen %", "screen", 1, 0], ["No-huddle %", "no_huddle", 1, 0], ["Pass rushers de su defensa", "rushers_def", 2, 0], ["Box de su defensa ante la carrera", "box_def_carrera", 2, 0], ["Box que encuentra su carrera", "box_atq_carrera", 2, 0]],
+      [["Box del rival frente a la media", "box_cruce", 2, null, 1]], "Charting de FTN. Box = defensores cerca de la línea."],
+  };
+  const has = (v) => !(v === null || v === undefined || v === "" || isNaN(v));
+  const mval = (r, [, k, d, dir, sg]) => {
+    if (!r || !has(r[k])) return "—";
+    const v = sg ? sgn(r[k], d) : num(r[k], d), rk = r[`${k}_rk`];
+    return dir === null || !has(rk) ? v : `${v} <span class="muted">(${dir === -1 || dir === 2 ? 33 - rk : rk}.º)</span>`;
+  };
+  // dos equipos en paralelo; en negrita el mejor solo en métricas de rendimiento
+  function duo(id, a, b, cruces) {
+    const [tit, base, cr, nota] = MET[id], rows = cruces ? [...base, ...cr] : base;
+    return `<div class="card"><h2>${tit}</h2><div class="tablewrap"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(a.team)}</th><th class="num">${teamTag(b.team)}</th></tr></thead><tbody>${rows.map((m) => {
+      const [l, k, , dir] = m, x = a[k], y = b[k], g = (dir === 1 || dir === -1) && has(x) && has(y) && x !== y ? ((x - y) * dir > 0 ? 0 : 1) : -1;
+      const c = (r, i) => `<td class="num">${g === i ? `<b>${mval(r, m)}</b>` : mval(r, m)}</td>`;
+      return `<tr><td class="lab">${l}</td>${c(a, 0)}${c(b, 1)}</tr>`;
+    }).join("")}</tbody></table></div>${id === "presion" && !cruces ? "" : `<p class="hint" style="margin:8px 0 0">${nota}</p>`}</div>`;
+  }
+  const perfil = (t) => D.jornada_detalle.find((r) => r.team === t);
+  function cruce(a, b) {   // ventaja de cada ataque frente a la defensa rival
+    const d = D.comparador.find((x) => x.equipo_a === a && x.equipo_b === b);
+    if (d) return { neutral: d.margen_neutral, casaA: d.margen_casa_a, casaB: d.margen_casa_b, pA: d.p_a_neutral, vpa: d.ventaja_pase_a, vca: d.ventaja_carrera_a, vpb: d.ventaja_pase_b, vcb: d.ventaja_carrera_b };
+    const r = D.comparador.find((x) => x.equipo_a === b && x.equipo_b === a);
+    return r ? { neutral: -r.margen_neutral, casaA: -r.margen_casa_b, casaB: -r.margen_casa_a, pA: 100 - r.p_a_neutral, vpa: r.ventaja_pase_b, vca: r.ventaja_carrera_b, vpb: r.ventaja_pase_a, vcb: r.ventaja_carrera_a } : {};
+  }
+  const oppTable = (t) => {
+    const O = D.oportunidades.filter((r) => r.team === t);
+    return O.length ? `<table class="small opp"><thead><tr><th>Jugador</th><th>Pos</th><th class="num">Snap %</th><th class="num" title="Targets">Tgt</th><th class="num" title="Target share">Tgt %</th><th class="num" title="Cuota de air yards">Air %</th><th class="num" title="Carries">Car</th><th class="num" title="Cuota de carries">Car %</th><th class="num" title="Targets y carries dentro de la 20">RZ</th></tr></thead><tbody>${O.map((r) => `<tr><td>${esc(r.jugador)}${r.nota ? ` <span class="muted">(${esc(r.nota)})</span>` : ""}</td><td>${esc(r.pos)}</td><td class="num">${num(r.snap_pct, 0)}</td><td class="num">${r.targets ?? "—"}</td><td class="num">${num(r.target_share)}</td><td class="num">${num(r.air_share)}</td><td class="num">${r.carries ?? "—"}</td><td class="num">${num(r.carry_share)}</td><td class="num">${r.rz_opps ?? "—"}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sin datos.</p>`;
+  };
+  const pracTable = (t) => {
+    const by = {}; D.practica.filter((r) => r.team === t).forEach((r) => { (by[r.jugador] = by[r.jugador] || []).push(r); });
+    const L = Object.values(by).map((v) => v.sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)))).sort((a, b) => b[0].peso - a[0].peso);
+    return L.length ? `<table class="small"><thead><tr><th>Jugador</th><th>Pos</th><th>Lesión</th><th>Evolución</th><th>Estado</th></tr></thead><tbody>${L.map((v) => { const u = v[v.length - 1]; return `<tr><td>${esc(u.jugador)}${u.importancia === "Alta" ? " <b>·</b>" : ""}</td><td>${esc(u.pos)}</td><td>${esc(u.lesion || "—")}</td><td>${v.map((x) => `${esc(x.dia)}: ${esc(x.practica)}`).join(" → ")}</td><td>${esc(u.estado)}</td></tr>`; }).join("")}</tbody></table>`
+      : `<p class="empty">El informe de práctica de la semana ${esc(META.jornada)} aún no está publicado.</p>`;
+  };
+  const rkOf = (t) => D.ranking.find((r) => r.team === t);
+  const factRow = (l, x, y, best) => `<tr><td class="lab">${l}</td><td class="num">${best === 0 ? `<b>${x}</b>` : x}</td><td class="num">${best === 1 ? `<b>${y}</b>` : y}</td></tr>`;
+  const factCard = (tit, a, b, rows, nota) => `<div class="card"><h2>${tit}</h2><div class="tablewrap"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(a)}</th><th class="num">${teamTag(b)}</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>${nota ? `<p class="hint" style="margin:8px 0 0">${nota}</p>` : ""}</div>`;
+  function unidadesCard(a, b) {
+    const U = (t) => D.unidades.find((x) => x.team === t) || {}, A = U(a), B = U(b), c = cruce(a, b);
+    const u = (l, k, dir) => { const best = A[k] === B[k] ? -1 : (A[k] - B[k]) * dir > 0 ? 0 : 1, f = (R) => `${sgn(R[k], 3)} <span class="muted">(${R[`${k}_rk`]}.º)</span>`; return factRow(l, f(A), f(B), best); };
+    return factCard("Unidades y cruces (EPA por jugada)", a, b, [u("Ataque de pase", "pase_ataque", 1), u("Ataque de carrera", "carrera_ataque", 1), u("Defensa contra el pase", "pase_defensa", -1), u("Defensa contra la carrera", "carrera_defensa", -1),
+      factRow("Cruce: su pase contra la defensa rival", sgn(c.vpa, 2), sgn(c.vpb, 2)), factRow("Cruce: su carrera contra la defensa rival", sgn(c.vca, 2), sgn(c.vcb, 2))],
+      "Frente a la media de la liga. En defensa, negativo es mejor. En los cruces, positivo favorece al ataque.");
+  }
+  function llegadaCard(a, b, casa) {   // casa: a es visitante y b local
+    const A = rkOf(a), B = rkOf(b), CA = D.clasificacion.find((x) => x.team === a), CB = D.clasificacion.find((x) => x.team === b), bo = (v, on) => (on ? `<b>${v}</b>` : v);
+    return factCard("Rachas y splits", a, b, [factRow("Últimos 5", form(A.ultimos5), form(B.ultimos5)), factRow("Racha", esc(A.racha), esc(B.racha)), factRow("Últimos 4 (margen medio)", `${esc(A.ult4)} (${sgn(A.margen_ult4)})`, `${esc(B.ult4)} (${sgn(B.margen_ult4)})`),
+      factRow("Récord en casa", esc(A.casa), bo(esc(B.casa), casa)), factRow("Récord fuera", bo(esc(A.fuera), casa), esc(B.fuera)), factRow("Contra récord ganador", esc(A.vs_ganadores), esc(B.vs_ganadores)), factRow("Partidos ajustados", esc(A.ajustados), esc(B.ajustados)),
+      factRow("División · conferencia", `${esc(CA.div_record)} · ${esc(CA.conf_record)}`, `${esc(CB.div_record)} · ${esc(CB.conf_record)}`), factRow("Contra el spread", esc(A.ats), esc(B.ats)), factRow("Over/under", esc(A.over_under), esc(B.over_under)),
+      factRow("Suerte (reales − pitagóricas)", sgn(A.suerte), sgn(B.suerte))], casa ? "En negrita, el split que cuenta en este partido." : "");
+  }
+  let pvGame = null;
+  function renderPrevia(g) {
+    const J = D.jornada, G = J.find((x) => x.partido === g) || J[0]; if (!G) return; pvGame = G.partido;
+    $("#pv-sel").innerHTML = J.map((x) => `<option value="${esc(x.partido)}" ${x.partido === pvGame ? "selected" : ""}>${esc(x.partido)} · ${esc(x.hora_madrid)}</option>`).join("");
+    $("#pv-sel").onchange = () => renderPrevia($("#pv-sel").value);
+    $("#pv-sub").textContent = G.sede || "";
+    const v = G.visitante, l = G.local, A = perfil(v), B = perfil(l), RA = rkOf(v), RB = rkOf(l), CA = D.clasificacion.find((x) => x.team === v), CB = D.clasificacion.find((x) => x.team === l);
+    const kp = (x, y) => `<div class="kpi"><div class="v" style="font-size:18px">${x}</div><div class="l">${y}</div></div>`;
+    $("#pv-top").innerHTML = `<div class="kpis">${kp(fmtLine(l, v, G.linea_local), "Mercado")}${kp(fmtLine(l, v, G.modelo_local), "Modelo")}${kp(num(G.total), "Total")}${kp(`${num(G.implied_visitante)} – ${num(G.implied_local)}`, `Puntos implícitos ${esc(v)} – ${esc(l)}`)}</div>
+      ${G.lean ? `<div class="lean">Lean (opinión): ${esc(G.lean)}</div>` : ""}${G.claves ? `<p class="small" style="margin:10px 0 0">${esc(G.claves)}</p>` : ""}
+      <div class="tablewrap" style="margin-top:10px"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(v)}</th><th class="num">${teamTag(l)}</th></tr></thead><tbody>
+      ${factRow("Power rating", `${sgn(RA.pr, 2)} <span class="muted">(${RA.rk}.º)</span>`, `${sgn(RB.pr, 2)} <span class="muted">(${RB.rk}.º)</span>`, RA.pr > RB.pr ? 0 : 1)}
+      ${factRow("Récord · playoffs", `${esc(RA.record)} · ${pctPO(v, CA.p_playoffs)}`, `${esc(RB.record)} · ${pctPO(l, CB.p_playoffs)}`)}
+      ${factRow("QB", esc(RA.qb), esc(RB.qb))}
+      ${factRow("Bajas importantes (puntos)", num(RA.bajas_hoy), num(RB.bajas_hoy))}
+      <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr></tbody></table></div>`;
+    $("#pv-tables").innerHTML = unidadesCard(v, l) + duo("forma", A, B, true) + duo("presion", A, B, true) + duo("volumen", A, B, true) + llegadaCard(v, l, true) + duo("esquema", A, B, true);
+    $("#pv-people").innerHTML = [v, l].map((t) => `<div class="card"><h2>${teamTag(t, true)}</h2><p class="hint" style="margin-top:6px">Reparto de oportunidades en los últimos 4 partidos. Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap">${oppTable(t)}</div><p class="hint" style="margin-top:14px">Informe de práctica, día a día.</p><div class="tablewrap">${pracTable(t)}</div></div>`).join("");
+  }
   function renderJornada() {
     const J = D.jornada;
     $("#jornada-title").textContent = `Jornada ${META.jornada || ""}`;
@@ -403,15 +490,7 @@
         scales: { x: { title: { display: true, text: "Modelo menos mercado (puntos). Derecha: el modelo ve mejor al local; izquierda: al visitante" }, grid: { color: css("--line") } }, y: { grid: { display: false } } },
       },
     });
-    const det = {}; D.jornada_detalle.forEach((r) => { det[`${r.partido}|${r.team}`] = r; });
     $("#games").innerHTML = J.map((g) => {
-      const a = det[`${g.partido}|${g.visitante}`], b = det[`${g.partido}|${g.local}`];
-      let dt = "";
-      if (a && b) {
-        dt = `<details><summary>Detalle del cruce</summary><table class="small"><thead><tr><th></th><th class="num">${esc(g.visitante)}</th><th class="num">${esc(g.local)}</th></tr></thead><tbody>` +
-          DET.map(([l, k, d]) => `<tr><td>${l}</td><td class="num">${num(a[k], d)} <span class="muted">(${a[k + "_rk"] ?? "—"}º)</span></td><td class="num">${num(b[k], d)} <span class="muted">(${b[k + "_rk"] ?? "—"}º)</span></td></tr>`).join("") +
-          `<tr><td>Jugadas previstas</td><td class="num">${num(a.jugadas_proy, 0)}</td><td class="num">${num(b.jugadas_proy, 0)}</td></tr></tbody></table></details>`;
-      }
       const diff = Math.abs(g.diferencia) < 0.05 ? "0.0" : `${num(Math.abs(g.diferencia))} hacia ${g.diferencia > 0 ? esc(g.local) : esc(g.visitante)}`;
       return `<div class="game"><div class="head"><div>${teamTag(g.visitante)} <span class="muted">@</span> ${teamTag(g.local)}</div><div class="when">${esc(g.hora_madrid)}</div></div>
         <div class="muted small" style="margin-bottom:6px">${esc(g.sede || "")}</div>
@@ -420,8 +499,9 @@
         <div class="row"><span class="muted">Diferencia</span><span>${diff}</span></div>
         <div class="row"><span class="muted">Puntos implícitos</span><span>${esc(g.visitante)} ${num(g.implied_visitante)} · ${esc(g.local)} ${num(g.implied_local)}</span></div>
         ${g.lean ? `<div class="lean">Lean (opinión): ${esc(g.lean)}</div>` : ""}
-        ${g.claves ? `<div class="claves">${esc(g.claves)}</div>` : ""}${dt}</div>`;
+        ${g.claves ? `<div class="claves">${esc(g.claves)}</div>` : ""}<a class="more" href="#jornada/${esc(g.partido)}">Ver previa detallada</a></div>`;
     }).join("");
+    renderPrevia(pvGame);
   }
 
   // ---------- Revisión ----------
@@ -462,18 +542,35 @@
     $("#rev-week").onchange = () => renderRevWeek(+$("#rev-week").value);
     renderRevWeek(weeks[0]);
   }
+  const esJug = (r) => r.jugado === true || r.jugado === "True";
+  // [etiqueta, previsto, real, decimales, umbral]
+  const RVM = [["Puntos", "pts_previstos", "pf", 1, 0], ["Margen", "margen_modelo", "margen_real", 1], ["Jugadas", "jugadas_prev", "jugadas_real", 0], ["Pases", "pases_prev", "pases_real", 0], ["Pase en situación neutral %", "pase_neutral_prev", "pase_neutral_real", 1],
+    ["Presión recibida %", "presion_prev", "presion_real", 1], ["Sacks recibidos", null, "sacks_real", 0], ["EPA por jugada (ataque)", "epa_prev", "epa_real", 3], ["Success rate %", null, "success_real", 1], ["Pérdidas de balón", null, "perdidas_real", 0], ["Jugadas explosivas", null, "explosivas_real", 0], ["Red zone: TD / viajes", null, "rz", 0]];
+  function renderRevDetail(w, g) {
+    const R = D.revision.filter((r) => r.semana === w && r.partido === g), V = R.find((r) => r.lado === "visitante"), L = R.find((r) => r.lado === "local");
+    if (!V || !L) { $("#rev-detail").innerHTML = ""; return; }
+    const jug = esJug(L), sg = (k) => k === "margen_modelo" || k === "margen_real" || k.startsWith("epa");
+    const f = (x, k, d) => (!k ? "" : k === "rz" ? (has(x.rz_viajes) ? `${num(x.rz_td, 0)} / ${num(x.rz_viajes, 0)}` : "—") : sg(k) ? sgn(x[k], k === "margen_real" ? 0 : d) : num(x[k], k === "pf" ? 0 : d));
+    $("#rev-detail").innerHTML = `<h2>${teamTag(V.team)} @ ${teamTag(L.team)} · ${jug ? `${L.pa}–${L.pf}` : "pendiente"}</h2><p class="hint">${jug ? esc(L.lectura || "") : "Aún no se ha jugado: solo se muestra lo previsto."}${L.lean ? ` · Lean publicado: ${esc(L.lean)}` : ""}${L.nota ? ` · ${esc(L.nota)}` : ""}</p>
+      <div class="tablewrap"><table class="small duo"><thead><tr><th></th><th class="num">${esc(V.team)} previsto</th><th class="num">${esc(V.team)} real</th><th class="num">${esc(L.team)} previsto</th><th class="num">${esc(L.team)} real</th></tr></thead><tbody>${RVM.map(([l, p, r, d]) => `<tr><td class="lab">${l}</td>${[V, L].map((x) => `<td class="num muted">${p ? f(x, p, d) : "—"}</td><td class="num"><b>${jug ? f(x, r, d) : "—"}</b></td>`).join("")}</tr>`).join("")}</tbody></table></div>
+      <p class="hint" style="margin:8px 0 0">Total: ${num(L.total_pub)} al publicar, ${num(L.total_cierre)} al cierre${jug ? `, ${L.pf + L.pa} reales` : ""}. Previsto: puntos = los implícitos de la línea; jugadas, pases, presión y EPA = lo que hace el equipo combinado con lo que permite el rival. Pérdidas, explosivas (pase de 20+ yardas o carrera de 10+) y red zone solo tienen dato real y ayudan a separar un fallo de previsión del ruido.</p>`;
+  }
   function renderRevWeek(w) {
     const rows = D.revision.filter((r) => r.semana === w && r.lado === "local");
     const tipo = rows[0] ? rows[0].tipo : "";
     $("#rev-week-tag").innerHTML = tipo ? `<span class="tag ${esc(tipo)}">${esc(tipo)}</span>${rows[0].congelado_utc ? ` <span class="muted small">congelada ${fmtDate(rows[0].congelado_utc)}</span>` : ""}` : "";
-    let h = `<thead><tr><th>Partido</th><th>Resultado</th><th>Modelo</th><th>Línea publ.</th><th>Línea cierre</th><th class="num">Error modelo</th><th class="num">Error línea</th><th class="num">CLV</th><th>Lean</th><th>Lectura</th></tr></thead><tbody>`;
+    let h = `<thead><tr><th>Partido</th><th>Resultado</th><th>Modelo</th><th>Línea publ.</th><th>Línea cierre</th><th>Real</th><th class="num">Error modelo</th><th class="num">Error línea</th><th class="num">CLV</th><th>Lectura</th></tr></thead><tbody>`;
     rows.forEach((r) => {
       const loc = r.team, vis = r.rival;
       const res = r.jugado === true || r.jugado === "True" ? `${esc(vis)} ${r.pa} – ${r.pf} ${esc(loc)}` : `<span class="muted">pendiente</span>`;
-      h += `<tr><td>${teamTag(vis)} @ ${teamTag(loc)}</td><td>${res}</td><td>${fmtLine(loc, vis, r.margen_modelo)}</td><td>${fmtLine(loc, vis, r.margen_linea_pub)}</td><td>${fmtLine(loc, vis, r.linea_cierre)}</td>
-        <td class="num">${num(r.error_modelo)}</td><td class="num">${num(r.error_linea)}</td><td class="num">${r.tipo === "Registrada" ? sgn(r.clv) : "—"}</td><td class="small">${esc(r.lean || "")}</td><td class="small muted">${esc(r.lectura || "")}</td></tr>`;
+      h += `<tr class="click" data-g="${esc(r.partido)}"><td>${teamTag(vis)} @ ${teamTag(loc)}${r.lean ? ` <span class="tag" title="${esc(r.lean)}">lean</span>` : ""}</td><td>${res}</td><td>${fmtLine(loc, vis, r.margen_modelo)}</td><td>${fmtLine(loc, vis, r.margen_linea_pub)}</td><td>${fmtLine(loc, vis, r.linea_cierre)}</td><td>${!esJug(r) ? "—" : r.margen_real === 0 ? "Empate" : fmtLine(loc, vis, r.margen_real).replace(".0", "").replace(" -", " por ")}</td>
+        <td class="num">${num(r.error_modelo)}</td><td class="num">${num(r.error_linea)}</td><td class="num">${r.tipo === "Registrada" ? sgn(r.clv) : "—"}</td><td class="small muted">${esc(r.lectura || "")}</td></tr>`;
     });
     $("#rev-table").innerHTML = h + "</tbody>";
+    const q = D.revision_resumen.find((x) => x.semana === w);
+    $("#rev-week-kpis").innerHTML = q ? [[`${q.aciertos_modelo} de ${q.decididos}`, `Ganadores · línea ${q.aciertos_linea}`], [num(q.mae_modelo, 2), `Error medio · línea ${num(q.mae_linea, 2)}`], [esc(q.ats_modelo), "Contra el spread"], [has(q.clv_medio) ? sgn(q.clv_medio, 2) : "—", "CLV medio"]].map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("") : "";
+    $("#rev-table").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => { renderRevDetail(w, tr.dataset.g); $("#rev-detail").scrollIntoView({ behavior: "smooth" }); }));
+    renderRevDetail(w, rows[0] && rows[0].partido);
   }
 
   // ---------- Comparador ----------
@@ -490,18 +587,9 @@
   function drawCmp() {
     const a = $("#cmp-a").value, b = $("#cmp-b").value;
     if (a === b) { $("#cmp-out").innerHTML = `<p class="empty">Elige dos equipos distintos.</p>`; return; }
-    let r = D.comparador.find((x) => x.equipo_a === a && x.equipo_b === b), flip = false;
-    if (!r) { r = D.comparador.find((x) => x.equipo_a === b && x.equipo_b === a); flip = true; }
-    const RA = D.ranking.find((x) => x.team === a), RB = D.ranking.find((x) => x.team === b);
-    const UA = D.unidades.find((x) => x.team === a), UB = D.unidades.find((x) => x.team === b);
-    let neutral, casaA, casaB, pA, vpa, vca, vpb, vcb;
-    if (r) {
-      if (!flip) { neutral = r.margen_neutral; casaA = r.margen_casa_a; casaB = r.margen_casa_b; pA = r.p_a_neutral; vpa = r.ventaja_pase_a; vca = r.ventaja_carrera_a; vpb = r.ventaja_pase_b; vcb = r.ventaja_carrera_b; }
-      else { neutral = -r.margen_neutral; casaA = -r.margen_casa_b; casaB = -r.margen_casa_a; pA = 100 - r.p_a_neutral; vpa = r.ventaja_pase_b; vca = r.ventaja_carrera_b; vpb = r.ventaja_pase_a; vcb = r.ventaja_carrera_a; }
-    }
+    const RA = rkOf(a), RB = rkOf(b), CA = D.clasificacion.find((x) => x.team === a), CB = D.clasificacion.find((x) => x.team === b);
+    const { neutral, casaA, casaB, pA } = cruce(a, b);
     const fav = (m) => m === undefined ? "—" : (Math.abs(m) < 0.05 ? "Igualado" : (m > 0 ? `${a} por ${num(m)}` : `${b} por ${num(-m)}`));
-    const row = (l, x, y) => `<tr><td class="num">${x}</td><td class="muted" style="text-align:center">${l}</td><td>${y}</td></tr>`;
-    const u = (U, k) => U ? `${num(U[k], 3)} <span class="muted">(${U[k + "_rk"]}º)</span>` : "—";
     $("#cmp-out").innerHTML = `
       <div class="kpis">
         <div class="kpi"><div class="v">${fav(neutral)}</div><div class="l">Campo neutral</div></div>
@@ -509,20 +597,29 @@
         <div class="kpi"><div class="v">${fav(casaB)}</div><div class="l">En casa de ${esc(b)}</div></div>
         <div class="kpi"><div class="v">${pA === undefined ? "—" : num(pA, 0) + "%"}</div><div class="l">Prob. de victoria de ${esc(a)} (neutral)</div></div>
       </div>
-      <div class="tablewrap"><table><thead><tr><th class="num">${teamTag(a, true)}</th><th style="text-align:center"></th><th>${teamTag(b, true)}</th></tr></thead><tbody>
-        ${row("Puesto · tier", `${RA.rk}º · ${RA.tier}`, `${RB.rk}º · ${RB.tier}`)}
-        ${row("Power rating", sgn(RA.pr, 2), sgn(RB.pr, 2))}
-        ${row("Récord", esc(RA.record), esc(RB.record))}
-        ${row("Últimos 5", form(RA.ultimos5), form(RB.ultimos5))}
-        ${row("QB", esc(RA.qb), esc(RB.qb))}
-        ${row("EPA pase ataque", u(UA, "pase_ataque"), u(UB, "pase_ataque"))}
-        ${row("EPA carrera ataque", u(UA, "carrera_ataque"), u(UB, "carrera_ataque"))}
-        ${row("EPA pase defensa (menos es mejor)", u(UA, "pase_defensa"), u(UB, "pase_defensa"))}
-        ${row("EPA carrera defensa (menos es mejor)", u(UA, "carrera_defensa"), u(UB, "carrera_defensa"))}
-        ${row("Ventaja en el cruce de pase", sgn(vpa, 2), sgn(vpb, 2))}
-        ${row("Ventaja en el cruce de carrera", sgn(vca, 2), sgn(vcb, 2))}
-        ${row("Bajas actuales (puntos)", num(RA.bajas_hoy, 2), num(RB.bajas_hoy, 2))}
+      <div class="tablewrap"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(a)}</th><th class="num">${teamTag(b)}</th></tr></thead><tbody>
+        ${factRow("Puesto · tier", `${RA.rk}.º · ${esc(RA.tier)}`, `${RB.rk}.º · ${esc(RB.tier)}`)}
+        ${factRow("Power rating", sgn(RA.pr, 2), sgn(RB.pr, 2), RA.pr > RB.pr ? 0 : 1)}
+        ${factRow("Modelo propio · mercado", `${sgn(RA.base)} · ${sgn(RA.mercado)}`, `${sgn(RB.base)} · ${sgn(RB.mercado)}`)}
+        ${factRow("Récord", esc(RA.record), esc(RB.record))}
+        ${factRow("Puntos a favor · en contra", `${CA.pf} · ${CA.pa}`, `${CB.pf} · ${CB.pa}`)}
+        ${factRow("QB", esc(RA.qb), esc(RB.qb))}
+        ${factRow("Bajas importantes (puntos)", num(RA.bajas_hoy), num(RB.bajas_hoy), RA.bajas_hoy === RB.bajas_hoy ? -1 : RA.bajas_hoy < RB.bajas_hoy ? 0 : 1)}
+        <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr>
+        ${factRow("Playoffs", pctPO(a, CA.p_playoffs), pctPO(b, CB.p_playoffs))}
+        ${factRow("Victorias proyectadas", num(CA.victorias_proy), num(CB.victorias_proy))}
+        ${factRow("Calendario restante (PR medio rival)", sgn(CA.sos_restante), sgn(CB.sos_restante))}
       </tbody></table></div>`;
+    const PA = perfil(a), PB = perfil(b);
+    $("#cmp-tables").innerHTML = unidadesCard(a, b) + (PA && PB ? duo("forma", PA, PB) + duo("presion", PA, PB) + duo("volumen", PA, PB) : "") + llegadaCard(a, b, false) + (PA && PB ? duo("esquema", PA, PB) : "");
+    cmpChart(a, b);
+  }
+  function cmpChart(a, b) {
+    const W = [...new Set(D.pr_historico.map((r) => r.semana))].sort((x, y) => x - y);
+    mkChart("cmp-chart", { type: "line", plugins: [endLabels],
+      data: { labels: W.map((w) => `S${w}`), datasets: [a, b].map((t, i) => ({ label: t, data: W.map((w) => (D.pr_historico.find((r) => r.team === t && r.semana === w) || {}).pr ?? null), borderColor: css(SLOTS[i]), backgroundColor: css(SLOTS[i]), borderWidth: 2, pointRadius: 0, pointHoverRadius: 5 })) },
+      options: { interaction: { mode: "index", intersect: false }, layout: { padding: { right: 44 } }, plugins: { legend: { position: "top", align: "start", labels: { boxWidth: 12, boxHeight: 3 } }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
+        scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } } } });
   }
 
   // ---------- Equipo ----------
@@ -533,17 +630,25 @@
     teamOptions($("#team-select"), t);
     $("#team-select").onchange = () => { location.hash = `#equipo/${$("#team-select").value}`; };
     const C = D.clasificacion.find((x) => x.team === t) || {};
+    const nx = D.jornada.find((x) => x.visitante === t || x.local === t);
     $("#team-head").innerHTML = `<div class="teamhead"><div class="big" style="background:${esc(teamColor(t))}"></div>
       <div><h2>${esc(teamName(t))}</h2><div class="muted">${esc(C.division || "")} · <span class="tier tier-${esc(R.tier)}">${esc(R.tier)}</span></div></div></div>
       <div class="kpis" style="margin-top:12px">
         <div class="kpi"><div class="v">${R.rk}º</div><div class="l">Power ranking</div></div>
-        <div class="kpi"><div class="v">${sgn(R.pr, 2)}</div><div class="l">Power rating</div></div>
-        <div class="kpi"><div class="v">${esc(R.record)}</div><div class="l">Récord · ${esc(R.racha)}</div></div>
+        <div class="kpi"><div class="v">${sgn(R.pr, 2)}</div><div class="l">Power rating · modelo ${sgn(R.base)} · mercado ${sgn(R.mercado)}</div></div>
+        <div class="kpi"><div class="v">${esc(R.record)}</div><div class="l">Récord · ${esc(R.racha)} · ajustados ${esc(R.ajustados)}</div></div>
+        <div class="kpi"><div class="v">${sgn(R.suerte)}</div><div class="l">Suerte · pitagóricas ${num(R.pitagoricas)}</div></div>
+        <div class="kpi"><div class="v">${num(R.bajas_hoy)}</div><div class="l">Bajas hoy (puntos) · media en sus partidos ${num(R.ausencias_muestra)}</div></div>
+        <div class="kpi"><div class="v">${num(C.victorias_proy)}</div><div class="l">Victorias proyectadas · calendario ${sgn(C.sos_restante)}</div></div>
         <div class="kpi"><div class="v">${pctPO(t, C.p_playoffs)}</div><div class="l">${clinch(t) ? "Clasificado para playoffs" : "Playoffs (proyección)"}</div></div>
         <div class="kpi"><div class="v" style="font-size:16px">${esc(R.qb)}</div><div class="l">QB actual</div></div>
         <div class="kpi"><div class="v">${esc(R.ats)}</div><div class="l">ATS · O/U ${esc(R.over_under)}</div></div>
       </div>
-      <p class="small muted" style="margin:0">Casa ${esc(R.casa)} · fuera ${esc(R.fuera)} · últimos 4 ${esc(R.ult4)} (margen ${sgn(R.margen_ult4)}) · contra equipos con récord ganador ${esc(R.vs_ganadores)} · victorias pitagóricas ${num(R.pitagoricas)}${R.bajas_nombres ? ` · Bajas: ${esc(R.bajas_nombres)}` : ""}</p>`;
+      <p class="small muted" style="margin:0">Casa ${esc(R.casa)} · fuera ${esc(R.fuera)} · últimos 4 ${esc(R.ult4)} (margen ${sgn(R.margen_ult4)}) · contra equipos con récord ganador ${esc(R.vs_ganadores)} · división ${esc(C.div_record)} · conferencia ${esc(C.conf_record)} · puntos ${C.pf}-${C.pa}${R.bajas_nombres ? ` · Bajas: ${esc(R.bajas_nombres)}` : ""}</p>${nx ? `<div class="nx"><b>Próximo partido:</b> ${teamTag(nx.visitante)} @ ${teamTag(nx.local)} · ${esc(nx.hora_madrid)} · mercado ${fmtLine(nx.local, nx.visitante, nx.linea_local)} · modelo ${fmtLine(nx.local, nx.visitante, nx.modelo_local)} · <a href="#jornada/${esc(nx.partido)}">Ver previa detallada</a></div>` : ""}`;
+    const U = D.unidades.find((x) => x.team === t) || {};
+    $("#team-units").innerHTML = [["Ataque de pase", "pase_ataque"], ["Ataque de carrera", "carrera_ataque"], ["Defensa contra el pase", "pase_defensa"], ["Defensa contra la carrera", "carrera_defensa"]].map(([l, k]) => `<div class="unit"><span>${l}</span><span class="ubar"><span style="width:${(33 - U[`${k}_rk`]) / 32 * 100}%"></span></span><span class="num"><b>${U[`${k}_rk`]}.º</b> <span class="muted small">${sgn(U[k], 3)}</span></span></div>`).join("");
+    const PF = perfil(t);
+    $("#team-perfil").innerHTML = PF ? `<table class="small duo"><tbody>${["forma", "presion", "volumen", "esquema"].map((g) => `<tr class="tier-row"><td colspan="2">${MET[g][0]}</td></tr>${MET[g][1].map((m) => `<tr><td class="lab">${m[0]}</td><td class="num">${mval(PF, m)}</td></tr>`).join("")}`).join("")}</tbody></table>` : `<p class="empty">Esta semana descansa: sin perfil.</p>`;
     const H = D.pr_historico.filter((r) => r.team === t).sort((a, b) => a.semana - b.semana);
     mkChart("team-chart", {
       type: "line",
@@ -554,18 +659,18 @@
     const cal = D.calendario.filter((r) => r.team === t).sort((a, b) => a.semana - b.semana);
     $("#team-cal").innerHTML = cal.length ? `<table><tbody>${cal.map((r) => `<tr><td>S${r.semana}</td><td>${r.sede === "Casa" ? "vs" : "@"} ${teamTag(r.rival)}</td><td><span class="pbar"><span style="width:${r.p_victoria}%"></span></span>${num(r.p_victoria, 0)}%</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sin partidos pendientes.</p>`;
     const P = D.partidos.filter((r) => r.team === t).sort((a, b) => b.semana - a.semana);
-    $("#team-games").innerHTML = `<table><thead><tr><th>Sem.</th><th>Rival</th><th>Resultado</th><th>QB</th><th class="num">EPA neto</th><th>Ausencias</th></tr></thead><tbody>${P.map((r) => `<tr><td>S${r.semana}</td><td>${r.sede === "Casa" ? "vs" : "@"} ${teamTag(r.rival)}</td><td>${esc(r.resultado)}</td><td class="small">${esc(r.qb)}</td><td class="num">${sgn(r.epa_neto, 3)}</td><td class="small muted">${esc(r.ausentes || "")}</td></tr>`).join("")}</tbody></table>`;
+    $("#team-games").innerHTML = `<table><thead><tr><th>Sem.</th><th>Rival</th><th>Resultado</th><th>QB</th><th class="num">EPA neto</th><th class="num">Ausencias</th><th>Quiénes</th><th class="num">Peso</th></tr></thead><tbody>${P.map((r) => `<tr><td>S${r.semana}</td><td>${r.sede === "Casa" ? "vs" : "@"} ${teamTag(r.rival)}</td><td>${esc(r.resultado)}</td><td>${r.qb !== R.qb ? `<i>${esc(r.qb)}</i>` : esc(r.qb)}</td><td class="num">${sgn(r.epa_neto, 3)}</td><td class="num">${num(r.ausencias)}</td><td class="small muted">${esc(r.ausentes || "")}</td><td class="num muted">${num(r.peso_recencia, 2)}</td></tr>`).join("")}</tbody></table>`;
     const DC = D.depth_chart.filter((r) => r.team === t);
     const fecha = DC[0] ? DC[0].fecha : "";
     $("#team-depth").innerHTML = DC.length ? `<p class="hint">Depth chart oficial del ${esc(fecha)}.</p><table class="small"><tbody>${POS_ORDER.filter((p) => DC.some((r) => r.puesto === p)).map((p) => {
       const pl = DC.filter((r) => r.puesto === p).sort((a, b) => a.orden - b.orden);
-      return `<tr><td><b>${p}</b></td><td>${esc(pl[0].jugador)}</td><td class="muted">${esc(pl[1] ? pl[1].jugador : "")}</td></tr>`;
+      return `<tr><td><b>${p}</b></td><td>${esc(pl[0].jugador)}</td><td class="muted">${esc(pl[1] ? pl[1].jugador : "")}</td><td class="muted">${esc(pl[2] ? pl[2].jugador : "")}</td></tr>`;
     }).join("")}</tbody></table>` : `<p class="empty">Sin depth chart.</p>`;
     const L = D.lesiones.filter((r) => r.team === t).sort((a, b) => b.peso - a.peso);
     $("#team-inj").innerHTML = L.length ? `<p class="hint">Último informe publicado: semana ${esc(L[0].semana_informe)}.</p><table class="small"><thead><tr><th>Jugador</th><th>Pos</th><th>Lesión</th><th>Práctica</th><th>Estado</th></tr></thead><tbody>${L.map((r) => `<tr><td>${esc(r.jugador)}${r.importancia === "Alta" ? " <b>·</b>" : ""}</td><td>${esc(r.pos)}</td><td>${esc(r.lesion)}</td><td>${esc(r.practica)}</td><td>${esc(r.estado)}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sin jugadores en el informe.</p>`;
-    const O = D.oportunidades.filter((r) => r.team === t);
-    $("#team-opp").innerHTML = O.length ? `<table class="small"><thead><tr><th>Jugador</th><th>Pos</th><th class="num">Snap %</th><th class="num">Targets</th><th class="num">Target share %</th><th class="num">Air yards %</th><th class="num">Carries</th><th class="num">Carry share %</th><th class="num">Opp. red zone</th></tr></thead><tbody>${O.map((r) => `<tr><td>${esc(r.jugador)}</td><td>${esc(r.pos)}</td><td class="num">${num(r.snap_pct, 0)}</td><td class="num">${r.targets ?? "—"}</td><td class="num">${num(r.target_share)}</td><td class="num">${num(r.air_share)}</td><td class="num">${r.carries ?? "—"}</td><td class="num">${num(r.carry_share)}</td><td class="num">${r.rz_opps ?? "—"}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sin datos.</p>`;
-    const M = D.movimientos.filter((r) => r.team === t && (r.importancia === "Alta" || r.importancia === "Media")).sort((a, b) => b.semana - a.semana);
+    $("#team-opp").innerHTML = oppTable(t);
+    $("#mov-rel").onchange = () => renderEquipo(t);
+    const M = D.movimientos.filter((r) => r.team === t && (!$("#mov-rel").checked || r.importancia === "Alta" || r.importancia === "Media")).sort((a, b) => b.semana - a.semana);
     $("#team-mov").innerHTML = M.length ? `<table class="small"><thead><tr><th>Sem.</th><th>Tipo</th><th>Jugador</th><th>Pos</th><th>Detalle</th></tr></thead><tbody>${M.map((r) => `<tr><td>S${r.semana}</td><td>${esc(r.tipo)}</td><td>${esc(r.jugador)}</td><td>${esc(r.pos)}</td><td class="muted">${esc(r.detalle)}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sin movimientos relevantes.</p>`;
   }
 
@@ -602,6 +707,7 @@
       ({ liga: renderLiga, clasificacion: renderStandings, playoffs: renderPlayoffs, jornada: renderJornada, revision: renderRevision, comparador: renderComparador, noticias: renderNoticias })[t]();
       rendered[t] = true;
     }
+    if (t === "jornada" && arg) { renderPrevia(decodeURIComponent(arg)); $("#previa").scrollIntoView(); }
   }
 
   async function init() {
@@ -620,6 +726,7 @@
       if (rendered.liga) renderEvo();
       if (rendered.jornada) renderJornada();
       if (rendered.revision) { const w = +$("#rev-week").value; renderRevision(); $("#rev-week").value = w; renderRevWeek(w); }
+      if (rendered.comparador) drawCmp();
       if (charts["team-chart"]) renderEquipo($("#team-select").value);
     };
     label();

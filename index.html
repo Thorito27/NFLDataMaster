@@ -39,7 +39,7 @@
   <section class="tab" id="tab-liga">
     <div class="card">
       <h2 id="liga-title">Power Ranking</h2>
-      <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). «Mov.» compara con el ranking publicado la jornada anterior. Pulsa un equipo para ver su ficha.</p>
+      <p class="hint">PR en puntos frente a un equipo medio en campo neutral (60% mercado de spreads + 40% modelo propio: EPA ajustado por rival, SRS, previo de pretemporada, recencia, QB y bajas). Suerte = victorias reales menos las que tocarían por puntos (pitagóricas): +2 o más, le han ido mejor los resultados que el juego; −2 o menos, al revés. Ajustados = partidos a 8 puntos o menos. «Mov.» compara con el ranking publicado la jornada anterior. Pulsa un equipo para ver su ficha.</p>
       <div id="liga-pend"></div>
       <div class="tablewrap"><table id="rank-table"></table></div>
     </div>
@@ -54,6 +54,7 @@
 
   <section class="tab" id="tab-clasificacion">
     <div id="standings"></div>
+    <div class="card"><h2>Seeds proyectados</h2><p class="hint">Reparto de cada equipo por seed final en las simulaciones. Los seeds 1 a 4 son campeones de división; del 5 al 7, wild card.</p><div class="grid2" id="seed-dist"></div></div>
   </section>
 
   <section class="tab" id="tab-playoffs">
@@ -101,6 +102,14 @@
       <div class="chart-box" style="height:360px"><canvas id="diff-chart" role="img" aria-label="Diferencia entre el modelo y el mercado por partido"></canvas></div>
     </div>
     <div class="games" id="games"></div>
+    <div class="card anchor" id="previa" style="margin-top:16px">
+      <h2>Previa detallada</h2>
+      <div class="controls"><label class="small muted" for="pv-sel">Partido</label><select id="pv-sel"></select><span class="small muted" id="pv-sub"></span></div>
+      <div id="pv-top"></div>
+      <p class="hint" style="margin-top:12px">Valores de la temporada salvo que se indique; entre paréntesis, el puesto en la liga. En rendimiento, 1.º = mejor (en negrita, el mejor de los dos). En ritmo y esquema, 1.º = valor más alto. Si el QB acaba de cambiar, las cifras reflejan también al anterior.</p>
+    </div>
+    <div class="grid2" id="pv-tables"></div>
+    <div class="grid2" id="pv-people"></div>
   </section>
 
   <section class="tab" id="tab-revision">
@@ -112,8 +121,11 @@
     </div>
     <div class="card">
       <div class="controls"><label class="small muted" for="rev-week">Semana</label><select id="rev-week"></select><span id="rev-week-tag"></span></div>
+      <div class="kpis" id="rev-week-kpis"></div>
+      <p class="hint">Pulsa un partido para comparar lo previsto con lo que pasó.</p>
       <div class="tablewrap"><table id="rev-table"></table></div>
     </div>
+    <div class="card anchor" id="rev-detail"></div>
   </section>
 
   <section class="tab" id="tab-comparador">
@@ -123,6 +135,9 @@
       <div class="controls"><select id="cmp-a"></select><span class="muted">vs</span><select id="cmp-b"></select></div>
       <div id="cmp-out"></div>
     </div>
+    <div class="card"><h2>Evolución del PR</h2><div class="chart-box"><canvas id="cmp-chart" role="img" aria-label="Evolución semanal del power rating de los dos equipos"></canvas></div></div>
+    <p class="small muted" style="margin:0 0 12px">Entre paréntesis, el puesto en la liga. En rendimiento, 1.º = mejor (en negrita, el mejor de los dos). En ritmo y esquema, 1.º = valor más alto.</p>
+    <div class="grid2" id="cmp-tables"></div>
   </section>
 
   <section class="tab" id="tab-equipo">
@@ -132,16 +147,20 @@
     </div>
     <div class="grid2">
       <div class="card"><h2>Evolución del PR</h2><div class="chart-box"><canvas id="team-chart" role="img" aria-label="Evolución semanal del power rating del equipo"></canvas></div></div>
-      <div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div class="tablewrap" id="team-cal"></div></div>
+      <div class="card"><h2>Unidades frente a la liga</h2><p class="hint">Puesto de 32 en EPA por jugada de la temporada; barra más larga = mejor.</p><div id="team-units"></div></div>
     </div>
-    <div class="card"><h2>Partidos</h2><p class="hint">EPA neto por jugada del partido, QB titular y ausencias relevantes.</p><div class="tablewrap" id="team-games"></div></div>
+    <div class="card"><h2>Partidos</h2><p class="hint">EPA neto por jugada, QB titular (en cursiva si no es el actual) y ausencias de jugadores importantes, en puntos. Peso = cuánto cuenta el partido en el modelo por recencia (el último vale 1).</p><div class="tablewrap" id="team-games"></div></div>
+    <div class="grid2">
+      <div class="card"><h2>Perfil de juego</h2><p class="hint">En rendimiento, 1.º = mejor. En ritmo y esquema, 1.º = valor más alto.</p><div class="tablewrap" id="team-perfil"></div></div>
+      <div class="stack">
+<div class="card"><h2>Calendario restante</h2><p class="hint">Probabilidad de victoria según el modelo.</p><div class="tablewrap" id="team-cal"></div></div>
+<div class="card"><h2>Lesiones</h2><div class="tablewrap" id="team-inj"></div></div>
+<div class="card"><h2>Movimientos de plantilla</h2><label class="small muted"><input type="checkbox" id="mov-rel" checked> Solo importancia alta o media</label><div class="tablewrap" id="team-mov"></div></div>
+</div>
+    </div>
     <div class="grid2">
       <div class="card"><h2>Depth chart</h2><div class="tablewrap" id="team-depth"></div></div>
-      <div class="card"><h2>Lesiones</h2><div class="tablewrap" id="team-inj"></div></div>
-    </div>
-    <div class="grid2">
-      <div class="card"><h2>Oportunidades (últimas 5 semanas)</h2><div class="tablewrap" id="team-opp"></div></div>
-      <div class="card"><h2>Movimientos de plantilla</h2><div class="tablewrap" id="team-mov"></div></div>
+      <div class="card"><h2>Oportunidades (últimos 4 partidos)</h2><p class="hint">Tgt % y Car % = cuota de targets y carries del equipo; Air % = de air yards; RZ = targets y carries dentro de la 20.</p><div class="tablewrap" id="team-opp"></div></div>
     </div>
   </section>
 

@@ -192,3 +192,17 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline: 2px solid
 .pill .sw.ring { background: transparent !important; border: 2px dashed; }
 .pill[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
 @media (max-width: 700px) { .brand { align-items: center; gap: 4px 12px; } .brand .sub { order: 3; width: 100%; } }
+
+/* Previa, comparador y detalle */
+.anchor { scroll-margin-top: 110px; }
+table.duo td.lab { white-space: normal; min-width: 120px; color: var(--text-secondary); }
+table.duo td.wrap { white-space: normal; min-width: 110px; }
+table.duo thead .team { justify-content: flex-end; }
+a.more { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--accent); }
+.nx { margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); font-size: 13px; line-height: 1.9; } .nx a { color: var(--accent); }
+.unit { display: grid; grid-template-columns: 150px 1fr 96px; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.ubar { height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; } .ubar > span { display: block; height: 100%; background: var(--pos); border-radius: 4px; }
+.unit .num { text-align: right; }
+@media (max-width: 480px) { .unit { grid-template-columns: 110px 1fr 88px; } }
+.grid2 { margin-bottom: 16px; } .grid2 > .card, .stack > .card:last-child { margin-bottom: 0; } .card .grid2 { margin-bottom: 0; }
+table.opp td, table.opp th { padding-left: 5px; padding-right: 5px; min-width: 0; }
