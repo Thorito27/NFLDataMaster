@@ -100,7 +100,8 @@
     const PO = {}; D.clasificacion.forEach((c) => { PO[c.team] = c.p_playoffs; });
     const poCell = (t) => (PO[t] === 0 ? `<span class="muted">0%</span>` : pctPO(t, PO[t]));
     let tier = null;
-    R.forEach((r) => {
+    // por niveles; dentro de cada uno, por puesto (un equipo sin opciones puede ser Sólido con mejor nota que un Contender)
+    [...R].sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || a.rk - b.rk).forEach((r) => {
       if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="16"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
       const w = Math.min(Math.abs(r.pr), maxAbs) / maxAbs * 50;
       const fill = r.pr >= 0 ? `left:50%;width:${w}%;background:var(--pos)` : `left:${50 - w}%;width:${w}%;background:var(--neg)`;
