@@ -124,7 +124,7 @@
   // nombre de cada equipo al final de su línea, separando los que se pisarían
   const endLabels = { id: "endLabels", afterDatasetsDraw(ch) {
     const { ctx, chartArea } = ch, H = 14;
-    const L = ch.data.datasets.map((d, i) => { if (d.fondo) return null; const p = ch.getDatasetMeta(i).data.at(-1); return p && !isNaN(p.y) && { t: d.label, y: p.y, y0: p.y, x: p.x, c: d.borderColor }; }).filter(Boolean).sort((a, b) => a.y - b.y);
+    const L = ch.data.datasets.map((d, i) => { if (d.fondo && !d.activo) return null; const p = ch.getDatasetMeta(i).data.at(-1); return p && !isNaN(p.y) && { t: d.label, y: p.y, y0: p.y, x: p.x, c: d.borderColor }; }).filter(Boolean).sort((a, b) => a.y - b.y);
     for (let i = 1; i < L.length; i++) L[i].y = Math.max(L[i].y, L[i - 1].y + H);
     let lim = chartArea.bottom; for (let i = L.length - 1; i >= 0; i--) { L[i].y = Math.min(L[i].y, lim); lim = L[i].y - H; }
     ctx.save(); ctx.font = `600 11px ${Chart.defaults.font.family}`; ctx.textBaseline = "middle"; ctx.lineWidth = 1;
@@ -140,16 +140,7 @@
       const sw = on ? `<span class="sw ${sl >= SLOTS.length ? "ring" : ""}" style="background:${evoColor(sl)};border-color:${evoColor(sl)}"></span>` : "";
       return `<button type="button" class="pill ${on ? "on" : ""}" aria-pressed="${on}" ${!on && evoSel.length >= EVO_MAX ? 'aria-disabled="true"' : ""} data-team="${esc(r.team)}">${sw}${esc(r.team)}</button>`;
     }).join("");
-    $("#evo-pills").querySelectorAll(".pill").forEach((p) => p.addEventListener("click", () => {
-      const t = p.dataset.team;
-      if (evoSel.includes(t)) { evoSel = evoSel.filter((x) => x !== t); delete evoSlot[t]; }
-      else if (evoSel.length < EVO_MAX) {
-        const used = new Set(Object.values(evoSlot));
-        let s = 0; while (used.has(s)) s++;
-        evoSel.push(t); evoSlot[t] = s;
-      }
-      renderEvo();
-    }));
+    $("#evo-pills").querySelectorAll(".pill").forEach((p) => p.addEventListener("click", () => evoToggle(p.dataset.team)));
     const weeks = [...new Set(D.pr_historico.map((r) => r.semana))].sort((a, b) => a - b);
     const ds = evoSel.map((t) => {
       const m = {}; D.pr_historico.filter((r) => r.team === t).forEach((r) => { m[r.semana] = r.pr; });
@@ -161,17 +152,71 @@
       return { label: t, fondo: true, data: weeks.map((w) => m[w] ?? null), borderColor: css("--line"), borderWidth: 1, pointRadius: 0, pointHoverRadius: 0, order: 10 };
     });
     $("#evo-n").textContent = `${evoSel.length} de ${EVO_MAX}${evoSel.length >= EVO_MAX ? " · quita uno para añadir otro" : ""}`;
-    mkChart("evo-chart", {
+    const rkDe = {}; D.pr_historico.forEach((r) => { rkDe[`${r.team}${r.semana}`] = r.rk; });
+    const ch = mkChart("evo-chart", {
       type: "line", plugins: [endLabels],
       data: { labels: weeks.map((w) => `S${w}`), datasets: [...ds, ...gris] },
       options: {
-        interaction: { mode: "index", intersect: false },
+        events: [], animation: false,   // el ratón lo lleva evoHover: destaca la línea más cercana
         layout: { padding: { right: 44 } },
         plugins: { legend: { display: false },
-          tooltip: { filter: (c) => !c.dataset.fondo, itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${sgn(c.parsed.y, 2)}` } } },
+          tooltip: { itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: {
+            title: (L) => (L.length ? `Tras la semana ${weeks[L[0].dataIndex]}` : ""),
+            label: (c) => ` ${c.dataset.activo ? teamName(c.dataset.label) : c.dataset.label}: ${sgn(c.parsed.y, 2)} (${rkDe[`${c.dataset.label}${weeks[c.dataIndex]}`]}.º)` } } },
         scales: { y: { title: { display: true, text: "Power rating (puntos)" }, grid: { color: css("--line") } }, x: { grid: { display: false } } },
       },
     });
+    evoHover(ch);
+  }
+
+  // Pasar por encima de cualquier línea la colorea y dice qué equipo es; con clic se fija o se quita.
+  function evoHover(ch) {
+    const cv = ch.canvas; let act = null;
+    const pon = (i) => {
+      if (i === act) return;
+      const D0 = ch.data.datasets;
+      if (act !== null) { const d = D0[act]; Object.assign(d, d.antes); d.activo = false; }
+      act = i;
+      if (i !== null) {
+        const d = D0[i]; d.antes = { borderColor: d.borderColor, backgroundColor: d.backgroundColor, borderWidth: d.borderWidth, pointRadius: d.pointRadius, order: d.order };
+        const c = d.fondo ? window.colorEquipo(d.label, oscuro()) : d.borderColor;
+        Object.assign(d, { borderColor: c, backgroundColor: c, borderWidth: 4, pointRadius: 3, order: -1, activo: true });
+      }
+      ch.update("none");
+    };
+    const cerca = (x, y) => {   // distancia en píxeles al tramo más próximo de cada línea
+      let b = { d: 14, i: null };
+      ch.data.datasets.forEach((ds, i) => { const P = ch.getDatasetMeta(i).data; for (let k = 1; k < P.length; k++) {
+        const a = P[k - 1], c = P[k]; if (isNaN(a.y) || isNaN(c.y) || x < a.x - 14 || x > c.x + 14) continue;
+        const dx = c.x - a.x, dy = c.y - a.y, u = Math.max(0, Math.min(1, ((x - a.x) * dx + (y - a.y) * dy) / (dx * dx + dy * dy))), d = Math.hypot(x - a.x - u * dx, y - a.y - u * dy) - (ds.fondo ? 0 : 1.5);
+        if (d < b.d) b = { d, i };
+      } }); return b.i;
+    };
+    const mira = (e) => {
+      const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, A = ch.chartArea;
+      const dentro = x >= A.left - 6 && x <= ch.width && y >= A.top - 6 && y <= A.bottom + 6;
+      const i = dentro ? cerca(x, y) : null; pon(i); cv.style.cursor = i === null ? "" : "pointer";
+      const k = Math.max(0, Math.min(ch.data.labels.length - 1, Math.round(ch.scales.x.getValueForPixel(x))));
+      const el = !dentro ? [] : i !== null ? [{ datasetIndex: i, index: k }] : ch.data.datasets.map((d, j) => (d.fondo ? null : { datasetIndex: j, index: k })).filter(Boolean);
+      ch.tooltip.setActiveElements(el, { x, y }); ch.draw(); return i;
+    };
+    const fuera = () => { pon(null); ch.tooltip.setActiveElements([], { x: 0, y: 0 }); ch.draw(); };
+    cv.onpointermove = mira; cv.onpointerdown = mira;
+    cv.onpointerleave = (e) => { if (e.pointerType !== "touch") fuera(); };   // en el móvil, el toque deja la línea marcada
+    cv.onclick = (e) => { if (e.pointerType === "touch") return; const i = mira(e); if (i !== null) evoToggle(ch.data.datasets[i].label); };
+    $("#evo-pills").querySelectorAll(".pill").forEach((p) => {
+      const i = ch.data.datasets.findIndex((d) => d.label === p.dataset.team);
+      p.onmouseenter = p.onfocus = () => pon(i); p.onmouseleave = p.onblur = () => pon(null);
+    });
+  }
+  function evoToggle(t) {
+    if (evoSel.includes(t)) { evoSel = evoSel.filter((x) => x !== t); delete evoSlot[t]; }
+    else if (evoSel.length < EVO_MAX) {
+      const used = new Set(Object.values(evoSlot));
+      let s = 0; while (used.has(s)) s++;
+      evoSel.push(t); evoSlot[t] = s;
+    }
+    renderEvo();
   }
 
   // ---------- Clasificación ----------
