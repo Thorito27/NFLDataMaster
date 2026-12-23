@@ -1,449 +1,449 @@
-team,semana,rival,sede,resultado,qb,epa_neto,ausencias,ausentes,peso_recencia
-ARI,1,LAC,Fuera,V 26-14,Jacoby Brissett,0.078,0.0,,0.3
-ARI,2,SEA,Casa,D 7-31,Jacoby Brissett,-0.332,0.73,Jon Gaines II,0.32
-ARI,3,SF,Fuera,D 30-36,Jacoby Brissett,-0.339,1.52,"Jon Gaines II, Will Johnson",0.35
-ARI,4,NYG,Fuera,D 24-36,Jacoby Brissett,-0.0,0.79,Will Johnson,0.39
-ARI,5,DET,Casa,D 21-45,Jacoby Brissett,-0.358,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.42
-ARI,6,LA,Fuera,V 18-16,Jacoby Brissett,0.086,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.46
-ARI,7,DEN,Casa,D 16-30,Jacoby Brissett,-0.28,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.5
-ARI,8,DAL,Fuera,V 33-30,Jacoby Brissett,-0.424,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.55
-ARI,9,SEA,Fuera,D 3-17,Gardner Minshew,-0.175,2.86,"Kendrick Bourne, Paris Johnson Jr., Hayden Conner, Will Johnson, Jeremiyah Love",0.59
-ARI,10,LA,Casa,D 6-34,Carson Beck,-0.287,3.71,"Kendrick Bourne, Paris Johnson Jr., Michael Wilson, Garrett Williams, Jordan Burch, Will Johnson",0.65
-ARI,11,KC,Fuera,D 7-34,Josh Johnson,-0.317,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Max Melton",0.71
-ARI,12,WAS,Casa,D 17-27,Josh Johnson,-0.275,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Garrett Williams",0.77
-ARI,13,PHI,Casa,V 39-38,Kedon Slovis,-0.332,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Jordan Burch",0.84
-ARI,15,NYJ,Casa,D 14-35,Kedon Slovis,-0.744,4.07,"Kendrick Bourne, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Jordan Burch, Will Johnson",1.0
-ATL,1,PIT,Fuera,D 13-20,Cooper Rush,-0.09,0.0,,0.3
-ATL,2,CAR,Casa,D 3-34,Cooper Rush,-0.408,0.0,,0.32
-ATL,3,GB,Fuera,V 35-14,Michael Penix Jr.,0.171,0.76,A.J. Terrell,0.35
-ATL,4,NO,Fuera,V 45-24,Michael Penix Jr.,0.492,0.76,A.J. Terrell,0.39
-ATL,5,BAL,Casa,D 23-30,Michael Penix Jr.,0.013,0.76,A.J. Terrell,0.42
-ATL,6,CHI,Casa,D 23-31,Michael Penix Jr.,-0.486,0.76,A.J. Terrell,0.46
-ATL,7,SF,Casa,V 29-20,Michael Penix Jr.,0.221,0.0,,0.5
-ATL,8,TB,Fuera,D 0-16,Michael Penix Jr.,-0.311,0.35,Avieon Terrell,0.55
-ATL,9,CIN,Neutral,D 17-34,Michael Penix Jr.,-0.257,0.41,Samson Ebukam,0.59
-ATL,10,KC,Casa,D 13-35,Michael Penix Jr.,-0.397,0.41,Samson Ebukam,0.65
-ATL,12,MIN,Fuera,D 14-28,Michael Penix Jr.,-0.175,0.41,Samson Ebukam,0.77
-ATL,13,DET,Casa,D 12-20,Andy Dalton,-0.373,0.96,"Samson Ebukam, Divine Deablo",0.84
-ATL,14,CLE,Fuera,D 13-27,Andy Dalton,-0.62,0.55,Divine Deablo,0.92
-ATL,15,WAS,Fuera,V 22-21,Andy Dalton,-0.177,0.55,Divine Deablo,1.0
-BAL,1,IND,Fuera,V 41-23,Lamar Jackson,0.777,0.0,,0.3
-BAL,2,NO,Casa,D 17-24,Lamar Jackson,-0.079,0.0,,0.32
-BAL,3,DAL,Neutral,V 34-31,Lamar Jackson,0.021,0.0,,0.35
-BAL,4,TEN,Casa,V 24-18,Lamar Jackson,0.614,0.73,Jovaughn Gwyn,0.39
-BAL,5,ATL,Fuera,V 30-23,Tyler Huntley,-0.013,1.1,"Durham Smythe, Jovaughn Gwyn",0.42
-BAL,6,CLE,Fuera,D 10-13,Tyler Huntley,0.041,1.1,"Durham Smythe, Jovaughn Gwyn",0.46
-BAL,7,CIN,Casa,D 13-35,Tyler Huntley,-0.215,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.5
-BAL,8,BUF,Fuera,D 10-36,Tyler Huntley,-0.229,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.55
-BAL,9,JAX,Casa,D 10-33,Joe Fagnano,-0.273,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.59
-BAL,10,LAC,Casa,D 20-23,Jacoby Brissett,-0.095,2.34,"Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.65
-BAL,11,CAR,Fuera,D 33-35,Jacoby Brissett,0.047,2.34,"Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.71
-BAL,12,HOU,Fuera,D 23-26,Jacoby Brissett,0.109,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.77
-BAL,14,TB,Casa,D 32-33,Jacoby Brissett,0.088,2.72,"Rayshawn Jenkins, Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.92
-BAL,15,PIT,Fuera,E 13-13,Jacoby Brissett,0.03,3.54,"Trey Hendrickson, Durham Smythe, Chuma Edoga, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",1.0
-BUF,1,HOU,Fuera,V 36-31,Josh Allen,0.089,0.0,,0.3
-BUF,2,DET,Casa,V 41-31,Josh Allen,0.452,0.0,,0.32
-BUF,3,LAC,Casa,V 24-16,Josh Allen,-0.053,0.0,,0.35
-BUF,4,NE,Casa,D 26-29,Josh Allen,-0.077,0.0,,0.39
-BUF,5,LA,Fuera,V 37-34,Josh Allen,0.033,0.0,,0.42
-BUF,6,LV,Fuera,V 33-30,Josh Allen,0.171,0.0,,0.46
-BUF,8,BAL,Casa,V 36-10,Josh Allen,0.229,0.68,C.J. Gardner-Johnson,0.55
-BUF,9,MIN,Fuera,V 23-6,Josh Allen,0.493,0.8,"Josh Palmer, Te'Cory Couch",0.59
-BUF,10,NYJ,Fuera,V 31-12,Josh Allen,0.439,0.27,Josh Palmer,0.65
-BUF,11,MIA,Casa,V 26-9,Josh Allen,0.362,0.27,Josh Palmer,0.71
-BUF,12,KC,Casa,V 13-10,Josh Allen,-0.012,0.27,Josh Palmer,0.77
-BUF,13,NE,Fuera,D 24-26,Josh Allen,0.019,0.55,"Josh Palmer, Tylan Grable",0.84
-BUF,14,GB,Fuera,V 40-37,Josh Allen,-0.148,0.55,"Josh Palmer, Tylan Grable",0.92
-BUF,15,CHI,Casa,V 34-28,Josh Allen,0.131,1.2,"Josh Palmer, Dee Alford, Maxwell Hairston",1.0
-CAR,1,CHI,Casa,D 37-59,Bryce Young,-0.062,0.0,,0.3
-CAR,2,ATL,Fuera,V 34-3,Bryce Young,0.408,0.0,,0.32
-CAR,3,CLE,Fuera,D 18-21,Bryce Young,-0.049,0.0,,0.35
-CAR,4,DET,Casa,V 32-26,Bryce Young,0.338,2.82,"Mike Jackson, Tyrel Dodson, Jaycee Horn, Xavier Legette, Cam Jackson",0.39
-CAR,6,PHI,Fuera,V 25-14,Bryce Young,0.132,3.08,"Mike Jackson, Tyrel Dodson, Jaycee Horn, Corey Bullock, Xavier Legette, Cam Jackson",0.46
-CAR,7,TB,Casa,D 13-43,Bryce Young,-0.444,2.26,"Mike Jackson, Jaycee Horn, Xavier Legette, Cam Jackson",0.5
-CAR,8,GB,Fuera,D 19-27,Bryce Young,-0.476,4.14,"Taylor Moton, Mike Jackson, Tyrel Dodson, Jaycee Horn, Akayleb Evans, Xavier Legette",0.55
-CAR,9,DEN,Casa,D 21-26,Bryce Young,-0.12,3.83,"Taylor Moton, Mike Jackson, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette",0.59
-CAR,10,NO,Fuera,V 20-17,Bryce Young,0.191,3.81,"Taylor Moton, Mike Jackson, Jaycee Horn, Akayleb Evans, Corey Bullock, Cam Jackson",0.65
-CAR,11,BAL,Casa,V 35-33,Bryce Young,-0.047,2.81,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson",0.71
-CAR,12,TB,Fuera,V 38-20,Bryce Young,0.413,3.08,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson, Torricelli Simpkins III",0.77
-CAR,13,MIN,Fuera,D 17-30,Bryce Young,-0.942,3.34,"Taylor Moton, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette, Cam Jackson",0.84
-CAR,14,NO,Casa,V 52-35,Bryce Young,0.435,3.89,"Taylor Moton, Marco Wilson, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette",0.92
-CAR,15,CIN,Casa,V 45-20,Bryce Young,0.383,2.81,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson",1.0
-CHI,1,CAR,Fuera,V 59-37,Caleb Williams,0.062,0.0,,0.3
-CHI,2,MIN,Casa,D 3-9,Caleb Williams,-0.029,0.0,,0.32
-CHI,3,PHI,Casa,V 27-7,Case Keenum,0.474,0.0,,0.35
-CHI,4,NYJ,Casa,V 23-12,Tyson Bagent,0.283,0.52,Braxton Jones,0.39
-CHI,5,GB,Fuera,D 7-31,Tyson Bagent,-0.504,0.52,Braxton Jones,0.42
-CHI,6,ATL,Fuera,V 31-23,Caleb Williams,0.486,1.57,"Montez Sweat, Dayo Odeyingbo, Braxton Jones",0.46
-CHI,7,NE,Casa,V 30-24,Caleb Williams,0.254,1.57,"Montez Sweat, Dayo Odeyingbo, Braxton Jones",0.5
-CHI,8,SEA,Fuera,V 34-17,Caleb Williams,0.327,1.79,"Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson",0.55
-CHI,9,TB,Casa,V 27-24,Caleb Williams,0.131,1.76,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones",0.59
-CHI,11,NO,Casa,V 21-13,Caleb Williams,0.243,2.12,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson",0.71
-CHI,12,DET,Fuera,V 39-35,Caleb Williams,0.018,2.32,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, Tyrique Stevenson",0.77
-CHI,13,JAX,Casa,V 27-9,Caleb Williams,0.021,2.68,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson, Tyrique Stevenson",0.84
-CHI,14,MIA,Fuera,V 29-23,Caleb Williams,0.207,1.76,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones",0.92
-CHI,15,BUF,Fuera,D 28-34,Caleb Williams,-0.131,2.84,"Kentavius Street, Devin Bush, Cole Kmet, Dayo Odeyingbo, Braxton Jones, Kyler Gordon",1.0
-CIN,1,TB,Casa,V 33-27,Joe Burrow,0.546,0.0,,0.3
-CIN,2,HOU,Fuera,V 20-6,Joe Burrow,0.24,0.0,,0.32
-CIN,3,PIT,Fuera,D 27-30,Joe Burrow,0.006,0.45,Andrei Iosivas,0.35
-CIN,4,JAX,Casa,D 17-22,Joe Burrow,0.043,0.99,"Jalen Davis, Andrei Iosivas",0.39
-CIN,5,MIA,Fuera,V 31-24,Joe Burrow,0.329,0.99,"Jalen Davis, Andrei Iosivas",0.42
-CIN,7,BAL,Fuera,V 35-13,Joe Burrow,0.215,0.99,"Jalen Davis, Andrei Iosivas",0.5
-CIN,8,TEN,Casa,V 43-36,Joe Burrow,-0.116,1.23,"Jalen Davis, Andrei Iosivas, Erick All",0.55
-CIN,9,ATL,Neutral,V 34-17,Joe Burrow,0.257,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.59
-CIN,10,PIT,Casa,V 38-18,Joe Burrow,0.587,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.65
-CIN,11,WAS,Fuera,D 20-22,Joe Burrow,0.059,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.71
-CIN,12,NO,Casa,V 19-9,Joe Burrow,0.179,1.14,"Jalen Davis, Erick All, Cashius Howell",0.77
-CIN,13,CLE,Fuera,D 10-27,Joe Burrow,-0.295,0.96,"Erick All, Jalen Rivers, Cashius Howell",0.84
-CIN,14,KC,Casa,V 30-20,Joe Burrow,-0.015,0.6,"Erick All, Cashius Howell",0.92
-CIN,15,CAR,Fuera,D 20-45,Joe Burrow,-0.383,0.6,"Erick All, Cashius Howell",1.0
-CLE,1,JAX,Fuera,D 10-34,Deshaun Watson,-1.177,0.0,,0.3
-CLE,2,TB,Fuera,V 23-19,Deshaun Watson,0.152,0.0,,0.32
-CLE,3,CAR,Casa,V 21-18,Deshaun Watson,0.049,0.0,,0.35
-CLE,4,PIT,Casa,V 27-24,Deshaun Watson,0.244,0.0,,0.39
-CLE,5,NYJ,Fuera,D 12-17,Deshaun Watson,-0.1,0.8,Luke Wypler,0.42
-CLE,6,BAL,Casa,V 13-10,Deshaun Watson,-0.041,0.8,Luke Wypler,0.46
-CLE,7,TEN,Fuera,V 27-24,Deshaun Watson,0.186,0.8,Luke Wypler,0.5
-CLE,8,PIT,Fuera,D 6-27,Deshaun Watson,-0.446,0.8,Luke Wypler,0.55
-CLE,9,NO,Fuera,D 22-23,Shedeur Sanders,-0.014,0.8,Luke Wypler,0.59
-CLE,10,HOU,Casa,V 27-24,Deshaun Watson,-0.118,0.8,Luke Wypler,0.65
-CLE,12,LV,Casa,D 13-16,Deshaun Watson,-0.005,0.8,Luke Wypler,0.77
-CLE,13,CIN,Casa,V 27-10,Shedeur Sanders,0.295,0.8,Luke Wypler,0.84
-CLE,14,ATL,Casa,V 27-13,Shedeur Sanders,0.62,1.5,"Luke Wypler, Carson Schwesinger",0.92
-CLE,15,NYG,Fuera,D 13-21,Shedeur Sanders,-0.1,1.5,"Luke Wypler, Carson Schwesinger",1.0
-DAL,1,NYG,Fuera,D 20-28,Dak Prescott,-0.081,0.0,,0.3
-DAL,2,WAS,Casa,V 37-20,Dak Prescott,0.231,0.0,,0.32
-DAL,3,BAL,Neutral,D 31-34,Dak Prescott,-0.021,0.0,,0.35
-DAL,4,HOU,Fuera,V 34-30,Dak Prescott,-0.038,0.63,Jalen Thompson,0.39
-DAL,5,TB,Casa,D 16-24,Dak Prescott,-0.355,1.39,"Jalen Thompson, TJ Bass",0.42
-DAL,6,GB,Fuera,D 13-23,Dak Prescott,-0.131,1.39,"Jalen Thompson, TJ Bass",0.46
-DAL,7,PHI,Fuera,V 38-21,Dak Prescott,0.258,1.39,"Jalen Thompson, TJ Bass",0.5
-DAL,8,ARI,Casa,D 30-33,Dak Prescott,0.424,1.39,"Jalen Thompson, TJ Bass",0.55
-DAL,9,IND,Fuera,V 27-23,Dak Prescott,-0.005,1.94,"Jalen Thompson, TJ Bass, Shavon Revel Jr., Malachi Lawrence",0.59
-DAL,10,SF,Casa,D 40-46,Dak Prescott,-0.529,0.92,"Jalen Thompson, Malachi Lawrence",0.65
-DAL,11,TEN,Casa,V 51-30,Dak Prescott,0.598,1.71,"Jalen Thompson, DaRon Bland, Malachi Lawrence",0.71
-DAL,12,PHI,Casa,D 38-39,Dak Prescott,0.315,1.34,"DaRon Bland, Shavon Revel Jr., Malachi Lawrence",0.77
-DAL,13,SEA,Fuera,D 10-36,Dak Prescott,-0.551,1.87,"DaRon Bland, Markquese Bell, TJ Bass",0.84
-DAL,15,LA,Fuera,D 23-30,Dak Prescott,-0.201,1.87,"DaRon Bland, Markquese Bell, TJ Bass",1.0
-DEN,1,KC,Fuera,D 10-31,Bo Nix,-0.409,0.0,,0.3
-DEN,2,JAX,Casa,V 20-13,Bo Nix,0.141,0.0,,0.32
-DEN,3,LA,Casa,V 30-26,Bo Nix,0.041,0.0,,0.35
-DEN,4,SF,Fuera,D 14-24,Bo Nix,-0.112,0.0,,0.39
-DEN,5,LAC,Fuera,V 23-17,Bo Nix,0.165,0.52,Pat Bryant,0.42
-DEN,6,SEA,Casa,V 17-14,Bo Nix,0.096,0.52,Pat Bryant,0.46
-DEN,7,ARI,Fuera,V 30-16,Bo Nix,0.28,0.94,"Jonah Elliss, Pat Bryant",0.5
-DEN,8,KC,Casa,V 28-24,Bo Nix,-0.085,1.8,"Kris Abrams-Draine, Jonah Elliss, Pat Bryant, RJ Harvey",0.55
-DEN,9,CAR,Fuera,V 26-21,Bo Nix,0.12,1.1,"Eyioma Uwazurike, Jonah Elliss, RJ Harvey",0.59
-DEN,11,LV,Casa,V 38-24,Bo Nix,0.346,1.67,"Eyioma Uwazurike, Kris Abrams-Draine, Jonah Elliss, RJ Harvey",0.71
-DEN,12,PIT,Fuera,D 5-27,Bo Nix,-0.402,1.94,"Devon Key, Eyioma Uwazurike, Kris Abrams-Draine, Jonah Elliss, RJ Harvey",0.77
-DEN,13,MIA,Casa,V 41-10,Bo Nix,0.275,0.81,"Eyioma Uwazurike, Jonah Elliss",0.84
-DEN,14,NYJ,Fuera,V 24-22,Bo Nix,0.116,0.99,"Kris Abrams-Draine, Jonah Elliss",0.92
-DEN,15,LV,Fuera,V 31-30,Bo Nix,-0.008,0.99,"Kris Abrams-Draine, Jonah Elliss",1.0
-DET,1,NO,Casa,V 31-30,Jared Goff,0.257,0.0,,0.3
-DET,2,BUF,Fuera,D 31-41,Jared Goff,-0.452,0.0,,0.32
-DET,3,NYJ,Casa,V 31-24,Jared Goff,0.116,0.92,"Avonte Maddox, Thomas Harper",0.35
-DET,4,CAR,Fuera,D 26-32,Jared Goff,-0.338,1.52,"Avonte Maddox, Rock Ya-Sin, Thomas Harper",0.39
-DET,5,ARI,Fuera,V 45-21,Jared Goff,0.358,0.92,"Avonte Maddox, Thomas Harper",0.42
-DET,7,GB,Casa,V 20-17,Jared Goff,-0.042,2.43,"Avonte Maddox, Ben Bartch, Juice Scruggs, Thomas Harper",0.5
-DET,8,MIN,Casa,V 19-15,Jared Goff,-0.016,1.66,"Avonte Maddox, Ben Bartch, Thomas Harper",0.55
-DET,9,MIA,Fuera,V 19-9,Jared Goff,0.182,3.1,"Avonte Maddox, Ben Bartch, Jack Campbell, Christian Mahogany, Thomas Harper",0.59
-DET,10,NE,Neutral,V 35-10,Jared Goff,0.606,2.36,"Avonte Maddox, Ben Bartch, Jack Campbell, Thomas Harper",0.65
-DET,11,TB,Casa,V 31-21,Jared Goff,0.297,3.63,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Cade Mays, Jack Campbell, Thomas Harper",0.71
-DET,12,CHI,Casa,D 35-39,Jared Goff,-0.018,4.0,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Cade Mays, Jack Campbell, Thomas Harper",0.77
-DET,13,ATL,Fuera,V 20-12,Jared Goff,0.373,4.36,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Malcolm Rodriguez, Cade Mays, Jack Campbell",0.84
-DET,14,TEN,Casa,V 31-24,Jared Goff,0.331,5.0,"Avonte Maddox, Ben Bartch, Penei Sewell, Aidan Hutchinson, Malcolm Rodriguez, Cade Mays",0.92
-DET,15,MIN,Fuera,V 27-24,Jared Goff,0.235,5.0,"Chuck Clark, Avonte Maddox, Ben Bartch, Penei Sewell, Aidan Hutchinson, Malcolm Rodriguez",1.0
-GB,1,MIN,Fuera,D 22-39,Jordan Love,-0.206,0.0,,0.3
-GB,2,NYJ,Fuera,V 20-17,Jordan Love,-0.116,0.0,,0.32
-GB,3,ATL,Casa,D 14-35,Jordan Love,-0.171,0.0,,0.35
-GB,4,TB,Fuera,V 17-14,Jordan Love,-0.02,1.43,"Zach Bako-Bewele, Jayden Reed, Donovan Jennings, Jager Burton",0.39
-GB,5,CHI,Casa,V 31-7,Jordan Love,0.504,1.97,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Edgerrin Cooper, Jager Burton",0.42
-GB,6,DAL,Casa,V 23-13,Jordan Love,0.131,2.05,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper",0.46
-GB,7,DET,Fuera,D 17-20,Jordan Love,0.042,1.57,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Edgerrin Cooper",0.5
-GB,8,CAR,Casa,V 27-19,Jordan Love,0.476,2.46,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.55
-GB,9,NE,Fuera,V 45-27,Jordan Love,0.511,2.05,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper",0.59
-GB,10,MIN,Casa,D 10-30,Jordan Love,-0.797,2.65,"Aaron Banks, Zach Bako-Bewele, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.65
-GB,12,LA,Fuera,D 13-26,Jordan Love,-0.129,3.24,"Zach Bako-Bewele, Carrington Valentine, Jayden Reed, Jacob Monk, Travis Glover, Edgerrin Cooper",0.77
-GB,13,NO,Fuera,V 33-20,Jordan Love,0.327,2.47,"Zach Bako-Bewele, Carrington Valentine, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.84
-GB,14,BUF,Casa,D 37-40,Jordan Love,0.148,2.92,"Zach Bako-Bewele, Jayden Reed, Jacob Monk, Travis Glover, Edgerrin Cooper, John Williams",0.92
-GB,15,MIA,Casa,V 28-7,Jordan Love,0.074,2.34,"Zach Bako-Bewele, Karl Brooks, Tucker Kraft, Jayden Reed, Edgerrin Cooper",1.0
-HOU,1,BUF,Casa,D 31-36,C.J. Stroud,-0.089,0.0,,0.3
-HOU,2,CIN,Casa,D 6-20,C.J. Stroud,-0.24,0.68,Henry To'oTo'o,0.32
-HOU,3,IND,Fuera,D 17-19,C.J. Stroud,-0.05,0.68,Henry To'oTo'o,0.35
-HOU,4,DAL,Casa,D 30-34,C.J. Stroud,0.038,1.23,"Wyatt Teller, Henry To'oTo'o",0.39
-HOU,5,TEN,Fuera,V 26-3,C.J. Stroud,0.672,0.68,Henry To'oTo'o,0.42
-HOU,6,JAX,Neutral,V 34-31,C.J. Stroud,0.049,0.55,Wyatt Teller,0.46
-HOU,7,NYG,Casa,D 21-27,C.J. Stroud,-0.392,0.93,"Wyatt Teller, Kenneth Murray, Jr.",0.5
-HOU,9,LAC,Fuera,V 44-22,C.J. Stroud,0.354,0.91,"Wyatt Teller, Jaylin Noel",0.59
-HOU,10,CLE,Fuera,D 24-27,C.J. Stroud,0.118,0.36,Jaylin Noel,0.65
-HOU,11,IND,Casa,V 26-3,C.J. Stroud,0.338,1.63,"M.J. Stewart, Azeez Al-Shaair, Jaylin Noel",0.71
-HOU,12,BAL,Casa,V 26-23,C.J. Stroud,-0.109,2.49,"Trent Brown, M.J. Stewart, Azeez Al-Shaair, Jaylin Noel",0.77
-HOU,13,PIT,Fuera,D 10-13,C.J. Stroud,0.152,2.71,"M.J. Stewart, Azeez Al-Shaair, Jacob Hummel, Jaylin Noel, Febechi Nwaiwu",0.84
-HOU,14,WAS,Fuera,D 19-22,C.J. Stroud,-0.123,2.92,"M.J. Stewart, Azeez Al-Shaair, David Montgomery, Kenneth Murray, Jr., Jacob Hummel, Jaylin Noel",0.92
-HOU,15,JAX,Casa,D 10-16,C.J. Stroud,-0.287,2.53,"M.J. Stewart, Azeez Al-Shaair, David Montgomery, Jacob Hummel, Jaylin Noel",1.0
-IND,1,BAL,Casa,D 23-41,Daniel Jones,-0.777,0.0,,0.3
-IND,2,KC,Fuera,D 30-33,Daniel Jones,-0.066,0.0,,0.32
-IND,3,HOU,Casa,V 19-17,Daniel Jones,0.05,0.36,Alec Pierce,0.35
-IND,4,WAS,Neutral,V 30-13,Daniel Jones,0.035,0.36,Alec Pierce,0.39
-IND,5,PIT,Fuera,D 22-34,Daniel Jones,-0.165,0.88,"Arden Key, Alec Pierce",0.42
-IND,6,TEN,Casa,D 20-26,Daniel Jones,0.082,0.88,"Arden Key, Alec Pierce",0.46
-IND,7,MIN,Fuera,D 10-16,Daniel Jones,-0.007,0.88,"Arden Key, Alec Pierce",0.5
-IND,8,JAX,Fuera,D 7-42,Daniel Jones,-0.601,1.24,"Arden Key, Alec Pierce, Cam Taylor-Britt",0.55
-IND,9,DAL,Casa,D 23-27,Daniel Jones,0.005,1.24,"Arden Key, Alec Pierce, Cam Taylor-Britt",0.59
-IND,10,MIA,Casa,V 24-22,Daniel Jones,-0.024,1.67,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Cam Taylor-Britt",0.65
-IND,11,HOU,Fuera,D 3-26,Daniel Jones,-0.338,2.02,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Cam Taylor-Britt, Jaylon Carlies",0.71
-IND,12,NYG,Casa,D 30-34,Anthony Richardson,-0.14,1.65,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Jaylon Carlies",0.77
-IND,14,PHI,Fuera,V 27-0,Anthony Richardson,0.59,2.08,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Jaylon Carlies, Dalton Tucker",0.92
-IND,15,TEN,Fuera,D 14-20,Anthony Richardson,-0.491,3.43,"Mo Alie-Cox, Akeem Davis-Gaither, Sauce Gardner, Luke Tenuta, Alec Pierce, Will Mallory",1.0
-JAX,1,CLE,Casa,V 34-10,Trevor Lawrence,1.177,0.0,,0.3
-JAX,2,DEN,Fuera,D 13-20,Trevor Lawrence,-0.141,0.0,,0.32
-JAX,3,NE,Casa,V 35-6,Trevor Lawrence,0.22,0.0,,0.35
-JAX,4,CIN,Fuera,V 22-17,Trevor Lawrence,-0.043,0.0,,0.39
-JAX,5,PHI,Neutral,V 19-17,Trevor Lawrence,0.192,0.0,,0.42
-JAX,6,HOU,Neutral,D 31-34,Trevor Lawrence,-0.049,1.08,"Anton Harrison, Rayuan Lane III",0.46
-JAX,8,IND,Casa,V 42-7,Trevor Lawrence,0.601,1.35,"Eric Murray, Anton Harrison",0.55
-JAX,9,BAL,Fuera,V 33-10,Trevor Lawrence,0.273,1.68,"Eric Murray, DaVon Hamilton, Anton Harrison",0.59
-JAX,10,TEN,Fuera,V 40-23,Trevor Lawrence,0.183,1.68,"Eric Murray, DaVon Hamilton, Anton Harrison",0.65
-JAX,11,NYG,Fuera,D 18-23,Trevor Lawrence,-0.28,2.63,"Eric Murray, DaVon Hamilton, Anton Harrison, Jarrian Jones, Rayuan Lane III",0.71
-JAX,12,TEN,Casa,V 37-20,Trevor Lawrence,0.444,2.41,"Eric Murray, DaVon Hamilton, Robert Hainsey, Anton Harrison",0.77
-JAX,13,CHI,Fuera,D 9-27,Trevor Lawrence,-0.021,2.83,"Eric Murray, DaVon Hamilton, Walker Little, Anton Harrison, Jarrian Jones",0.84
-JAX,14,PIT,Casa,V 27-9,Trevor Lawrence,0.2,3.91,"Eric Murray, DaVon Hamilton, Walker Little, Robert Hainsey, Anton Harrison, Jarrian Jones",0.92
-JAX,15,HOU,Fuera,V 16-10,Quinn Ewers,0.287,3.57,"Eric Murray, DaVon Hamilton, Walker Little, Robert Hainsey, Anton Harrison, Jarrian Jones",1.0
-KC,1,DEN,Casa,V 31-10,Patrick Mahomes,0.409,0.0,,0.3
-KC,2,IND,Casa,V 33-30,Patrick Mahomes,0.066,0.0,,0.32
-KC,3,MIA,Fuera,V 24-10,Patrick Mahomes,0.286,0.42,Kristian Fulton,0.35
-KC,4,LV,Fuera,V 30-27,Patrick Mahomes,0.194,0.79,Kingsley Suamataia,0.39
-KC,6,LAC,Casa,V 22-6,Patrick Mahomes,0.394,0.5,Tyquan Thornton,0.46
-KC,7,SEA,Fuera,D 3-20,Patrick Mahomes,-0.223,0.5,Tyquan Thornton,0.5
-KC,8,DEN,Fuera,D 24-28,Patrick Mahomes,0.085,2.29,"L'Jarius Sneed, Joshua Ezeudu, Tyquan Thornton, Kingsley Suamataia",0.55
-KC,9,NYJ,Casa,V 35-12,Patrick Mahomes,0.403,1.01,"L'Jarius Sneed, Tyquan Thornton",0.59
-KC,10,ATL,Fuera,V 35-13,Patrick Mahomes,0.397,1.01,"L'Jarius Sneed, Tyquan Thornton",0.65
-KC,11,ARI,Casa,V 34-7,Patrick Mahomes,0.317,1.01,"L'Jarius Sneed, Tyquan Thornton",0.71
-KC,12,BUF,Fuera,D 10-13,Patrick Mahomes,0.012,1.01,"L'Jarius Sneed, Tyquan Thornton",0.77
-KC,13,LA,Fuera,V 17-10,Patrick Mahomes,0.094,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.84
-KC,14,CIN,Fuera,D 20-30,Patrick Mahomes,0.015,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.92
-KC,15,NE,Casa,D 20-23,Patrick Mahomes,0.106,1.59,"Kristian Fulton, Tyquan Thornton, Jaden Hicks, Jalen Royals",1.0
-LA,1,SF,Neutral,D 7-27,Matthew Stafford,-0.25,0.0,,0.3
-LA,2,NYG,Casa,V 28-6,Matthew Stafford,0.52,0.43,Myles Garrett,0.32
-LA,3,DEN,Fuera,D 26-30,Matthew Stafford,-0.041,0.43,Myles Garrett,0.35
-LA,4,PHI,Fuera,V 24-20,Matthew Stafford,0.226,0.78,"Myles Garrett, Terrance Ferguson",0.39
-LA,5,BUF,Casa,D 34-37,Matthew Stafford,-0.033,1.28,"Myles Garrett, Emmanuel Forbes, Terrance Ferguson",0.42
-LA,6,ARI,Casa,D 16-18,Matthew Stafford,-0.086,1.57,"Myles Garrett, Alaric Jackson, Terrance Ferguson",0.46
-LA,7,LV,Fuera,V 35-21,Matthew Stafford,0.7,2.26,"Davante Adams, Myles Garrett, Poona Ford, Kobie Turner, Terrance Ferguson",0.5
-LA,8,LAC,Casa,V 24-9,Matthew Stafford,0.12,2.58,"David Quessenberry, Davante Adams, Myles Garrett, Poona Ford, Kobie Turner, Terrance Ferguson",0.55
-LA,9,WAS,Fuera,V 20-13,Matthew Stafford,0.109,2.88,"David Quessenberry, Davante Adams, Poona Ford, Jaylen Watson, Kobie Turner, Terrance Ferguson",0.59
-LA,10,ARI,Fuera,V 34-6,Matthew Stafford,0.287,3.3,"Davante Adams, Poona Ford, Jaylen Watson, Puka Nacua, Kobie Turner, Terrance Ferguson",0.65
-LA,12,GB,Casa,V 26-13,Matthew Stafford,0.129,2.75,"Davante Adams, Poona Ford, Jaylen Watson, Puka Nacua, Terrance Ferguson",0.77
-LA,13,KC,Casa,D 10-17,Matthew Stafford,-0.094,3.67,"Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen, Puka Nacua",0.84
-LA,14,SF,Fuera,D 12-27,Matthew Stafford,-0.346,4.42,"David Quessenberry, Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen",0.92
-LA,15,DAL,Casa,V 30-23,Matthew Stafford,0.201,4.9,"Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen, Puka Nacua",1.0
-LAC,1,ARI,Casa,D 14-26,Justin Herbert,-0.078,0.0,,0.3
-LAC,2,LV,Casa,D 14-26,Justin Herbert,-0.118,0.0,,0.32
-LAC,3,BUF,Fuera,D 16-24,Justin Herbert,0.053,0.32,David Njoku,0.35
-LAC,4,SEA,Fuera,D 23-30,Justin Herbert,-0.309,0.32,David Njoku,0.39
-LAC,5,DEN,Casa,D 17-23,Justin Herbert,-0.165,2.34,"David Njoku, Rashawn Slater, Trevor Penning, Ladd McConkey",0.42
-LAC,6,KC,Fuera,D 6-22,Justin Herbert,-0.394,2.2,"David Njoku, Rashawn Slater, Trevor Penning, Jamaree Caldwell",0.46
-LAC,8,LA,Fuera,D 9-24,Justin Herbert,-0.12,3.03,"David Njoku, Derwin James, Rashawn Slater, Trevor Penning, Alex Harkey",0.55
-LAC,9,HOU,Casa,D 22-44,Justin Herbert,-0.354,2.95,"David Njoku, Derwin James, Rashawn Slater, Trevor Penning, Ladd McConkey",0.59
-LAC,10,BAL,Fuera,V 23-20,Justin Herbert,0.095,3.44,"Derwin James, Kayode Awosika, Rashawn Slater, Trevor Penning, Alex Harkey",0.65
-LAC,11,NYJ,Casa,D 24-27,Justin Herbert,-0.289,2.82,"Derwin James, Rashawn Slater, Trevor Penning, Cole Strange",0.71
-LAC,12,NE,Casa,D 10-35,DJ Uiagalelei,-0.333,3.02,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Alex Harkey",0.77
-LAC,13,TB,Fuera,D 12-20,Justin Herbert,-0.044,3.77,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Travis Burke, Alex Harkey",0.84
-LAC,14,LV,Fuera,V 41-18,Justin Herbert,0.503,3.83,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Travis Burke, Logan Taylor",0.92
-LAC,15,SF,Casa,D 21-31,Justin Herbert,-0.565,2.52,"Rashawn Slater, Trevor Penning, Deane Leonard, Cole Strange",1.0
-LV,1,MIA,Casa,V 27-13,Kirk Cousins,0.272,0.0,,0.3
-LV,2,LAC,Fuera,V 26-14,Kirk Cousins,0.118,0.0,,0.32
-LV,3,NO,Fuera,V 35-27,Kirk Cousins,0.144,0.49,Darien Porter,0.35
-LV,4,KC,Casa,D 27-30,Kirk Cousins,-0.194,0.69,"Isaiah Pola-Mao, Jack Bech",0.39
-LV,5,NE,Fuera,D 17-45,Kirk Cousins,-0.162,1.07,"Isaiah Pola-Mao, Caleb Rogers, Jack Bech",0.42
-LV,6,BUF,Casa,D 30-33,Kirk Cousins,-0.171,1.47,"Isaiah Pola-Mao, Jackson Powers-Johnson, Jack Bech",0.46
-LV,7,LA,Casa,D 21-35,Kirk Cousins,-0.7,1.47,"Isaiah Pola-Mao, Jackson Powers-Johnson, Jack Bech",0.5
-LV,8,NYJ,Fuera,V 38-33,Kirk Cousins,0.018,0.79,Jackson Powers-Johnson,0.55
-LV,9,SF,Fuera,D 17-38,Kirk Cousins,-0.885,1.1,"Isaiah Pola-Mao, Jackson Powers-Johnson",0.59
-LV,10,SEA,Casa,D 13-21,Fernando Mendoza,-0.435,1.48,"Isaiah Pola-Mao, Jackson Powers-Johnson, Caleb Rogers",0.65
-LV,11,DEN,Fuera,D 24-38,Fernando Mendoza,-0.346,1.66,"Jackson Powers-Johnson, Caleb Rogers, Darien Porter",0.71
-LV,12,CLE,Fuera,V 16-13,Fernando Mendoza,0.005,1.97,"Isaiah Pola-Mao, Jackson Powers-Johnson, Caleb Rogers, Jermod McCoy",0.77
-LV,14,LAC,Casa,D 18-41,Fernando Mendoza,-0.503,1.93,"Isaiah Pola-Mao, Jackson Powers-Johnson, Darien Porter, Hezekiah Masses",0.92
-LV,15,DEN,Casa,D 30-31,Fernando Mendoza,0.008,1.59,"Isaiah Pola-Mao, Jackson Powers-Johnson, Darien Porter",1.0
-MIA,1,LV,Fuera,D 13-27,Malik Willis,-0.272,0.0,,0.3
-MIA,2,SF,Fuera,D 13-35,Malik Willis,-0.363,0.0,,0.32
-MIA,3,KC,Casa,D 10-24,Malik Willis,-0.286,0.29,Zayne Anderson,0.35
-MIA,4,MIN,Fuera,D 10-15,Malik Willis,-0.117,0.42,De'Von Achane,0.39
-MIA,5,CIN,Casa,D 24-31,Malik Willis,-0.329,0.42,De'Von Achane,0.42
-MIA,7,NYJ,Fuera,V 28-25,Malik Willis,0.101,0.71,"De'Von Achane, Jarrett Kingston",0.5
-MIA,8,NE,Casa,D 19-24,Malik Willis,-0.416,0.42,De'Von Achane,0.55
-MIA,9,DET,Casa,D 9-19,Malik Willis,-0.182,1.01,"Zayne Anderson, De'Von Achane, Jarrett Kingston",0.59
-MIA,10,IND,Fuera,D 22-24,Kyle McCord,0.024,1.51,"Zach Sieler, De'Von Achane, Christian Haynes",0.65
-MIA,11,BUF,Fuera,D 9-26,Kyle McCord,-0.362,2.72,"Zach Sieler, De'Von Achane, Andrew Meyer, Jordan Phillips, Zeek Biggers",0.71
-MIA,12,NYJ,Casa,D 12-23,Kyle McCord,-0.005,2.72,"Zach Sieler, De'Von Achane, Andrew Meyer, Jordan Phillips, Zeek Biggers",0.77
-MIA,13,DEN,Fuera,D 10-41,Kyle McCord,-0.275,3.36,"Zach Sieler, De'Von Achane, Andrew Meyer, Malik Washington, Jordan Phillips, Zeek Biggers",0.84
-MIA,14,CHI,Casa,D 23-29,Kyle McCord,-0.207,4.21,"Zach Sieler, De'Von Achane, Andrew Meyer, Malik Washington, Jordan Phillips, Zeek Biggers",0.92
-MIA,15,GB,Fuera,D 7-28,Malik Willis,-0.074,4.78,"Zach Sieler, De'Von Achane, Chukwuebuka Godrick, Andrew Meyer, Malik Washington, Jordan Phillips",1.0
-MIN,1,GB,Casa,V 39-22,Kyler Murray,0.206,0.0,,0.3
-MIN,2,CHI,Fuera,V 9-3,Carson Wentz,0.029,0.0,,0.32
-MIN,3,TB,Fuera,V 23-16,Kyler Murray,-0.034,0.0,,0.35
-MIN,4,MIA,Casa,V 15-10,Kyler Murray,0.117,0.42,Josh Oliver,0.39
-MIN,5,NO,Fuera,V 23-13,Kyler Murray,0.1,1.04,"Josh Oliver, Donovan Jackson",0.42
-MIN,7,IND,Casa,V 16-10,Kyler Murray,0.007,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.5
-MIN,8,DET,Fuera,D 15-19,Kyler Murray,0.016,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.55
-MIN,9,BUF,Casa,D 6-23,Carson Wentz,-0.493,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.59
-MIN,10,GB,Fuera,V 30-10,Kirk Cousins,0.797,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.65
-MIN,11,SF,Neutral,D 10-35,Kirk Cousins,-0.544,1.04,"Josh Oliver, Donovan Jackson",0.71
-MIN,12,ATL,Casa,V 28-14,Kirk Cousins,0.175,1.04,"Josh Oliver, Donovan Jackson",0.77
-MIN,13,CAR,Casa,V 30-17,Kirk Cousins,0.942,1.49,"Josh Oliver, Theo Jackson, Donovan Jackson",0.84
-MIN,14,NE,Fuera,V 10-9,Kirk Cousins,0.127,2.04,"Josh Oliver, Theo Jackson, Ryan Van Demark, Donovan Jackson",0.92
-MIN,15,DET,Casa,D 24-27,Kirk Cousins,-0.235,2.59,"Josh Oliver, Andrew Van Ginkel, Theo Jackson, Ryan Van Demark, Donovan Jackson",1.0
-NE,1,SEA,Fuera,D 10-13,Drake Maye,-0.087,0.0,,0.3
-NE,2,PIT,Casa,V 20-3,Drake Maye,0.343,0.0,,0.32
-NE,3,JAX,Fuera,D 6-35,Drake Maye,-0.22,0.51,Mike Onwenu,0.35
-NE,4,BUF,Fuera,V 29-26,Drake Maye,0.077,1.38,"Greg Van Roten, Mike Onwenu, Walter Rouse",0.39
-NE,5,LV,Casa,V 45-17,Drake Maye,0.162,2.0,"Greg Van Roten, Mack Hollins, Mike Onwenu, Walter Rouse",0.42
-NE,6,NYJ,Casa,V 26-19,Drake Maye,0.158,1.56,"Greg Van Roten, Mack Hollins, Mike Onwenu",0.46
-NE,7,CHI,Fuera,D 24-30,Drake Maye,-0.254,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.5
-NE,8,MIA,Fuera,V 24-19,Drake Maye,0.416,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.55
-NE,9,GB,Casa,D 27-45,Drake Maye,-0.511,2.14,"Greg Van Roten, Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs",0.59
-NE,10,DET,Neutral,D 10-35,Drake Maye,-0.606,1.97,"Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs, TreVeyon Henderson",0.65
-NE,12,LAC,Fuera,V 35-10,Tommy DeVito,0.333,2.2,"Greg Van Roten, A.J. Brown, Mike Onwenu, Romeo Doubs, TreVeyon Henderson",0.77
-NE,13,BUF,Casa,V 26-24,Tommy DeVito,-0.019,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.84
-NE,14,MIN,Casa,D 9-10,Tommy DeVito,-0.127,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.92
-NE,15,KC,Fuera,V 23-20,Tommy DeVito,-0.106,2.4,"A.J. Brown, Mike Onwenu, Charles Woods, Walter Rouse, TreVeyon Henderson, Caleb Lomu",1.0
-NO,1,DET,Fuera,D 30-31,Tyler Shough,-0.257,0.0,,0.3
-NO,2,BAL,Fuera,V 24-17,Tyler Shough,0.079,0.0,,0.32
-NO,3,LV,Casa,D 27-35,Tyler Shough,-0.144,0.92,Kelvin Banks Jr.,0.35
-NO,4,ATL,Casa,D 24-45,Tyler Shough,-0.492,1.26,"Travis Etienne, Kelvin Banks Jr.",0.39
-NO,5,MIN,Casa,D 13-23,Tyler Shough,-0.1,1.26,"Travis Etienne, Kelvin Banks Jr.",0.42
-NO,6,NYG,Fuera,V 34-27,Tyler Shough,0.187,1.26,"Travis Etienne, Kelvin Banks Jr.",0.46
-NO,7,PIT,Neutral,D 10-16,Tyler Shough,-0.08,1.67,"Travis Etienne, Kelvin Banks Jr., Danny Stutsman",0.5
-NO,9,CLE,Casa,V 23-22,Tyler Shough,0.014,1.04,"Travis Etienne, Asim Richards",0.59
-NO,10,CAR,Casa,D 17-20,Tyler Shough,-0.191,0.0,,0.65
-NO,11,CHI,Fuera,D 13-21,Tyler Shough,-0.243,0.42,Jeremiah Wright,0.71
-NO,12,CIN,Fuera,D 9-19,Tyler Shough,-0.179,0.42,Jeremiah Wright,0.77
-NO,13,GB,Casa,D 20-33,Spencer Rattler,-0.327,0.79,"Jeremiah Wright, Mason Murphy",0.84
-NO,14,CAR,Fuera,D 35-52,Spencer Rattler,-0.435,0.79,"Jeremiah Wright, Mason Murphy",0.92
-NO,15,TB,Fuera,V 32-20,Spencer Rattler,0.177,0.0,,1.0
-NYG,1,DAL,Casa,V 28-20,Jaxson Dart,0.081,0.0,,0.3
-NYG,2,LA,Fuera,D 6-28,Jaxson Dart,-0.52,0.0,,0.32
-NYG,3,TEN,Casa,V 12-7,Jameis Winston,0.097,0.0,,0.35
-NYG,4,ARI,Casa,V 36-24,Jameis Winston,0.0,1.58,"Brian Burns, John Michael Schmitz, Colton Hood",0.39
-NYG,5,WAS,Fuera,E 27-27,Jameis Winston,-0.175,1.99,"Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.42
-NYG,6,NO,Casa,D 27-34,Jameis Winston,-0.187,1.52,"Brian Burns, Chauncey Golston, John Michael Schmitz",0.46
-NYG,7,HOU,Fuera,V 27-21,J.J. McCarthy,0.392,2.71,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.5
-NYG,9,PHI,Fuera,V 19-11,J.J. McCarthy,0.219,3.3,"Tremaine Edmunds, Brian Burns, Paulson Adebo, Chauncey Golston, John Michael Schmitz, Tyler Nubin",0.59
-NYG,10,WAS,Casa,D 21-24,J.J. McCarthy,0.259,2.71,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.65
-NYG,11,JAX,Casa,V 23-18,J.J. McCarthy,0.28,2.56,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Marcus Mbow",0.71
-NYG,12,IND,Fuera,V 34-30,J.J. McCarthy,0.14,4.06,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, John Michael Schmitz, Tyler Nubin",0.77
-NYG,13,SF,Casa,D 23-33,J.J. McCarthy,-0.199,3.76,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, John Michael Schmitz, Marcus Mbow",0.84
-NYG,14,SEA,Fuera,D 10-38,J.J. McCarthy,-0.114,3.11,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, Marcus Mbow, Colton Hood",0.92
-NYG,15,CLE,Casa,V 21-13,J.J. McCarthy,0.1,3.42,"Tremaine Edmunds, Devin Singletary, Brian Burns, Chauncey Golston, Greg Newsome II, Bryan Hudson",1.0
-NYJ,1,TEN,Fuera,V 23-10,Geno Smith,0.478,0.0,,0.3
-NYJ,2,GB,Casa,D 17-20,Geno Smith,0.116,0.0,,0.32
-NYJ,3,DET,Fuera,D 24-31,Geno Smith,-0.116,0.36,David Onyemata,0.35
-NYJ,4,CHI,Fuera,D 12-23,Geno Smith,-0.283,0.36,David Onyemata,0.39
-NYJ,5,CLE,Casa,V 17-12,Geno Smith,0.1,0.68,"David Onyemata, Andre Cisco",0.42
-NYJ,6,NE,Fuera,D 19-26,Geno Smith,-0.158,0.36,David Onyemata,0.46
-NYJ,7,MIA,Casa,D 25-28,Geno Smith,-0.101,0.36,David Onyemata,0.5
-NYJ,8,LV,Casa,D 33-38,Geno Smith,-0.018,1.43,"David Onyemata, Jordan Meredith, T'Vondre Sweat",0.55
-NYJ,9,KC,Fuera,D 12-35,Geno Smith,-0.403,1.75,"David Onyemata, Jordan Meredith, Andre Cisco, T'Vondre Sweat",0.59
-NYJ,10,BUF,Casa,D 12-31,Geno Smith,-0.439,0.72,"David Onyemata, T'Vondre Sweat",0.65
-NYJ,11,LAC,Fuera,V 27-24,Geno Smith,0.289,1.43,"David Onyemata, Jordan Meredith, T'Vondre Sweat",0.71
-NYJ,12,MIA,Fuera,V 23-12,Geno Smith,0.005,1.07,"David Onyemata, Jordan Meredith",0.77
-NYJ,14,DEN,Casa,D 22-24,Geno Smith,-0.116,0.71,Jordan Meredith,0.92
-NYJ,15,ARI,Fuera,V 35-14,Geno Smith,0.744,0.0,,1.0
-PHI,1,WAS,Casa,V 24-22,Jalen Hurts,0.052,0.0,,0.3
-PHI,2,TEN,Fuera,V 24-20,Jalen Hurts,-0.1,0.78,Landon Dickerson,0.32
-PHI,3,CHI,Fuera,D 7-27,Jalen Hurts,-0.474,0.78,Landon Dickerson,0.35
-PHI,4,LA,Casa,D 20-24,Jalen Hurts,-0.226,0.78,Landon Dickerson,0.39
-PHI,5,JAX,Neutral,D 17-19,Jalen Hurts,-0.192,1.28,"Landon Dickerson, Jeremiah Trotter Jr.",0.42
-PHI,6,CAR,Casa,D 14-25,Tanner McKee,-0.132,2.3,"Marcus Epps, Landon Dickerson, Will Shipley, Drew Kendall",0.46
-PHI,7,DAL,Casa,D 21-38,Tanner McKee,-0.258,1.07,"Marcus Epps, Will Shipley, Willie Lampkin",0.5
-PHI,8,WAS,Fuera,D 10-27,Tanner McKee,-0.04,0.91,"Dameon Pierce, Will Shipley",0.55
-PHI,9,NYG,Casa,D 11-19,Joe Milton III,-0.219,1.11,"Will Shipley, Jake Majors",0.59
-PHI,11,PIT,Casa,V 19-16,Joe Milton III,0.151,1.93,"Kenny Moore II, Zack Baun, Dontayvion Wicks, Willie Lampkin",0.71
-PHI,12,DAL,Fuera,V 39-38,Joe Milton III,-0.315,1.67,"Zack Baun, Dontayvion Wicks, Willie Lampkin",0.77
-PHI,13,ARI,Fuera,D 38-39,Joe Milton III,0.332,1.59,"Kenny Moore II, Zack Baun, Dontayvion Wicks",0.84
-PHI,14,IND,Casa,D 0-27,Joe Milton III,-0.59,1.34,"Zack Baun, Dontayvion Wicks",0.92
-PHI,15,SEA,Casa,D 17-25,Joe Milton III,-0.096,3.25,"Jonathan Greenard, Zack Baun, Dontayvion Wicks, Jalyx Hunt, Smael Mondon Jr., Drew Kendall",1.0
-PIT,1,ATL,Casa,V 20-13,Aaron Rodgers,0.09,0.0,,0.3
-PIT,2,NE,Fuera,D 3-20,Aaron Rodgers,-0.343,0.0,,0.32
-PIT,3,CIN,Casa,V 30-27,Aaron Rodgers,-0.006,1.59,"Dylan Cook, Spencer Anderson",0.35
-PIT,4,CLE,Fuera,D 24-27,Aaron Rodgers,-0.244,1.59,"Dylan Cook, Spencer Anderson",0.39
-PIT,5,IND,Casa,V 34-22,Aaron Rodgers,0.165,2.72,"Rayshawn Jenkins, Michael Pittman, Dylan Cook, Spencer Anderson, Derrick Harmon",0.42
-PIT,6,TB,Fuera,V 26-19,Aaron Rodgers,0.01,3.03,"Rayshawn Jenkins, Michael Pittman, Dylan Cook, Spencer Anderson, Roman Wilson, Derrick Harmon",0.46
-PIT,7,NO,Neutral,V 16-10,Aaron Rodgers,0.08,2.01,"Michael Pittman, Dylan Cook, Roman Wilson, Derrick Harmon",0.5
-PIT,8,CLE,Casa,V 27-6,Aaron Rodgers,0.446,2.01,"Michael Pittman, Dylan Cook, Roman Wilson, Derrick Harmon",0.55
-PIT,10,CIN,Fuera,D 18-38,Aaron Rodgers,-0.587,1.7,"Michael Pittman, Dylan Cook, Roman Wilson",0.65
-PIT,11,PHI,Fuera,D 16-19,Aaron Rodgers,-0.151,2.13,"Michael Pittman, Dylan Cook, Mason McCormick",0.71
-PIT,12,DEN,Casa,V 27-5,Mason Rudolph,0.402,1.68,"Dylan Cook, Mason McCormick",0.77
-PIT,13,HOU,Casa,V 13-10,Mason Rudolph,-0.152,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",0.84
-PIT,14,JAX,Fuera,D 9-27,Mason Rudolph,-0.2,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",0.92
-PIT,15,BAL,Casa,E 13-13,Mason Rudolph,-0.03,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",1.0
-SEA,1,NE,Casa,V 13-10,Drew Lock,0.087,0.0,,0.3
-SEA,2,ARI,Fuera,V 31-7,Drew Lock,0.332,0.0,,0.32
-SEA,3,WAS,Fuera,D 31-33,Sam Darnold,0.061,0.75,Anthony Bradford,0.35
-SEA,4,LAC,Casa,V 30-23,Sam Darnold,0.309,1.15,"AJ Finley, Anthony Bradford",0.39
-SEA,5,SF,Casa,D 29-32,Sam Darnold,-0.172,0.75,Anthony Bradford,0.42
-SEA,6,DEN,Fuera,D 14-17,Sam Darnold,-0.096,1.13,"Rodney Thomas, Anthony Bradford",0.46
-SEA,7,KC,Casa,V 20-3,Sam Darnold,0.223,0.86,"Rodney Thomas, Christian Haynes",0.5
-SEA,8,CHI,Casa,D 17-34,Sam Darnold,-0.327,1.05,"Emanuel Wilson, Anthony Bradford",0.55
-SEA,9,ARI,Casa,V 17-3,Drew Lock,0.175,0.29,Emanuel Wilson,0.59
-SEA,10,LV,Fuera,V 21-13,Drew Lock,0.435,0.63,"Rodney Thomas, George Holani",0.65
-SEA,12,SF,Fuera,D 17-20,Sam Darnold,0.085,0.54,"Bobby Hart, George Holani",0.77
-SEA,13,DAL,Casa,V 36-10,Sam Darnold,0.551,0.25,George Holani,0.84
-SEA,14,NYG,Casa,V 38-10,Sam Darnold,0.114,1.3,"Bobby Hart, Anthony Bradford, George Holani",0.92
-SEA,15,PHI,Fuera,V 25-17,Sam Darnold,0.096,1.01,"Anthony Bradford, George Holani",1.0
-SF,1,LA,Neutral,V 27-7,Brock Purdy,0.25,0.0,,0.3
-SF,2,MIA,Casa,V 35-13,Brock Purdy,0.363,0.0,,0.32
-SF,3,ARI,Casa,V 36-30,Brock Purdy,0.339,0.32,Demarcus Robinson,0.35
-SF,4,DEN,Casa,V 24-14,Brock Purdy,0.112,0.32,Demarcus Robinson,0.39
-SF,5,SEA,Fuera,V 32-29,Brock Purdy,0.172,0.32,Demarcus Robinson,0.42
-SF,6,WAS,Casa,V 23-17,Brock Purdy,0.34,0.87,"Demarcus Robinson, Dre Greenlaw",0.46
-SF,7,ATL,Fuera,D 20-29,Brock Purdy,-0.221,0.88,"Demarcus Robinson, Upton Stout",0.5
-SF,9,LV,Casa,V 38-17,Brock Purdy,0.885,0.0,,0.59
-SF,10,DAL,Fuera,V 46-40,Brock Purdy,0.529,0.35,Gracen Halton,0.65
-SF,11,MIN,Neutral,V 35-10,Brock Purdy,0.544,0.35,Gracen Halton,0.71
-SF,12,SEA,Casa,V 20-17,Mac Jones,-0.085,1.1,"Colton McKivitz, Gracen Halton",0.77
-SF,13,NYG,Fuera,V 33-23,Brock Purdy,0.199,1.1,"Colton McKivitz, Gracen Halton",0.84
-SF,14,LA,Casa,V 27-12,Brock Purdy,0.346,1.53,"Colton McKivitz, Malik Mustapha, Gracen Halton",0.92
-SF,15,LAC,Fuera,V 31-21,Brock Purdy,0.565,1.53,"Colton McKivitz, Malik Mustapha, Gracen Halton",1.0
-TB,1,CIN,Fuera,D 27-33,Baker Mayfield,-0.546,0.0,,0.3
-TB,2,CLE,Casa,D 19-23,Baker Mayfield,-0.152,0.0,,0.32
-TB,3,MIN,Casa,D 16-23,Baker Mayfield,0.034,0.0,,0.35
-TB,4,GB,Casa,D 14-17,Jalon Daniels,0.02,0.0,,0.39
-TB,5,DAL,Fuera,V 24-16,Jalon Daniels,0.355,0.0,,0.42
-TB,6,PIT,Casa,D 19-26,Jalon Daniels,-0.01,0.0,,0.46
-TB,7,CAR,Fuera,V 43-13,Baker Mayfield,0.444,0.48,Benjamin Morrison,0.5
-TB,8,ATL,Casa,V 16-0,Baker Mayfield,0.311,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.55
-TB,9,CHI,Fuera,D 24-27,Baker Mayfield,-0.131,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.59
-TB,11,DET,Fuera,D 21-31,Baker Mayfield,-0.297,0.33,Benjamin Chukwuma,0.71
-TB,12,CAR,Casa,D 20-38,Baker Mayfield,-0.413,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.77
-TB,13,LAC,Casa,V 20-12,Baker Mayfield,0.044,0.76,"Kenny Gainwell, Benjamin Morrison",0.84
-TB,14,BAL,Fuera,V 33-32,Baker Mayfield,-0.088,1.09,"Kenny Gainwell, Benjamin Chukwuma, Benjamin Morrison",0.92
-TB,15,NO,Casa,D 20-32,Baker Mayfield,-0.177,0.76,"Kenny Gainwell, Benjamin Morrison",1.0
-TEN,1,NYJ,Casa,D 10-23,Cam Ward,-0.478,0.0,,0.3
-TEN,2,PHI,Casa,D 20-24,Cam Ward,0.1,0.0,,0.32
-TEN,3,NYG,Fuera,D 7-12,Cam Ward,-0.097,0.0,,0.35
-TEN,4,BAL,Fuera,D 18-24,Cam Ward,-0.614,1.71,"Micah Robinson, Jackson Slater, Fernando Carmona",0.39
-TEN,5,HOU,Casa,D 3-26,Cam Ward,-0.672,2.14,"Kevin Winston Jr., Jackson Slater, Fernando Carmona",0.42
-TEN,6,IND,Fuera,V 26-20,Cam Ward,-0.082,1.39,"Jackson Slater, Fernando Carmona",0.46
-TEN,7,CLE,Casa,D 24-27,Cam Ward,-0.186,2.12,"Alontae Taylor, Jackson Slater, Fernando Carmona",0.5
-TEN,8,CIN,Fuera,D 36-43,Cam Ward,0.116,1.71,"Micah Robinson, Jackson Slater, Fernando Carmona",0.55
-TEN,10,JAX,Casa,D 23-40,Cam Ward,-0.183,3.03,"Peter Skoronski, Micah Robinson, Jackson Slater, Marcus Harris, Fernando Carmona",0.65
-TEN,11,DAL,Fuera,D 30-51,Cam Ward,-0.598,4.26,"Tony Adams, Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Jackson Slater, Marcus Harris",0.71
-TEN,12,JAX,Fuera,D 20-37,Cam Ward,-0.444,3.02,"Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Jackson Slater, Fernando Carmona",0.77
-TEN,13,WAS,Casa,V 27-20,Cam Ward,0.191,4.04,"Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Micah Robinson, Garrett Dellinger, Jackson Slater",0.84
-TEN,14,DET,Fuera,D 24-31,Cam Ward,-0.331,4.41,"Wan'Dale Robinson, Alontae Taylor, Tyjae Spears, Peter Skoronski, Micah Robinson, Jackson Slater",0.92
-TEN,15,IND,Casa,V 20-14,Cam Ward,0.491,4.29,"James Hudson, Wan'Dale Robinson, Alontae Taylor, Tyjae Spears, Micah Robinson, Jackson Slater",1.0
-WAS,1,PHI,Fuera,D 22-24,Jayden Daniels,-0.052,0.0,,0.3
-WAS,2,DAL,Fuera,D 20-37,Jayden Daniels,-0.231,0.0,,0.32
-WAS,3,SEA,Casa,V 33-31,Marcus Mariota,-0.061,0.0,,0.35
-WAS,4,IND,Neutral,D 13-30,Marcus Mariota,-0.035,0.8,"Nick Allegretti, Leo Chenal",0.39
-WAS,5,NYG,Casa,E 27-27,Jayden Daniels,0.175,1.07,"Nick Allegretti, Leo Chenal, Matt Gulbin",0.42
-WAS,6,SF,Fuera,D 17-23,Jayden Daniels,-0.34,0.98,"Leo Chenal, Jacory Croskey-Merritt, Matt Gulbin",0.46
-WAS,8,PHI,Casa,V 27-10,Jayden Daniels,0.04,2.18,"Nick Allegretti, Terry McLaurin, Leo Chenal, Mike Sainristil, Jacory Croskey-Merritt, Matt Gulbin",0.55
-WAS,9,LA,Casa,D 13-20,Jayden Daniels,-0.109,3.07,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",0.59
-WAS,10,NYG,Fuera,V 24-21,Jayden Daniels,-0.259,3.16,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal, Mike Sainristil",0.65
-WAS,11,CIN,Casa,V 22-20,Jayden Daniels,-0.059,2.56,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal, Matt Gulbin",0.71
-WAS,12,ARI,Fuera,V 27-17,Jayden Daniels,0.275,2.28,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",0.77
-WAS,13,TEN,Fuera,D 20-27,Jayden Daniels,-0.191,2.9,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Leo Chenal, Mike Sainristil",0.84
-WAS,14,HOU,Casa,V 22-19,Jayden Daniels,0.123,2.21,"Daron Payne, Terry McLaurin, Javon Kinlaw, Leo Chenal, Matt Gulbin",0.92
-WAS,15,ATL,Casa,D 21-22,Jayden Daniels,0.177,3.0,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",1.0
+team,semana,rival,sede,resultado,qb,epa_neto,ausencias,ausentes,peso_recencia,rk_rival,pr_rival,nivel
+ARI,1,LAC,Fuera,V 26-14,Jacoby Brissett,0.078,0.0,,0.2,25,-3.59,10.4
+ARI,2,SEA,Casa,D 7-31,Jacoby Brissett,-0.332,0.73,Jon Gaines II,0.22,4,5.9,-15.7
+ARI,3,SF,Fuera,D 30-36,Jacoby Brissett,-0.339,1.52,"Jon Gaines II, Will Johnson",0.25,1,8.55,-0.1
+ARI,4,NYG,Fuera,D 24-36,Jacoby Brissett,-0.0,0.79,Will Johnson,0.28,19,-0.95,-10.3
+ARI,5,DET,Casa,D 21-45,Jacoby Brissett,-0.358,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.31,8,4.29,-14.6
+ARI,6,LA,Fuera,V 18-16,Jacoby Brissett,0.086,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.35,12,1.89,9.7
+ARI,7,DEN,Casa,D 16-30,Jacoby Brissett,-0.28,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.4,9,4.16,-12.8
+ARI,8,DAL,Fuera,V 33-30,Jacoby Brissett,-0.424,2.33,"Paris Johnson Jr., Isaiah Adams, Will Johnson",0.45,20,-1.42,-2.3
+ARI,9,SEA,Fuera,D 3-17,Gardner Minshew,-0.175,2.86,"Kendrick Bourne, Paris Johnson Jr., Hayden Conner, Will Johnson, Jeremiyah Love",0.5,4,5.9,-9.6
+ARI,10,LA,Casa,D 6-34,Carson Beck,-0.287,3.71,"Kendrick Bourne, Paris Johnson Jr., Michael Wilson, Garrett Williams, Jordan Burch, Will Johnson",0.56,12,1.89,-20.9
+ARI,11,KC,Fuera,D 7-34,Josh Johnson,-0.317,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Max Melton",0.63,7,4.29,-18.3
+ARI,12,WAS,Casa,D 17-27,Josh Johnson,-0.275,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Garrett Williams",0.71,22,-1.6,-14.0
+ARI,13,PHI,Casa,V 39-38,Kedon Slovis,-0.332,5.0,"Kendrick Bourne, Elijah Wilkinson, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Jordan Burch",0.79,30,-7.62,-6.4
+ARI,15,NYJ,Casa,D 14-35,Kedon Slovis,-0.744,4.07,"Kendrick Bourne, Andrew Wingard, Paris Johnson Jr., Michael Wilson, Jordan Burch, Will Johnson",1.0,17,-0.09,-23.1
+ATL,1,PIT,Fuera,D 13-20,Cooper Rush,-0.09,0.0,,0.2,18,-0.79,-7.2
+ATL,2,CAR,Casa,D 3-34,Cooper Rush,-0.408,0.0,,0.22,11,2.05,-21.2
+ATL,3,GB,Fuera,V 35-14,Michael Penix Jr.,0.171,0.76,A.J. Terrell,0.25,13,1.89,24.7
+ATL,4,NO,Fuera,V 45-24,Michael Penix Jr.,0.492,0.76,A.J. Terrell,0.28,24,-3.55,18.8
+ATL,5,BAL,Casa,D 23-30,Michael Penix Jr.,0.013,0.76,A.J. Terrell,0.31,23,-2.99,-17.3
+ATL,6,CHI,Casa,D 23-31,Michael Penix Jr.,-0.486,0.76,A.J. Terrell,0.35,5,5.67,-10.4
+ATL,7,SF,Casa,V 29-20,Michael Penix Jr.,0.221,0.0,,0.4,1,8.55,18.5
+ATL,8,TB,Fuera,D 0-16,Michael Penix Jr.,-0.311,0.35,Avieon Terrell,0.45,21,-1.46,-20.6
+ATL,9,CIN,Neutral,D 17-34,Michael Penix Jr.,-0.257,0.41,Samson Ebukam,0.5,10,3.27,-15.8
+ATL,10,KC,Casa,D 13-35,Michael Penix Jr.,-0.397,0.41,Samson Ebukam,0.56,7,4.29,-16.1
+ATL,12,MIN,Fuera,D 14-28,Michael Penix Jr.,-0.175,0.41,Samson Ebukam,0.71,6,4.73,-12.8
+ATL,13,DET,Casa,D 12-20,Andy Dalton,-0.373,0.96,"Samson Ebukam, Divine Deablo",0.79,8,4.29,-10.7
+ATL,14,CLE,Fuera,D 13-27,Andy Dalton,-0.62,0.55,Divine Deablo,0.89,14,0.57,-24.5
+ATL,15,WAS,Fuera,V 22-21,Andy Dalton,-0.177,0.55,Divine Deablo,1.0,22,-1.6,2.5
+BAL,1,IND,Fuera,V 41-23,Lamar Jackson,0.777,0.0,,0.2,27,-5.24,17.2
+BAL,2,NO,Casa,D 17-24,Lamar Jackson,-0.079,0.0,,0.22,24,-3.55,-11.5
+BAL,3,DAL,Neutral,V 34-31,Lamar Jackson,0.021,0.0,,0.25,20,-1.42,4.5
+BAL,4,TEN,Casa,V 24-18,Lamar Jackson,0.614,0.73,Jovaughn Gwyn,0.28,26,-3.74,3.2
+BAL,5,ATL,Fuera,V 30-23,Tyler Huntley,-0.013,1.1,"Durham Smythe, Jovaughn Gwyn",0.31,29,-5.56,8.7
+BAL,6,CLE,Fuera,D 10-13,Tyler Huntley,0.041,1.1,"Durham Smythe, Jovaughn Gwyn",0.35,14,0.57,-4.1
+BAL,7,CIN,Casa,D 13-35,Tyler Huntley,-0.215,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.4,10,3.27,-20.8
+BAL,8,BUF,Fuera,D 10-36,Tyler Huntley,-0.229,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.45,2,6.83,-14.3
+BAL,9,JAX,Casa,D 10-33,Joe Fagnano,-0.273,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.5,3,6.58,-12.9
+BAL,10,LAC,Casa,D 20-23,Jacoby Brissett,-0.095,2.34,"Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.56,25,-3.59,-13.6
+BAL,11,CAR,Fuera,D 33-35,Jacoby Brissett,0.047,2.34,"Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.63,11,2.05,-1.6
+BAL,12,HOU,Fuera,D 23-26,Jacoby Brissett,0.109,1.62,"Durham Smythe, Tavius Robinson, Jovaughn Gwyn",0.71,16,-0.03,-3.8
+BAL,14,TB,Casa,D 32-33,Jacoby Brissett,0.088,2.72,"Rayshawn Jenkins, Durham Smythe, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",0.89,21,-1.46,-9.0
+BAL,15,PIT,Fuera,E 13-13,Jacoby Brissett,0.03,3.54,"Trey Hendrickson, Durham Smythe, Chuma Edoga, Ryan Neuzil, Tavius Robinson, Jovaughn Gwyn",1.0,18,-0.79,1.5
+BUF,1,HOU,Fuera,V 36-31,Josh Allen,0.089,0.0,,0.2,16,-0.03,9.9
+BUF,2,DET,Casa,V 41-31,Josh Allen,0.452,0.0,,0.22,8,4.29,20.4
+BUF,3,LAC,Casa,V 24-16,Josh Allen,-0.053,0.0,,0.25,25,-3.59,1.8
+BUF,4,NE,Casa,D 26-29,Josh Allen,-0.077,0.0,,0.28,15,0.17,-9.0
+BUF,5,LA,Fuera,V 37-34,Josh Allen,0.033,0.0,,0.31,12,1.89,12.3
+BUF,6,LV,Fuera,V 33-30,Josh Allen,0.171,0.0,,0.35,28,-5.51,3.0
+BUF,8,BAL,Casa,V 36-10,Josh Allen,0.229,0.68,C.J. Gardner-Johnson,0.45,23,-2.99,17.6
+BUF,9,MIN,Fuera,V 23-6,Josh Allen,0.493,0.8,"Josh Palmer, Te'Cory Couch",0.5,6,4.73,23.3
+BUF,10,NYJ,Fuera,V 31-12,Josh Allen,0.439,0.27,Josh Palmer,0.56,17,-0.09,19.5
+BUF,11,MIA,Casa,V 26-9,Josh Allen,0.362,0.27,Josh Palmer,0.63,31,-7.8,11.7
+BUF,12,KC,Casa,V 13-10,Josh Allen,-0.012,0.27,Josh Palmer,0.71,7,4.29,8.5
+BUF,13,NE,Fuera,D 24-26,Josh Allen,0.019,0.55,"Josh Palmer, Tylan Grable",0.79,15,0.17,-0.5
+BUF,14,GB,Fuera,V 40-37,Josh Allen,-0.148,0.55,"Josh Palmer, Tylan Grable",0.89,13,1.89,6.6
+BUF,15,CHI,Casa,V 34-28,Josh Allen,0.131,1.2,"Josh Palmer, Dee Alford, Maxwell Hairston",1.0,5,5.67,13.2
+CAR,1,CHI,Casa,D 37-59,Bryce Young,-0.062,0.0,,0.2,5,5.67,-13.2
+CAR,2,ATL,Fuera,V 34-3,Bryce Young,0.408,0.0,,0.22,29,-5.56,17.8
+CAR,3,CLE,Fuera,D 18-21,Bryce Young,-0.049,0.0,,0.25,14,0.57,-2.8
+CAR,4,DET,Casa,V 32-26,Bryce Young,0.338,2.82,"Mike Jackson, Tyrel Dodson, Jaycee Horn, Xavier Legette, Cam Jackson",0.28,8,4.29,17.5
+CAR,6,PHI,Fuera,V 25-14,Bryce Young,0.132,3.08,"Mike Jackson, Tyrel Dodson, Jaycee Horn, Corey Bullock, Xavier Legette, Cam Jackson",0.35,30,-7.62,8.8
+CAR,7,TB,Casa,D 13-43,Bryce Young,-0.444,2.26,"Mike Jackson, Jaycee Horn, Xavier Legette, Cam Jackson",0.4,21,-1.46,-22.7
+CAR,8,GB,Fuera,D 19-27,Bryce Young,-0.476,4.14,"Taylor Moton, Mike Jackson, Tyrel Dodson, Jaycee Horn, Akayleb Evans, Xavier Legette",0.45,13,1.89,-11.0
+CAR,9,DEN,Casa,D 21-26,Bryce Young,-0.12,3.83,"Taylor Moton, Mike Jackson, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette",0.5,9,4.16,-5.8
+CAR,10,NO,Fuera,V 20-17,Bryce Young,0.191,3.81,"Taylor Moton, Mike Jackson, Jaycee Horn, Akayleb Evans, Corey Bullock, Cam Jackson",0.56,24,-3.55,2.3
+CAR,11,BAL,Casa,V 35-33,Bryce Young,-0.047,2.81,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson",0.63,23,-2.99,0.4
+CAR,12,TB,Fuera,V 38-20,Bryce Young,0.413,3.08,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson, Torricelli Simpkins III",0.71,21,-1.46,17.1
+CAR,13,MIN,Fuera,D 17-30,Bryce Young,-0.942,3.34,"Taylor Moton, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette, Cam Jackson",0.79,6,4.73,-18.7
+CAR,14,NO,Casa,V 52-35,Bryce Young,0.435,3.89,"Taylor Moton, Marco Wilson, Jaycee Horn, Akayleb Evans, Corey Bullock, Xavier Legette",0.89,24,-3.55,15.4
+CAR,15,CIN,Casa,V 45-20,Bryce Young,0.383,2.81,"Taylor Moton, Jaycee Horn, Akayleb Evans, Xavier Legette, Cam Jackson",1.0,10,3.27,18.4
+CHI,1,CAR,Fuera,V 59-37,Caleb Williams,0.062,0.0,,0.2,11,2.05,20.5
+CHI,2,MIN,Casa,D 3-9,Caleb Williams,-0.029,0.0,,0.22,6,4.73,-7.3
+CHI,3,PHI,Casa,V 27-7,Case Keenum,0.474,0.0,,0.25,30,-7.62,12.3
+CHI,4,NYJ,Casa,V 23-12,Tyson Bagent,0.283,0.52,Braxton Jones,0.28,17,-0.09,13.1
+CHI,5,GB,Fuera,D 7-31,Tyson Bagent,-0.504,0.52,Braxton Jones,0.31,13,1.89,-19.8
+CHI,6,ATL,Fuera,V 31-23,Caleb Williams,0.486,1.57,"Montez Sweat, Dayo Odeyingbo, Braxton Jones",0.35,29,-5.56,10.2
+CHI,7,NE,Casa,V 30-24,Caleb Williams,0.254,1.57,"Montez Sweat, Dayo Odeyingbo, Braxton Jones",0.4,15,0.17,10.1
+CHI,8,SEA,Fuera,V 34-17,Caleb Williams,0.327,1.79,"Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson",0.45,4,5.9,26.8
+CHI,9,TB,Casa,V 27-24,Caleb Williams,0.131,1.76,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones",0.5,21,-1.46,6.1
+CHI,11,NO,Casa,V 21-13,Caleb Williams,0.243,2.12,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson",0.63,24,-3.55,6.6
+CHI,12,DET,Fuera,V 39-35,Caleb Williams,0.018,2.32,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, Tyrique Stevenson",0.71,8,4.29,13.2
+CHI,13,JAX,Casa,V 27-9,Caleb Williams,0.021,2.68,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones, D'Marco Jackson, Tyrique Stevenson",0.79,3,6.58,20.2
+CHI,14,MIA,Fuera,V 29-23,Caleb Williams,0.207,1.76,"Kentavius Street, Cole Kmet, Dayo Odeyingbo, Braxton Jones",0.89,31,-7.8,4.6
+CHI,15,BUF,Fuera,D 28-34,Caleb Williams,-0.131,2.84,"Kentavius Street, Devin Bush, Cole Kmet, Dayo Odeyingbo, Braxton Jones, Kyler Gordon",1.0,2,6.83,-1.5
+CIN,1,TB,Casa,V 33-27,Joe Burrow,0.546,0.0,,0.2,21,-1.46,8.2
+CIN,2,HOU,Fuera,V 20-6,Joe Burrow,0.24,0.0,,0.22,16,-0.03,15.0
+CIN,3,PIT,Fuera,D 27-30,Joe Burrow,0.006,0.45,Andrei Iosivas,0.25,18,-0.79,-3.9
+CIN,4,JAX,Casa,D 17-22,Joe Burrow,0.043,0.99,"Jalen Davis, Andrei Iosivas",0.28,3,6.58,-2.1
+CIN,5,MIA,Fuera,V 31-24,Joe Burrow,0.329,0.99,"Jalen Davis, Andrei Iosivas",0.31,31,-7.8,9.5
+CIN,7,BAL,Fuera,V 35-13,Joe Burrow,0.215,0.99,"Jalen Davis, Andrei Iosivas",0.4,23,-2.99,19.7
+CIN,8,TEN,Casa,V 43-36,Joe Burrow,-0.116,1.23,"Jalen Davis, Andrei Iosivas, Erick All",0.45,26,-3.74,2.9
+CIN,9,ATL,Neutral,V 34-17,Joe Burrow,0.257,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.5,29,-5.56,12.6
+CIN,10,PIT,Casa,V 38-18,Joe Burrow,0.587,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.56,18,-0.79,26.9
+CIN,11,WAS,Fuera,D 20-22,Joe Burrow,0.059,1.59,"Jalen Davis, Andrei Iosivas, Erick All, Cashius Howell",0.63,22,-1.6,-3.3
+CIN,12,NO,Casa,V 19-9,Joe Burrow,0.179,1.14,"Jalen Davis, Erick All, Cashius Howell",0.71,24,-3.55,8.0
+CIN,13,CLE,Fuera,D 10-27,Joe Burrow,-0.295,0.96,"Erick All, Jalen Rivers, Cashius Howell",0.79,14,0.57,-19.2
+CIN,14,KC,Casa,V 30-20,Joe Burrow,-0.015,0.6,"Erick All, Cashius Howell",0.89,7,4.29,15.4
+CIN,15,CAR,Fuera,D 20-45,Joe Burrow,-0.383,0.6,"Erick All, Cashius Howell",1.0,11,2.05,-14.2
+CLE,1,JAX,Fuera,D 10-34,Deshaun Watson,-1.177,0.0,,0.2,3,6.58,-21.8
+CLE,2,TB,Fuera,V 23-19,Deshaun Watson,0.152,0.0,,0.22,21,-1.46,8.9
+CLE,3,CAR,Casa,V 21-18,Deshaun Watson,0.049,0.0,,0.25,11,2.05,5.8
+CLE,4,PIT,Casa,V 27-24,Deshaun Watson,0.244,0.0,,0.28,18,-0.79,4.3
+CLE,5,NYJ,Fuera,D 12-17,Deshaun Watson,-0.1,0.8,Luke Wypler,0.31,17,-0.09,-11.0
+CLE,6,BAL,Casa,V 13-10,Deshaun Watson,-0.041,0.8,Luke Wypler,0.35,23,-2.99,1.8
+CLE,7,TEN,Fuera,V 27-24,Deshaun Watson,0.186,0.8,Luke Wypler,0.4,26,-3.74,6.6
+CLE,8,PIT,Fuera,D 6-27,Deshaun Watson,-0.446,0.8,Luke Wypler,0.45,18,-0.79,-21.6
+CLE,9,NO,Fuera,D 22-23,Shedeur Sanders,-0.014,0.8,Luke Wypler,0.5,24,-3.55,-8.0
+CLE,10,HOU,Casa,V 27-24,Deshaun Watson,-0.118,0.8,Luke Wypler,0.56,16,-0.03,4.0
+CLE,12,LV,Casa,D 13-16,Deshaun Watson,-0.005,0.8,Luke Wypler,0.71,28,-5.51,-10.3
+CLE,13,CIN,Casa,V 27-10,Shedeur Sanders,0.295,0.8,Luke Wypler,0.79,10,3.27,22.3
+CLE,14,ATL,Casa,V 27-13,Shedeur Sanders,0.62,1.5,"Luke Wypler, Carson Schwesinger",0.89,29,-5.56,20.0
+CLE,15,NYG,Fuera,D 13-21,Shedeur Sanders,-0.1,1.5,"Luke Wypler, Carson Schwesinger",1.0,19,-0.95,-6.5
+DAL,1,NYG,Fuera,D 20-28,Dak Prescott,-0.081,0.0,,0.2,19,-0.95,-11.3
+DAL,2,WAS,Casa,V 37-20,Dak Prescott,0.231,0.0,,0.22,22,-1.6,16.0
+DAL,3,BAL,Neutral,D 31-34,Dak Prescott,-0.021,0.0,,0.25,23,-2.99,-9.6
+DAL,4,HOU,Fuera,V 34-30,Dak Prescott,-0.038,0.63,Jalen Thompson,0.28,16,-0.03,8.1
+DAL,5,TB,Casa,D 16-24,Dak Prescott,-0.355,1.39,"Jalen Thompson, TJ Bass",0.31,21,-1.46,-15.0
+DAL,6,GB,Fuera,D 13-23,Dak Prescott,-0.131,1.39,"Jalen Thompson, TJ Bass",0.35,13,1.89,-4.7
+DAL,7,PHI,Fuera,V 38-21,Dak Prescott,0.258,1.39,"Jalen Thompson, TJ Bass",0.4,30,-7.62,14.7
+DAL,8,ARI,Casa,D 30-33,Dak Prescott,0.424,1.39,"Jalen Thompson, TJ Bass",0.45,32,-8.9,-6.8
+DAL,9,IND,Fuera,V 27-23,Dak Prescott,-0.005,1.94,"Jalen Thompson, TJ Bass, Shavon Revel Jr., Malachi Lawrence",0.5,27,-5.24,1.6
+DAL,10,SF,Casa,D 40-46,Dak Prescott,-0.529,0.92,"Jalen Thompson, Malachi Lawrence",0.56,1,8.55,-4.5
+DAL,11,TEN,Casa,V 51-30,Dak Prescott,0.598,1.71,"Jalen Thompson, DaRon Bland, Malachi Lawrence",0.63,26,-3.74,18.8
+DAL,12,PHI,Casa,D 38-39,Dak Prescott,0.315,1.34,"DaRon Bland, Shavon Revel Jr., Malachi Lawrence",0.71,30,-7.62,-8.7
+DAL,13,SEA,Fuera,D 10-36,Dak Prescott,-0.551,1.87,"DaRon Bland, Markquese Bell, TJ Bass",0.79,4,5.9,-17.3
+DAL,15,LA,Fuera,D 23-30,Dak Prescott,-0.201,1.87,"DaRon Bland, Markquese Bell, TJ Bass",1.0,12,1.89,-7.1
+DEN,1,KC,Fuera,D 10-31,Bo Nix,-0.409,0.0,,0.2,7,4.29,-14.7
+DEN,2,JAX,Casa,V 20-13,Bo Nix,0.141,0.0,,0.22,3,6.58,14.7
+DEN,3,LA,Casa,V 30-26,Bo Nix,0.041,0.0,,0.25,12,1.89,7.7
+DEN,4,SF,Fuera,D 14-24,Bo Nix,-0.112,0.0,,0.28,1,8.55,-4.9
+DEN,5,LAC,Fuera,V 23-17,Bo Nix,0.165,0.52,Pat Bryant,0.31,25,-3.59,7.3
+DEN,6,SEA,Casa,V 17-14,Bo Nix,0.096,0.52,Pat Bryant,0.35,4,5.9,8.4
+DEN,7,ARI,Fuera,V 30-16,Bo Nix,0.28,0.94,"Jonah Elliss, Pat Bryant",0.4,32,-8.9,8.9
+DEN,8,KC,Casa,V 28-24,Bo Nix,-0.085,1.8,"Kris Abrams-Draine, Jonah Elliss, Pat Bryant, RJ Harvey",0.45,7,4.29,5.9
+DEN,9,CAR,Fuera,V 26-21,Bo Nix,0.12,1.1,"Eyioma Uwazurike, Jonah Elliss, RJ Harvey",0.5,11,2.05,11.2
+DEN,11,LV,Casa,V 38-24,Bo Nix,0.346,1.67,"Eyioma Uwazurike, Kris Abrams-Draine, Jonah Elliss, RJ Harvey",0.63,28,-5.51,16.0
+DEN,12,PIT,Fuera,D 5-27,Bo Nix,-0.402,1.94,"Devon Key, Eyioma Uwazurike, Kris Abrams-Draine, Jonah Elliss, RJ Harvey",0.71,18,-0.79,-17.2
+DEN,13,MIA,Casa,V 41-10,Bo Nix,0.275,0.81,"Eyioma Uwazurike, Jonah Elliss",0.79,31,-7.8,15.8
+DEN,14,NYJ,Fuera,V 24-22,Bo Nix,0.116,0.99,"Kris Abrams-Draine, Jonah Elliss",0.89,17,-0.09,7.6
+DEN,15,LV,Fuera,V 31-30,Bo Nix,-0.008,0.99,"Kris Abrams-Draine, Jonah Elliss",1.0,28,-5.51,2.4
+DET,1,NO,Casa,V 31-30,Jared Goff,0.257,0.0,,0.2,24,-3.55,3.3
+DET,2,BUF,Fuera,D 31-41,Jared Goff,-0.452,0.0,,0.22,2,6.83,-8.7
+DET,3,NYJ,Casa,V 31-24,Jared Goff,0.116,0.92,"Avonte Maddox, Thomas Harper",0.25,17,-0.09,9.8
+DET,4,CAR,Fuera,D 26-32,Jared Goff,-0.338,1.52,"Avonte Maddox, Rock Ya-Sin, Thomas Harper",0.28,11,2.05,-10.2
+DET,5,ARI,Fuera,V 45-21,Jared Goff,0.358,0.92,"Avonte Maddox, Thomas Harper",0.31,32,-8.9,12.6
+DET,7,GB,Casa,V 20-17,Jared Goff,-0.042,2.43,"Avonte Maddox, Ben Bartch, Juice Scruggs, Thomas Harper",0.4,13,1.89,8.5
+DET,8,MIN,Casa,V 19-15,Jared Goff,-0.016,1.66,"Avonte Maddox, Ben Bartch, Thomas Harper",0.45,6,4.73,10.0
+DET,9,MIA,Fuera,V 19-9,Jared Goff,0.182,3.1,"Avonte Maddox, Ben Bartch, Jack Campbell, Christian Mahogany, Thomas Harper",0.5,31,-7.8,10.2
+DET,10,NE,Neutral,V 35-10,Jared Goff,0.606,2.36,"Avonte Maddox, Ben Bartch, Jack Campbell, Thomas Harper",0.56,15,0.17,25.8
+DET,11,TB,Casa,V 31-21,Jared Goff,0.297,3.63,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Cade Mays, Jack Campbell, Thomas Harper",0.63,21,-1.46,12.6
+DET,12,CHI,Casa,D 35-39,Jared Goff,-0.018,4.0,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Cade Mays, Jack Campbell, Thomas Harper",0.71,5,5.67,-2.7
+DET,13,ATL,Fuera,V 20-12,Jared Goff,0.373,4.36,"Avonte Maddox, Ben Bartch, Aidan Hutchinson, Malcolm Rodriguez, Cade Mays, Jack Campbell",0.79,29,-5.56,10.5
+DET,14,TEN,Casa,V 31-24,Jared Goff,0.331,5.0,"Avonte Maddox, Ben Bartch, Penei Sewell, Aidan Hutchinson, Malcolm Rodriguez, Cade Mays",0.89,26,-3.74,5.8
+DET,15,MIN,Fuera,V 27-24,Jared Goff,0.235,5.0,"Chuck Clark, Avonte Maddox, Ben Bartch, Penei Sewell, Aidan Hutchinson, Malcolm Rodriguez",1.0,6,4.73,10.0
+GB,1,MIN,Fuera,D 22-39,Jordan Love,-0.206,0.0,,0.2,6,4.73,-15.0
+GB,2,NYJ,Fuera,V 20-17,Jordan Love,-0.116,0.0,,0.22,17,-0.09,4.6
+GB,3,ATL,Casa,D 14-35,Jordan Love,-0.171,0.0,,0.25,29,-5.56,-27.8
+GB,4,TB,Fuera,V 17-14,Jordan Love,-0.02,1.43,"Zach Bako-Bewele, Jayden Reed, Donovan Jennings, Jager Burton",0.28,21,-1.46,4.3
+GB,5,CHI,Casa,V 31-7,Jordan Love,0.504,1.97,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Edgerrin Cooper, Jager Burton",0.31,5,5.67,27.3
+GB,6,DAL,Casa,V 23-13,Jordan Love,0.131,2.05,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper",0.35,20,-1.42,5.2
+GB,7,DET,Fuera,D 17-20,Jordan Love,0.042,1.57,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Edgerrin Cooper",0.4,8,4.29,-0.9
+GB,8,CAR,Casa,V 27-19,Jordan Love,0.476,2.46,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.45,11,2.05,15.3
+GB,9,NE,Fuera,V 45-27,Jordan Love,0.511,2.05,"Zach Bako-Bewele, Chris Brooks, Jayden Reed, Jacob Monk, Edgerrin Cooper",0.5,15,0.17,20.1
+GB,10,MIN,Casa,D 10-30,Jordan Love,-0.797,2.65,"Aaron Banks, Zach Bako-Bewele, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.56,6,4.73,-16.8
+GB,12,LA,Fuera,D 13-26,Jordan Love,-0.129,3.24,"Zach Bako-Bewele, Carrington Valentine, Jayden Reed, Jacob Monk, Travis Glover, Edgerrin Cooper",0.71,12,1.89,-11.0
+GB,13,NO,Fuera,V 33-20,Jordan Love,0.327,2.47,"Zach Bako-Bewele, Carrington Valentine, Jayden Reed, Jacob Monk, Edgerrin Cooper, Jager Burton",0.79,24,-3.55,12.6
+GB,14,BUF,Casa,D 37-40,Jordan Love,0.148,2.92,"Zach Bako-Bewele, Jayden Reed, Jacob Monk, Travis Glover, Edgerrin Cooper, John Williams",0.89,2,6.83,2.2
+GB,15,MIA,Casa,V 28-7,Jordan Love,0.074,2.34,"Zach Bako-Bewele, Karl Brooks, Tucker Kraft, Jayden Reed, Edgerrin Cooper",1.0,31,-7.8,11.1
+HOU,1,BUF,Casa,D 31-36,C.J. Stroud,-0.089,0.0,,0.2,2,6.83,-3.6
+HOU,2,CIN,Casa,D 6-20,C.J. Stroud,-0.24,0.68,Henry To'oTo'o,0.22,10,3.27,-13.0
+HOU,3,IND,Fuera,D 17-19,C.J. Stroud,-0.05,0.68,Henry To'oTo'o,0.25,27,-5.24,-8.0
+HOU,4,DAL,Casa,D 30-34,C.J. Stroud,0.038,1.23,"Wyatt Teller, Henry To'oTo'o",0.28,20,-1.42,-10.1
+HOU,5,TEN,Fuera,V 26-3,C.J. Stroud,0.672,0.68,Henry To'oTo'o,0.31,26,-3.74,15.8
+HOU,6,JAX,Neutral,V 34-31,C.J. Stroud,0.049,0.55,Wyatt Teller,0.35,3,6.58,10.3
+HOU,7,NYG,Casa,D 21-27,C.J. Stroud,-0.392,0.93,"Wyatt Teller, Kenneth Murray, Jr.",0.4,19,-0.95,-13.2
+HOU,9,LAC,Fuera,V 44-22,C.J. Stroud,0.354,0.91,"Wyatt Teller, Jaylin Noel",0.5,25,-3.59,16.2
+HOU,10,CLE,Fuera,D 24-27,C.J. Stroud,0.118,0.36,Jaylin Noel,0.56,14,0.57,-3.2
+HOU,11,IND,Casa,V 26-3,C.J. Stroud,0.338,1.63,"M.J. Stewart, Azeez Al-Shaair, Jaylin Noel",0.63,27,-5.24,19.0
+HOU,12,BAL,Casa,V 26-23,C.J. Stroud,-0.109,2.49,"Trent Brown, M.J. Stewart, Azeez Al-Shaair, Jaylin Noel",0.71,23,-2.99,0.3
+HOU,13,PIT,Fuera,D 10-13,C.J. Stroud,0.152,2.71,"M.J. Stewart, Azeez Al-Shaair, Jacob Hummel, Jaylin Noel, Febechi Nwaiwu",0.79,18,-0.79,-1.5
+HOU,14,WAS,Fuera,D 19-22,C.J. Stroud,-0.123,2.92,"M.J. Stewart, Azeez Al-Shaair, David Montgomery, Kenneth Murray, Jr., Jacob Hummel, Jaylin Noel",0.89,22,-1.6,-10.1
+HOU,15,JAX,Casa,D 10-16,C.J. Stroud,-0.287,2.53,"M.J. Stewart, Azeez Al-Shaair, David Montgomery, Jacob Hummel, Jaylin Noel",1.0,3,6.58,-5.5
+IND,1,BAL,Casa,D 23-41,Daniel Jones,-0.777,0.0,,0.2,23,-2.99,-24.6
+IND,2,KC,Fuera,D 30-33,Daniel Jones,-0.066,0.0,,0.22,7,4.29,-2.2
+IND,3,HOU,Casa,V 19-17,Daniel Jones,0.05,0.36,Alec Pierce,0.25,16,-0.03,3.6
+IND,4,WAS,Neutral,V 30-13,Daniel Jones,0.035,0.36,Alec Pierce,0.28,22,-1.6,18.3
+IND,5,PIT,Fuera,D 22-34,Daniel Jones,-0.165,0.88,"Arden Key, Alec Pierce",0.31,18,-0.79,-13.1
+IND,6,TEN,Casa,D 20-26,Daniel Jones,0.082,0.88,"Arden Key, Alec Pierce",0.35,26,-3.74,-13.2
+IND,7,MIN,Fuera,D 10-16,Daniel Jones,-0.007,0.88,"Arden Key, Alec Pierce",0.4,6,4.73,-1.0
+IND,8,JAX,Fuera,D 7-42,Daniel Jones,-0.601,1.24,"Arden Key, Alec Pierce, Cam Taylor-Britt",0.45,3,6.58,-19.4
+IND,9,DAL,Casa,D 23-27,Daniel Jones,0.005,1.24,"Arden Key, Alec Pierce, Cam Taylor-Britt",0.5,20,-1.42,-7.6
+IND,10,MIA,Casa,V 24-22,Daniel Jones,-0.024,1.67,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Cam Taylor-Britt",0.56,31,-7.8,-4.9
+IND,11,HOU,Fuera,D 3-26,Daniel Jones,-0.338,2.02,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Cam Taylor-Britt, Jaylon Carlies",0.63,16,-0.03,-23.4
+IND,12,NYG,Casa,D 30-34,Anthony Richardson,-0.14,1.65,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Jaylon Carlies",0.71,19,-0.95,-9.9
+IND,14,PHI,Fuera,V 27-0,Anthony Richardson,0.59,2.08,"Mo Alie-Cox, Akeem Davis-Gaither, Alec Pierce, Jaylon Carlies, Dalton Tucker",0.89,30,-7.62,19.9
+IND,15,TEN,Fuera,D 14-20,Anthony Richardson,-0.491,3.43,"Mo Alie-Cox, Akeem Davis-Gaither, Sauce Gardner, Luke Tenuta, Alec Pierce, Will Mallory",1.0,26,-3.74,-17.5
+JAX,1,CLE,Casa,V 34-10,Trevor Lawrence,1.177,0.0,,0.2,14,0.57,28.6
+JAX,2,DEN,Fuera,D 13-20,Trevor Lawrence,-0.141,0.0,,0.22,9,4.16,-5.4
+JAX,3,NE,Casa,V 35-6,Trevor Lawrence,0.22,0.0,,0.25,15,0.17,25.3
+JAX,4,CIN,Fuera,V 22-17,Trevor Lawrence,-0.043,0.0,,0.28,10,3.27,10.2
+JAX,5,PHI,Neutral,V 19-17,Trevor Lawrence,0.192,0.0,,0.31,30,-7.62,-0.9
+JAX,6,HOU,Neutral,D 31-34,Trevor Lawrence,-0.049,1.08,"Anton Harrison, Rayuan Lane III",0.35,16,-0.03,-4.6
+JAX,8,IND,Casa,V 42-7,Trevor Lawrence,0.601,1.35,"Eric Murray, Anton Harrison",0.45,27,-5.24,21.1
+JAX,9,BAL,Fuera,V 33-10,Trevor Lawrence,0.273,1.68,"Eric Murray, DaVon Hamilton, Anton Harrison",0.5,23,-2.99,15.5
+JAX,10,TEN,Fuera,V 40-23,Trevor Lawrence,0.183,1.68,"Eric Murray, DaVon Hamilton, Anton Harrison",0.56,26,-3.74,15.5
+JAX,11,NYG,Fuera,D 18-23,Trevor Lawrence,-0.28,2.63,"Eric Murray, DaVon Hamilton, Anton Harrison, Jarrian Jones, Rayuan Lane III",0.63,19,-0.95,-4.7
+JAX,12,TEN,Casa,V 37-20,Trevor Lawrence,0.444,2.41,"Eric Murray, DaVon Hamilton, Robert Hainsey, Anton Harrison",0.71,26,-3.74,16.0
+JAX,13,CHI,Fuera,D 9-27,Trevor Lawrence,-0.021,2.83,"Eric Murray, DaVon Hamilton, Walker Little, Anton Harrison, Jarrian Jones",0.79,5,5.67,-9.1
+JAX,14,PIT,Casa,V 27-9,Trevor Lawrence,0.2,3.91,"Eric Murray, DaVon Hamilton, Walker Little, Robert Hainsey, Anton Harrison, Jarrian Jones",0.89,18,-0.79,17.5
+JAX,15,HOU,Fuera,V 16-10,Quinn Ewers,0.287,3.57,"Eric Murray, DaVon Hamilton, Walker Little, Robert Hainsey, Anton Harrison, Jarrian Jones",1.0,16,-0.03,11.2
+KC,1,DEN,Casa,V 31-10,Patrick Mahomes,0.409,0.0,,0.2,9,4.16,21.5
+KC,2,IND,Casa,V 33-30,Patrick Mahomes,0.066,0.0,,0.22,27,-5.24,1.3
+KC,3,MIA,Fuera,V 24-10,Patrick Mahomes,0.286,0.42,Kristian Fulton,0.25,31,-7.8,15.6
+KC,4,LV,Fuera,V 30-27,Patrick Mahomes,0.194,0.79,Kingsley Suamataia,0.28,28,-5.51,1.2
+KC,6,LAC,Casa,V 22-6,Patrick Mahomes,0.394,0.5,Tyquan Thornton,0.35,25,-3.59,17.1
+KC,7,SEA,Fuera,D 3-20,Patrick Mahomes,-0.223,0.5,Tyquan Thornton,0.4,4,5.9,-12.4
+KC,8,DEN,Fuera,D 24-28,Patrick Mahomes,0.085,2.29,"L'Jarius Sneed, Joshua Ezeudu, Tyquan Thornton, Kingsley Suamataia",0.45,9,4.16,0.8
+KC,9,NYJ,Casa,V 35-12,Patrick Mahomes,0.403,1.01,"L'Jarius Sneed, Tyquan Thornton",0.5,17,-0.09,21.1
+KC,10,ATL,Fuera,V 35-13,Patrick Mahomes,0.397,1.01,"L'Jarius Sneed, Tyquan Thornton",0.56,29,-5.56,14.0
+KC,11,ARI,Casa,V 34-7,Patrick Mahomes,0.317,1.01,"L'Jarius Sneed, Tyquan Thornton",0.63,32,-8.9,14.3
+KC,12,BUF,Fuera,D 10-13,Patrick Mahomes,0.012,1.01,"L'Jarius Sneed, Tyquan Thornton",0.71,2,6.83,1.2
+KC,13,LA,Fuera,V 17-10,Patrick Mahomes,0.094,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.79,12,1.89,13.9
+KC,14,CIN,Fuera,D 20-30,Patrick Mahomes,0.015,1.33,"L'Jarius Sneed, Tyquan Thornton, Jalen Royals",0.89,10,3.27,-9.8
+KC,15,NE,Casa,D 20-23,Patrick Mahomes,0.106,1.59,"Kristian Fulton, Tyquan Thornton, Jaden Hicks, Jalen Royals",1.0,15,0.17,-3.6
+LA,1,SF,Neutral,D 7-27,Matthew Stafford,-0.25,0.0,,0.2,1,8.55,-10.7
+LA,2,NYG,Casa,V 28-6,Matthew Stafford,0.52,0.43,Myles Garrett,0.22,19,-0.95,19.3
+LA,3,DEN,Fuera,D 26-30,Matthew Stafford,-0.041,0.43,Myles Garrett,0.25,9,4.16,-1.4
+LA,4,PHI,Fuera,V 24-20,Matthew Stafford,0.226,0.78,"Myles Garrett, Terrance Ferguson",0.28,30,-7.62,6.2
+LA,5,BUF,Casa,D 34-37,Matthew Stafford,-0.033,1.28,"Myles Garrett, Emmanuel Forbes, Terrance Ferguson",0.31,2,6.83,-2.9
+LA,6,ARI,Casa,D 16-18,Matthew Stafford,-0.086,1.57,"Myles Garrett, Alaric Jackson, Terrance Ferguson",0.35,32,-8.9,-14.1
+LA,7,LV,Fuera,V 35-21,Matthew Stafford,0.7,2.26,"Davante Adams, Myles Garrett, Poona Ford, Kobie Turner, Terrance Ferguson",0.4,28,-5.51,22.0
+LA,8,LAC,Casa,V 24-9,Matthew Stafford,0.12,2.58,"David Quessenberry, Davante Adams, Myles Garrett, Poona Ford, Kobie Turner, Terrance Ferguson",0.45,25,-3.59,14.4
+LA,9,WAS,Fuera,V 20-13,Matthew Stafford,0.109,2.88,"David Quessenberry, Davante Adams, Poona Ford, Jaylen Watson, Kobie Turner, Terrance Ferguson",0.5,22,-1.6,11.5
+LA,10,ARI,Fuera,V 34-6,Matthew Stafford,0.287,3.3,"Davante Adams, Poona Ford, Jaylen Watson, Puka Nacua, Kobie Turner, Terrance Ferguson",0.56,32,-8.9,16.5
+LA,12,GB,Casa,V 26-13,Matthew Stafford,0.129,2.75,"Davante Adams, Poona Ford, Jaylen Watson, Puka Nacua, Terrance Ferguson",0.71,13,1.89,16.2
+LA,13,KC,Casa,D 10-17,Matthew Stafford,-0.094,3.67,"Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen, Puka Nacua",0.79,7,4.29,-7.7
+LA,14,SF,Fuera,D 12-27,Matthew Stafford,-0.346,4.42,"David Quessenberry, Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen",0.89,1,8.55,-10.7
+LA,15,DAL,Casa,V 30-23,Matthew Stafford,0.201,4.9,"Davante Adams, Poona Ford, Bill Murray, Jaylen Watson, Davis Allen, Puka Nacua",1.0,20,-1.42,8.2
+LAC,1,ARI,Casa,D 14-26,Justin Herbert,-0.078,0.0,,0.2,32,-8.9,-22.1
+LAC,2,LV,Casa,D 14-26,Justin Herbert,-0.118,0.0,,0.22,28,-5.51,-18.8
+LAC,3,BUF,Fuera,D 16-24,Justin Herbert,0.053,0.32,David Njoku,0.25,2,6.83,0.2
+LAC,4,SEA,Fuera,D 23-30,Justin Herbert,-0.309,0.32,David Njoku,0.28,4,5.9,-4.1
+LAC,5,DEN,Casa,D 17-23,Justin Herbert,-0.165,2.34,"David Njoku, Rashawn Slater, Trevor Penning, Ladd McConkey",0.31,9,4.16,-8.3
+LAC,6,KC,Fuera,D 6-22,Justin Herbert,-0.394,2.2,"David Njoku, Rashawn Slater, Trevor Penning, Jamaree Caldwell",0.35,7,4.29,-18.2
+LAC,8,LA,Fuera,D 9-24,Justin Herbert,-0.12,3.03,"David Njoku, Derwin James, Rashawn Slater, Trevor Penning, Alex Harkey",0.45,12,1.89,-15.9
+LAC,9,HOU,Casa,D 22-44,Justin Herbert,-0.354,2.95,"David Njoku, Derwin James, Rashawn Slater, Trevor Penning, Ladd McConkey",0.5,16,-0.03,-20.9
+LAC,10,BAL,Fuera,V 23-20,Justin Herbert,0.095,3.44,"Derwin James, Kayode Awosika, Rashawn Slater, Trevor Penning, Alex Harkey",0.56,23,-2.99,5.9
+LAC,11,NYJ,Casa,D 24-27,Justin Herbert,-0.289,2.82,"Derwin James, Rashawn Slater, Trevor Penning, Cole Strange",0.63,17,-0.09,-11.5
+LAC,12,NE,Casa,D 10-35,DJ Uiagalelei,-0.333,3.02,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Alex Harkey",0.71,15,0.17,-20.7
+LAC,13,TB,Fuera,D 12-20,Justin Herbert,-0.044,3.77,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Travis Burke, Alex Harkey",0.79,21,-1.46,-9.2
+LAC,14,LV,Fuera,V 41-18,Justin Herbert,0.503,3.83,"Derwin James, Rashawn Slater, Trevor Penning, Deane Leonard, Travis Burke, Logan Taylor",0.89,28,-5.51,17.5
+LAC,15,SF,Casa,D 21-31,Justin Herbert,-0.565,2.52,"Rashawn Slater, Trevor Penning, Deane Leonard, Cole Strange",1.0,1,8.55,-3.2
+LV,1,MIA,Casa,V 27-13,Kirk Cousins,0.272,0.0,,0.2,31,-7.8,11.7
+LV,2,LAC,Fuera,V 26-14,Kirk Cousins,0.118,0.0,,0.22,25,-3.59,9.1
+LV,3,NO,Fuera,V 35-27,Kirk Cousins,0.144,0.49,Darien Porter,0.25,24,-3.55,5.0
+LV,4,KC,Casa,D 27-30,Kirk Cousins,-0.194,0.69,"Isaiah Pola-Mao, Jack Bech",0.28,7,4.29,-3.1
+LV,5,NE,Fuera,D 17-45,Kirk Cousins,-0.162,1.07,"Isaiah Pola-Mao, Caleb Rogers, Jack Bech",0.31,15,0.17,-16.9
+LV,6,BUF,Casa,D 30-33,Kirk Cousins,-0.171,1.47,"Isaiah Pola-Mao, Jackson Powers-Johnson, Jack Bech",0.35,2,6.83,-1.8
+LV,7,LA,Casa,D 21-35,Kirk Cousins,-0.7,1.47,"Isaiah Pola-Mao, Jackson Powers-Johnson, Jack Bech",0.4,12,1.89,-24.4
+LV,8,NYJ,Fuera,V 38-33,Kirk Cousins,0.018,0.79,Jackson Powers-Johnson,0.45,17,-0.09,7.5
+LV,9,SF,Fuera,D 17-38,Kirk Cousins,-0.885,1.1,"Isaiah Pola-Mao, Jackson Powers-Johnson",0.5,1,8.55,-14.0
+LV,10,SEA,Casa,D 13-21,Fernando Mendoza,-0.435,1.48,"Isaiah Pola-Mao, Jackson Powers-Johnson, Caleb Rogers",0.56,4,5.9,-11.4
+LV,11,DEN,Fuera,D 24-38,Fernando Mendoza,-0.346,1.66,"Jackson Powers-Johnson, Caleb Rogers, Darien Porter",0.63,9,4.16,-17.8
+LV,12,CLE,Fuera,V 16-13,Fernando Mendoza,0.005,1.97,"Isaiah Pola-Mao, Jackson Powers-Johnson, Caleb Rogers, Jermod McCoy",0.71,14,0.57,6.0
+LV,14,LAC,Casa,D 18-41,Fernando Mendoza,-0.503,1.93,"Isaiah Pola-Mao, Jackson Powers-Johnson, Darien Porter, Hezekiah Masses",0.89,25,-3.59,-27.2
+LV,15,DEN,Casa,D 30-31,Fernando Mendoza,0.008,1.59,"Isaiah Pola-Mao, Jackson Powers-Johnson, Darien Porter",1.0,9,4.16,-4.2
+MIA,1,LV,Fuera,D 13-27,Malik Willis,-0.272,0.0,,0.2,28,-5.51,-25.1
+MIA,2,SF,Fuera,D 13-35,Malik Willis,-0.363,0.0,,0.22,1,8.55,-15.3
+MIA,3,KC,Casa,D 10-24,Malik Willis,-0.286,0.29,Zayne Anderson,0.25,7,4.29,-20.5
+MIA,4,MIN,Fuera,D 10-15,Malik Willis,-0.117,0.42,De'Von Achane,0.28,6,4.73,-3.0
+MIA,5,CIN,Casa,D 24-31,Malik Willis,-0.329,0.42,De'Von Achane,0.31,10,3.27,-15.5
+MIA,7,NYJ,Fuera,V 28-25,Malik Willis,0.101,0.71,"De'Von Achane, Jarrett Kingston",0.4,17,-0.09,4.7
+MIA,8,NE,Casa,D 19-24,Malik Willis,-0.416,0.42,De'Von Achane,0.45,15,0.17,-11.6
+MIA,9,DET,Casa,D 9-19,Malik Willis,-0.182,1.01,"Zayne Anderson, De'Von Achane, Jarrett Kingston",0.5,8,4.29,-13.2
+MIA,10,IND,Fuera,D 22-24,Kyle McCord,0.024,1.51,"Zach Sieler, De'Von Achane, Christian Haynes",0.56,27,-5.24,-7.5
+MIA,11,BUF,Fuera,D 9-26,Kyle McCord,-0.362,2.72,"Zach Sieler, De'Von Achane, Andrew Meyer, Jordan Phillips, Zeek Biggers",0.63,2,6.83,-13.4
+MIA,12,NYJ,Casa,D 12-23,Kyle McCord,-0.005,2.72,"Zach Sieler, De'Von Achane, Andrew Meyer, Jordan Phillips, Zeek Biggers",0.71,17,-0.09,-14.3
+MIA,13,DEN,Fuera,D 10-41,Kyle McCord,-0.275,3.36,"Zach Sieler, De'Von Achane, Andrew Meyer, Malik Washington, Jordan Phillips, Zeek Biggers",0.79,9,4.16,-20.6
+MIA,14,CHI,Casa,D 23-29,Kyle McCord,-0.207,4.21,"Zach Sieler, De'Von Achane, Andrew Meyer, Malik Washington, Jordan Phillips, Zeek Biggers",0.89,5,5.67,-7.5
+MIA,15,GB,Fuera,D 7-28,Malik Willis,-0.074,4.78,"Zach Sieler, De'Von Achane, Chukwuebuka Godrick, Andrew Meyer, Malik Washington, Jordan Phillips",1.0,13,1.89,-17.0
+MIN,1,GB,Casa,V 39-22,Kyler Murray,0.206,0.0,,0.2,13,1.89,21.6
+MIN,2,CHI,Fuera,V 9-3,Carson Wentz,0.029,0.0,,0.22,5,5.67,17.0
+MIN,3,TB,Fuera,V 23-16,Kyler Murray,-0.034,0.0,,0.25,21,-1.46,8.0
+MIN,4,MIA,Casa,V 15-10,Kyler Murray,0.117,0.42,Josh Oliver,0.28,31,-7.8,-0.8
+MIN,5,NO,Fuera,V 23-13,Kyler Murray,0.1,1.04,"Josh Oliver, Donovan Jackson",0.31,24,-3.55,13.5
+MIN,7,IND,Casa,V 16-10,Kyler Murray,0.007,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.4,27,-5.24,1.1
+MIN,8,DET,Fuera,D 15-19,Kyler Murray,0.016,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.45,8,4.29,-0.3
+MIN,9,BUF,Casa,D 6-23,Carson Wentz,-0.493,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.5,2,6.83,-12.5
+MIN,10,GB,Fuera,V 30-10,Kirk Cousins,0.797,1.58,"Josh Oliver, Ryan Van Demark, Donovan Jackson",0.56,13,1.89,23.4
+MIN,11,SF,Neutral,D 10-35,Kirk Cousins,-0.544,1.04,"Josh Oliver, Donovan Jackson",0.63,1,8.55,-14.7
+MIN,12,ATL,Casa,V 28-14,Kirk Cousins,0.175,1.04,"Josh Oliver, Donovan Jackson",0.71,29,-5.56,11.7
+MIN,13,CAR,Casa,V 30-17,Kirk Cousins,0.942,1.49,"Josh Oliver, Theo Jackson, Donovan Jackson",0.79,11,2.05,25.1
+MIN,14,NE,Fuera,V 10-9,Kirk Cousins,0.127,2.04,"Josh Oliver, Theo Jackson, Ryan Van Demark, Donovan Jackson",0.89,15,0.17,9.9
+MIN,15,DET,Casa,D 24-27,Kirk Cousins,-0.235,2.59,"Josh Oliver, Andrew Van Ginkel, Theo Jackson, Ryan Van Demark, Donovan Jackson",1.0,8,4.29,-0.4
+NE,1,SEA,Fuera,D 10-13,Drake Maye,-0.087,0.0,,0.2,4,5.9,1.6
+NE,2,PIT,Casa,V 20-3,Drake Maye,0.343,0.0,,0.22,18,-0.79,20.7
+NE,3,JAX,Fuera,D 6-35,Drake Maye,-0.22,0.51,Mike Onwenu,0.25,3,6.58,-17.7
+NE,4,BUF,Fuera,V 29-26,Drake Maye,0.077,1.38,"Greg Van Roten, Mike Onwenu, Walter Rouse",0.28,2,6.83,17.1
+NE,5,LV,Casa,V 45-17,Drake Maye,0.162,2.0,"Greg Van Roten, Mack Hollins, Mike Onwenu, Walter Rouse",0.31,28,-5.51,13.4
+NE,6,NYJ,Casa,V 26-19,Drake Maye,0.158,1.56,"Greg Van Roten, Mack Hollins, Mike Onwenu",0.35,17,-0.09,5.3
+NE,7,CHI,Fuera,D 24-30,Drake Maye,-0.254,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.4,5,5.67,-3.2
+NE,8,MIA,Fuera,V 24-19,Drake Maye,0.416,3.03,"Greg Van Roten, Mack Hollins, Mike Onwenu, Kindle Vildor, Alijah Vera-Tucker, Romeo Doubs",0.45,31,-7.8,5.1
+NE,9,GB,Casa,D 27-45,Drake Maye,-0.511,2.14,"Greg Van Roten, Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs",0.5,13,1.89,-16.1
+NE,10,DET,Neutral,D 10-35,Drake Maye,-0.606,1.97,"Mike Onwenu, Alijah Vera-Tucker, Romeo Doubs, TreVeyon Henderson",0.56,8,4.29,-18.8
+NE,12,LAC,Fuera,V 35-10,Tommy DeVito,0.333,2.2,"Greg Van Roten, A.J. Brown, Mike Onwenu, Romeo Doubs, TreVeyon Henderson",0.71,25,-3.59,17.9
+NE,13,BUF,Casa,V 26-24,Tommy DeVito,-0.019,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.79,2,6.83,8.6
+NE,14,MIN,Casa,D 9-10,Tommy DeVito,-0.127,1.75,"A.J. Brown, Mike Onwenu, Walter Rouse, TreVeyon Henderson",0.89,6,4.73,-3.9
+NE,15,KC,Fuera,V 23-20,Tommy DeVito,-0.106,2.4,"A.J. Brown, Mike Onwenu, Charles Woods, Walter Rouse, TreVeyon Henderson, Caleb Lomu",1.0,7,4.29,8.6
+NO,1,DET,Fuera,D 30-31,Tyler Shough,-0.257,0.0,,0.2,8,4.29,-1.6
+NO,2,BAL,Fuera,V 24-17,Tyler Shough,0.079,0.0,,0.22,23,-2.99,4.7
+NO,3,LV,Casa,D 27-35,Tyler Shough,-0.144,0.92,Kelvin Banks Jr.,0.25,28,-5.51,-13.8
+NO,4,ATL,Casa,D 24-45,Tyler Shough,-0.492,1.26,"Travis Etienne, Kelvin Banks Jr.",0.28,29,-5.56,-27.9
+NO,5,MIN,Casa,D 13-23,Tyler Shough,-0.1,1.26,"Travis Etienne, Kelvin Banks Jr.",0.31,6,4.73,-12.7
+NO,6,NYG,Fuera,V 34-27,Tyler Shough,0.187,1.26,"Travis Etienne, Kelvin Banks Jr.",0.35,19,-0.95,11.7
+NO,7,PIT,Neutral,D 10-16,Tyler Shough,-0.08,1.67,"Travis Etienne, Kelvin Banks Jr., Danny Stutsman",0.4,18,-0.79,-11.0
+NO,9,CLE,Casa,V 23-22,Tyler Shough,0.014,1.04,"Travis Etienne, Asim Richards",0.5,14,0.57,5.4
+NO,10,CAR,Casa,D 17-20,Tyler Shough,-0.191,0.0,,0.56,11,2.05,-3.8
+NO,11,CHI,Fuera,D 13-21,Tyler Shough,-0.243,0.42,Jeremiah Wright,0.63,5,5.67,-5.0
+NO,12,CIN,Fuera,D 9-19,Tyler Shough,-0.179,0.42,Jeremiah Wright,0.71,10,3.27,-9.4
+NO,13,GB,Casa,D 20-33,Spencer Rattler,-0.327,0.79,"Jeremiah Wright, Mason Murphy",0.79,13,1.89,-13.9
+NO,14,CAR,Fuera,D 35-52,Spencer Rattler,-0.435,0.79,"Jeremiah Wright, Mason Murphy",0.89,11,2.05,-16.9
+NO,15,TB,Fuera,V 32-20,Spencer Rattler,0.177,0.0,,1.0,21,-1.46,10.2
+NYG,1,DAL,Casa,V 28-20,Jaxson Dart,0.081,0.0,,0.2,20,-1.42,9.0
+NYG,2,LA,Fuera,D 6-28,Jaxson Dart,-0.52,0.0,,0.22,12,1.89,-16.9
+NYG,3,TEN,Casa,V 12-7,Jameis Winston,0.097,0.0,,0.25,26,-3.74,1.1
+NYG,4,ARI,Casa,V 36-24,Jameis Winston,0.0,1.58,"Brian Burns, John Michael Schmitz, Colton Hood",0.28,32,-8.9,2.5
+NYG,5,WAS,Fuera,E 27-27,Jameis Winston,-0.175,1.99,"Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.31,22,-1.6,-0.5
+NYG,6,NO,Casa,D 27-34,Jameis Winston,-0.187,1.52,"Brian Burns, Chauncey Golston, John Michael Schmitz",0.35,24,-3.55,-15.8
+NYG,7,HOU,Fuera,V 27-21,J.J. McCarthy,0.392,2.71,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.4,16,-0.03,12.5
+NYG,9,PHI,Fuera,V 19-11,J.J. McCarthy,0.219,3.3,"Tremaine Edmunds, Brian Burns, Paulson Adebo, Chauncey Golston, John Michael Schmitz, Tyler Nubin",0.5,30,-7.62,8.3
+NYG,10,WAS,Casa,D 21-24,J.J. McCarthy,0.259,2.71,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Colton Hood",0.56,22,-1.6,-10.2
+NYG,11,JAX,Casa,V 23-18,J.J. McCarthy,0.28,2.56,"Tremaine Edmunds, Brian Burns, Chauncey Golston, John Michael Schmitz, Marcus Mbow",0.63,3,6.58,10.1
+NYG,12,IND,Fuera,V 34-30,J.J. McCarthy,0.14,4.06,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, John Michael Schmitz, Tyler Nubin",0.71,27,-5.24,5.2
+NYG,13,SF,Casa,D 23-33,J.J. McCarthy,-0.199,3.76,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, John Michael Schmitz, Marcus Mbow",0.79,1,8.55,-7.3
+NYG,14,SEA,Fuera,D 10-38,J.J. McCarthy,-0.114,3.11,"Tremaine Edmunds, Brian Burns, Chauncey Golston, Greg Newsome II, Marcus Mbow, Colton Hood",0.89,4,5.9,-15.2
+NYG,15,CLE,Casa,V 21-13,J.J. McCarthy,0.1,3.42,"Tremaine Edmunds, Devin Singletary, Brian Burns, Chauncey Golston, Greg Newsome II, Bryan Hudson",1.0,14,0.57,6.9
+NYJ,1,TEN,Fuera,V 23-10,Geno Smith,0.478,0.0,,0.2,26,-3.74,16.6
+NYJ,2,GB,Casa,D 17-20,Geno Smith,0.116,0.0,,0.22,13,1.89,-3.3
+NYJ,3,DET,Fuera,D 24-31,Geno Smith,-0.116,0.36,David Onyemata,0.25,8,4.29,-5.5
+NYJ,4,CHI,Fuera,D 12-23,Geno Smith,-0.283,0.36,David Onyemata,0.28,5,5.67,-8.9
+NYJ,5,CLE,Casa,V 17-12,Geno Smith,0.1,0.68,"David Onyemata, Andre Cisco",0.31,14,0.57,11.0
+NYJ,6,NE,Fuera,D 19-26,Geno Smith,-0.158,0.36,David Onyemata,0.35,15,0.17,-4.6
+NYJ,7,MIA,Casa,D 25-28,Geno Smith,-0.101,0.36,David Onyemata,0.4,31,-7.8,-13.9
+NYJ,8,LV,Casa,D 33-38,Geno Smith,-0.018,1.43,"David Onyemata, Jordan Meredith, T'Vondre Sweat",0.45,28,-5.51,-13.8
+NYJ,9,KC,Fuera,D 12-35,Geno Smith,-0.403,1.75,"David Onyemata, Jordan Meredith, Andre Cisco, T'Vondre Sweat",0.5,7,4.29,-18.9
+NYJ,10,BUF,Casa,D 12-31,Geno Smith,-0.439,0.72,"David Onyemata, T'Vondre Sweat",0.56,2,6.83,-14.1
+NYJ,11,LAC,Fuera,V 27-24,Geno Smith,0.289,1.43,"David Onyemata, Jordan Meredith, T'Vondre Sweat",0.63,25,-3.59,6.0
+NYJ,12,MIA,Fuera,V 23-12,Geno Smith,0.005,1.07,"David Onyemata, Jordan Meredith",0.71,31,-7.8,5.1
+NYJ,14,DEN,Casa,D 22-24,Geno Smith,-0.116,0.71,Jordan Meredith,0.89,9,4.16,-5.3
+NYJ,15,ARI,Fuera,V 35-14,Geno Smith,0.744,0.0,,1.0,32,-8.9,14.8
+PHI,1,WAS,Casa,V 24-22,Jalen Hurts,0.052,0.0,,0.2,22,-1.6,0.3
+PHI,2,TEN,Fuera,V 24-20,Jalen Hurts,-0.1,0.78,Landon Dickerson,0.22,26,-3.74,2.0
+PHI,3,CHI,Fuera,D 7-27,Jalen Hurts,-0.474,0.78,Landon Dickerson,0.25,5,5.67,-13.7
+PHI,4,LA,Casa,D 20-24,Jalen Hurts,-0.226,0.78,Landon Dickerson,0.28,12,1.89,-10.0
+PHI,5,JAX,Neutral,D 17-19,Jalen Hurts,-0.192,1.28,"Landon Dickerson, Jeremiah Trotter Jr.",0.31,3,6.58,0.1
+PHI,6,CAR,Casa,D 14-25,Tanner McKee,-0.132,2.3,"Marcus Epps, Landon Dickerson, Will Shipley, Drew Kendall",0.35,11,2.05,-13.5
+PHI,7,DAL,Casa,D 21-38,Tanner McKee,-0.258,1.07,"Marcus Epps, Will Shipley, Willie Lampkin",0.4,20,-1.42,-23.2
+PHI,8,WAS,Fuera,D 10-27,Tanner McKee,-0.04,0.91,"Dameon Pierce, Will Shipley",0.45,22,-1.6,-16.6
+PHI,9,NYG,Casa,D 11-19,Joe Milton III,-0.219,1.11,"Will Shipley, Jake Majors",0.5,19,-0.95,-15.6
+PHI,11,PIT,Casa,V 19-16,Joe Milton III,0.151,1.93,"Kenny Moore II, Zack Baun, Dontayvion Wicks, Willie Lampkin",0.63,18,-0.79,4.0
+PHI,12,DAL,Fuera,V 39-38,Joe Milton III,-0.315,1.67,"Zack Baun, Dontayvion Wicks, Willie Lampkin",0.71,20,-1.42,0.2
+PHI,13,ARI,Fuera,D 38-39,Joe Milton III,0.332,1.59,"Kenny Moore II, Zack Baun, Dontayvion Wicks",0.79,32,-8.9,-7.5
+PHI,14,IND,Casa,D 0-27,Joe Milton III,-0.59,1.34,"Zack Baun, Dontayvion Wicks",0.89,27,-5.24,-30.8
+PHI,15,SEA,Casa,D 17-25,Joe Milton III,-0.096,3.25,"Jonathan Greenard, Zack Baun, Dontayvion Wicks, Jalyx Hunt, Smael Mondon Jr., Drew Kendall",1.0,4,5.9,-8.0
+PIT,1,ATL,Casa,V 20-13,Aaron Rodgers,0.09,0.0,,0.2,29,-5.56,0.7
+PIT,2,NE,Fuera,D 3-20,Aaron Rodgers,-0.343,0.0,,0.22,15,0.17,-20.0
+PIT,3,CIN,Casa,V 30-27,Aaron Rodgers,-0.006,1.59,"Dylan Cook, Spencer Anderson",0.25,10,3.27,5.1
+PIT,4,CLE,Fuera,D 24-27,Aaron Rodgers,-0.244,1.59,"Dylan Cook, Spencer Anderson",0.28,14,0.57,-4.3
+PIT,5,IND,Casa,V 34-22,Aaron Rodgers,0.165,2.72,"Rayshawn Jenkins, Michael Pittman, Dylan Cook, Spencer Anderson, Derrick Harmon",0.31,27,-5.24,7.9
+PIT,6,TB,Fuera,V 26-19,Aaron Rodgers,0.01,3.03,"Rayshawn Jenkins, Michael Pittman, Dylan Cook, Spencer Anderson, Roman Wilson, Derrick Harmon",0.35,21,-1.46,9.2
+PIT,7,NO,Neutral,V 16-10,Aaron Rodgers,0.08,2.01,"Michael Pittman, Dylan Cook, Roman Wilson, Derrick Harmon",0.4,24,-3.55,6.4
+PIT,8,CLE,Casa,V 27-6,Aaron Rodgers,0.446,2.01,"Michael Pittman, Dylan Cook, Roman Wilson, Derrick Harmon",0.45,14,0.57,21.6
+PIT,10,CIN,Fuera,D 18-38,Aaron Rodgers,-0.587,1.7,"Michael Pittman, Dylan Cook, Roman Wilson",0.56,10,3.27,-25.7
+PIT,11,PHI,Fuera,D 16-19,Aaron Rodgers,-0.151,2.13,"Michael Pittman, Dylan Cook, Mason McCormick",0.63,30,-7.62,-11.7
+PIT,12,DEN,Casa,V 27-5,Mason Rudolph,0.402,1.68,"Dylan Cook, Mason McCormick",0.71,9,4.16,19.6
+PIT,13,HOU,Casa,V 13-10,Mason Rudolph,-0.152,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",0.79,16,-0.03,0.3
+PIT,14,JAX,Fuera,D 9-27,Mason Rudolph,-0.2,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",0.89,3,6.58,-12.6
+PIT,15,BAL,Casa,E 13-13,Mason Rudolph,-0.03,1.99,"Dylan Cook, Mason McCormick, Derrick Harmon",1.0,23,-2.99,-5.7
+SEA,1,NE,Casa,V 13-10,Drew Lock,0.087,0.0,,0.2,15,0.17,6.0
+SEA,2,ARI,Fuera,V 31-7,Drew Lock,0.332,0.0,,0.22,32,-8.9,14.4
+SEA,3,WAS,Fuera,D 31-33,Sam Darnold,0.061,0.75,Anthony Bradford,0.25,22,-1.6,2.3
+SEA,4,LAC,Casa,V 30-23,Sam Darnold,0.309,1.15,"AJ Finley, Anthony Bradford",0.28,25,-3.59,5.6
+SEA,5,SF,Casa,D 29-32,Sam Darnold,-0.172,0.75,Anthony Bradford,0.31,1,8.55,-1.8
+SEA,6,DEN,Fuera,D 14-17,Sam Darnold,-0.096,1.13,"Rodney Thomas, Anthony Bradford",0.35,9,4.16,0.9
+SEA,7,KC,Casa,V 20-3,Sam Darnold,0.223,0.86,"Rodney Thomas, Christian Haynes",0.4,7,4.29,21.6
+SEA,8,CHI,Casa,D 17-34,Sam Darnold,-0.327,1.05,"Emanuel Wilson, Anthony Bradford",0.45,5,5.67,-15.6
+SEA,9,ARI,Casa,V 17-3,Drew Lock,0.175,0.29,Emanuel Wilson,0.5,32,-8.9,8.2
+SEA,10,LV,Fuera,V 21-13,Drew Lock,0.435,0.63,"Rodney Thomas, George Holani",0.56,28,-5.51,12.0
+SEA,12,SF,Fuera,D 17-20,Sam Darnold,0.085,0.54,"Bobby Hart, George Holani",0.71,1,8.55,4.7
+SEA,13,DAL,Casa,V 36-10,Sam Darnold,0.551,0.25,George Holani,0.79,20,-1.42,21.4
+SEA,14,NYG,Casa,V 38-10,Sam Darnold,0.114,1.3,"Bobby Hart, Anthony Bradford, George Holani",0.89,19,-0.95,20.6
+SEA,15,PHI,Fuera,V 25-17,Sam Darnold,0.096,1.01,"Anthony Bradford, George Holani",1.0,30,-7.62,7.2
+SF,1,LA,Neutral,V 27-7,Brock Purdy,0.25,0.0,,0.2,12,1.89,22.3
+SF,2,MIA,Casa,V 35-13,Brock Purdy,0.363,0.0,,0.22,31,-7.8,15.7
+SF,3,ARI,Casa,V 36-30,Brock Purdy,0.339,0.32,Demarcus Robinson,0.25,32,-8.9,1.5
+SF,4,DEN,Casa,V 24-14,Brock Purdy,0.112,0.32,Demarcus Robinson,0.28,9,4.16,16.9
+SF,5,SEA,Fuera,V 32-29,Brock Purdy,0.172,0.32,Demarcus Robinson,0.31,4,5.9,16.3
+SF,6,WAS,Casa,V 23-17,Brock Purdy,0.34,0.87,"Demarcus Robinson, Dre Greenlaw",0.35,22,-1.6,13.6
+SF,7,ATL,Fuera,D 20-29,Brock Purdy,-0.221,0.88,"Demarcus Robinson, Upton Stout",0.4,29,-5.56,-15.3
+SF,9,LV,Casa,V 38-17,Brock Purdy,0.885,0.0,,0.5,28,-5.51,17.4
+SF,10,DAL,Fuera,V 46-40,Brock Purdy,0.529,0.35,Gracen Halton,0.56,20,-1.42,11.4
+SF,11,MIN,Neutral,V 35-10,Brock Purdy,0.544,0.35,Gracen Halton,0.63,6,4.73,27.7
+SF,12,SEA,Casa,V 20-17,Mac Jones,-0.085,1.1,"Colton McKivitz, Gracen Halton",0.71,4,5.9,9.9
+SF,13,NYG,Fuera,V 33-23,Brock Purdy,0.199,1.1,"Colton McKivitz, Gracen Halton",0.79,19,-0.95,15.4
+SF,14,LA,Casa,V 27-12,Brock Purdy,0.346,1.53,"Colton McKivitz, Malik Mustapha, Gracen Halton",0.89,12,1.89,22.3
+SF,15,LAC,Fuera,V 31-21,Brock Purdy,0.565,1.53,"Colton McKivitz, Malik Mustapha, Gracen Halton",1.0,25,-3.59,7.4
+TB,1,CIN,Fuera,D 27-33,Baker Mayfield,-0.546,0.0,,0.2,10,3.27,-8.0
+TB,2,CLE,Casa,D 19-23,Baker Mayfield,-0.152,0.0,,0.22,14,0.57,-10.0
+TB,3,MIN,Casa,D 16-23,Baker Mayfield,0.034,0.0,,0.25,6,4.73,-5.7
+TB,4,GB,Casa,D 14-17,Jalon Daniels,0.02,0.0,,0.28,13,1.89,-4.0
+TB,5,DAL,Fuera,V 24-16,Jalon Daniels,0.355,0.0,,0.31,20,-1.42,11.2
+TB,6,PIT,Casa,D 19-26,Jalon Daniels,-0.01,0.0,,0.35,18,-0.79,-12.2
+TB,7,CAR,Fuera,V 43-13,Baker Mayfield,0.444,0.48,Benjamin Morrison,0.4,11,2.05,22.7
+TB,8,ATL,Casa,V 16-0,Baker Mayfield,0.311,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.45,29,-5.56,13.1
+TB,9,CHI,Fuera,D 24-27,Baker Mayfield,-0.131,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.5,5,5.67,-2.9
+TB,11,DET,Fuera,D 21-31,Baker Mayfield,-0.297,0.33,Benjamin Chukwuma,0.63,8,4.29,-9.3
+TB,12,CAR,Casa,D 20-38,Baker Mayfield,-0.413,0.81,"Benjamin Chukwuma, Benjamin Morrison",0.71,11,2.05,-17.1
+TB,13,LAC,Casa,V 20-12,Baker Mayfield,0.044,0.76,"Kenny Gainwell, Benjamin Morrison",0.79,25,-3.59,2.7
+TB,14,BAL,Fuera,V 33-32,Baker Mayfield,-0.088,1.09,"Kenny Gainwell, Benjamin Chukwuma, Benjamin Morrison",0.89,23,-2.99,3.8
+TB,15,NO,Casa,D 20-32,Baker Mayfield,-0.177,0.76,"Kenny Gainwell, Benjamin Morrison",1.0,24,-3.55,-15.8
+TEN,1,NYJ,Casa,D 10-23,Cam Ward,-0.478,0.0,,0.2,17,-0.09,-21.9
+TEN,2,PHI,Casa,D 20-24,Cam Ward,0.1,0.0,,0.22,30,-7.62,-12.9
+TEN,3,NYG,Fuera,D 7-12,Cam Ward,-0.097,0.0,,0.25,19,-0.95,-5.9
+TEN,4,BAL,Fuera,D 18-24,Cam Ward,-0.614,1.71,"Micah Robinson, Jackson Slater, Fernando Carmona",0.28,23,-2.99,-10.7
+TEN,5,HOU,Casa,D 3-26,Cam Ward,-0.672,2.14,"Kevin Winston Jr., Jackson Slater, Fernando Carmona",0.31,16,-0.03,-20.3
+TEN,6,IND,Fuera,V 26-20,Cam Ward,-0.082,1.39,"Jackson Slater, Fernando Carmona",0.35,27,-5.24,4.7
+TEN,7,CLE,Casa,D 24-27,Cam Ward,-0.186,2.12,"Alontae Taylor, Jackson Slater, Fernando Carmona",0.4,14,0.57,-9.9
+TEN,8,CIN,Fuera,D 36-43,Cam Ward,0.116,1.71,"Micah Robinson, Jackson Slater, Fernando Carmona",0.45,10,3.27,-4.9
+TEN,10,JAX,Casa,D 23-40,Cam Ward,-0.183,3.03,"Peter Skoronski, Micah Robinson, Jackson Slater, Marcus Harris, Fernando Carmona",0.56,3,6.58,-13.8
+TEN,11,DAL,Fuera,D 30-51,Cam Ward,-0.598,4.26,"Tony Adams, Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Jackson Slater, Marcus Harris",0.63,20,-1.42,-24.9
+TEN,12,JAX,Fuera,D 20-37,Cam Ward,-0.444,3.02,"Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Jackson Slater, Fernando Carmona",0.71,3,6.58,-14.4
+TEN,13,WAS,Casa,V 27-20,Cam Ward,0.191,4.04,"Wan'Dale Robinson, Tyjae Spears, Peter Skoronski, Micah Robinson, Garrett Dellinger, Jackson Slater",0.79,22,-1.6,5.4
+TEN,14,DET,Fuera,D 24-31,Cam Ward,-0.331,4.41,"Wan'Dale Robinson, Alontae Taylor, Tyjae Spears, Peter Skoronski, Micah Robinson, Jackson Slater",0.89,8,4.29,-4.8
+TEN,15,IND,Casa,V 20-14,Cam Ward,0.491,4.29,"James Hudson, Wan'Dale Robinson, Alontae Taylor, Tyjae Spears, Micah Robinson, Jackson Slater",1.0,27,-5.24,9.1
+WAS,1,PHI,Fuera,D 22-24,Jayden Daniels,-0.052,0.0,,0.2,30,-7.62,-8.4
+WAS,2,DAL,Fuera,D 20-37,Jayden Daniels,-0.231,0.0,,0.22,20,-1.42,-19.2
+WAS,3,SEA,Casa,V 33-31,Marcus Mariota,-0.061,0.0,,0.25,4,5.9,2.2
+WAS,4,IND,Neutral,D 13-30,Marcus Mariota,-0.035,0.8,"Nick Allegretti, Leo Chenal",0.28,27,-5.24,-23.9
+WAS,5,NYG,Casa,E 27-27,Jayden Daniels,0.175,1.07,"Nick Allegretti, Leo Chenal, Matt Gulbin",0.31,19,-0.95,-1.4
+WAS,6,SF,Fuera,D 17-23,Jayden Daniels,-0.34,0.98,"Leo Chenal, Jacory Croskey-Merritt, Matt Gulbin",0.35,1,8.55,-6.3
+WAS,8,PHI,Casa,V 27-10,Jayden Daniels,0.04,2.18,"Nick Allegretti, Terry McLaurin, Leo Chenal, Mike Sainristil, Jacory Croskey-Merritt, Matt Gulbin",0.45,30,-7.62,8.5
+WAS,9,LA,Casa,D 13-20,Jayden Daniels,-0.109,3.07,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",0.5,12,1.89,-10.0
+WAS,10,NYG,Fuera,V 24-21,Jayden Daniels,-0.259,3.16,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal, Mike Sainristil",0.56,19,-0.95,8.3
+WAS,11,CIN,Casa,V 22-20,Jayden Daniels,-0.059,2.56,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal, Matt Gulbin",0.63,10,3.27,4.1
+WAS,12,ARI,Fuera,V 27-17,Jayden Daniels,0.275,2.28,"Daron Payne, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",0.71,32,-8.9,5.3
+WAS,13,TEN,Fuera,D 20-27,Jayden Daniels,-0.191,2.9,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Leo Chenal, Mike Sainristil",0.79,26,-3.74,-11.1
+WAS,14,HOU,Casa,V 22-19,Jayden Daniels,0.123,2.21,"Daron Payne, Terry McLaurin, Javon Kinlaw, Leo Chenal, Matt Gulbin",0.89,16,-0.03,8.5
+WAS,15,ATL,Casa,D 21-22,Jayden Daniels,0.177,3.0,"Daron Payne, Nick Allegretti, Terry McLaurin, Javon Kinlaw, Dyami Brown, Leo Chenal",1.0,29,-5.56,-9.4
