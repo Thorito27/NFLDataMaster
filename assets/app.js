@@ -96,16 +96,18 @@
     const pend = META.pendientes || [];
     $("#liga-pend").innerHTML = pend.length ? `<div class="kpi" style="margin-bottom:12px"><div class="l">Pendiente de confirmar</div><ul class="small" style="margin:6px 0 0;padding-left:18px">${pend.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>` : "";
     const maxAbs = 15;
-    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th>Récord</th><th class="num" title="Victorias que tocarían por puntos a favor y en contra">Pitag.</th><th class="num">Suerte</th><th title="Partidos a 8 puntos o menos">Ajustados</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
+    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th>Récord</th><th class="num" title="Probabilidad de entrar en playoffs, según las simulaciones">Playoffs</th><th class="num" title="Victorias que tocarían por puntos a favor y en contra">Pitag.</th><th class="num">Suerte</th><th title="Partidos a 8 puntos o menos">Ajustados</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
+    const PO = {}; D.clasificacion.forEach((c) => { PO[c.team] = c.p_playoffs; });
+    const poCell = (t) => (PO[t] === 0 ? `<span class="muted">0%</span>` : pctPO(t, PO[t]));
     let tier = null;
     R.forEach((r) => {
-      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="15"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
+      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="16"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
       const w = Math.min(Math.abs(r.pr), maxAbs) / maxAbs * 50;
       const fill = r.pr >= 0 ? `left:50%;width:${w}%;background:var(--pos)` : `left:${50 - w}%;width:${w}%;background:var(--neg)`;
       const mov = r.mov > 0 ? `<span class="mov-up">▲${r.mov}</span>` : r.mov < 0 ? `<span class="mov-down">▼${-r.mov}</span>` : `<span class="muted">=</span>`;
       h += `<tr class="click" data-team="${esc(r.team)}"><td class="num">${r.rk}</td><td class="num">${mov}</td><td>${teamTag(r.team)} <span class="muted small">${esc(teamName(r.team))}</span></td>
         <td><div class="bar"><div class="mid"></div><div class="fill" style="${fill}"></div></div></td><td class="num"><b>${sgn(r.pr, 2)}</b></td>
-        <td>${esc(r.record)}</td><td class="num">${num(r.pitagoricas)}</td><td class="num">${Math.abs(r.suerte) >= 2 ? `<b>${sgn(r.suerte)}</b>` : sgn(r.suerte)}</td><td>${esc(r.ajustados)}</td><td>${form(r.ultimos5)}</td><td>${esc(r.racha)}</td><td class="small">${esc(r.qb)}</td>
+        <td>${esc(r.record)}</td><td class="num">${poCell(r.team)}</td><td class="num">${num(r.pitagoricas)}</td><td class="num">${Math.abs(r.suerte) >= 2 ? `<b>${sgn(r.suerte)}</b>` : sgn(r.suerte)}</td><td>${esc(r.ajustados)}</td><td>${form(r.ultimos5)}</td><td>${esc(r.racha)}</td><td class="small">${esc(r.qb)}</td>
         <td class="num" title="${esc(r.bajas_nombres)}">${num(r.bajas_hoy, 2)}</td><td>${esc(r.ats)}</td><td>${esc(r.over_under)}</td></tr>`;
     });
     $("#rank-table").innerHTML = h + "</tbody>";
