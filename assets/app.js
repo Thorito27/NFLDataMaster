@@ -16,7 +16,7 @@
   const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const num = (v, d = 1) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : Number(v).toFixed(d);
-  const sgn = (v, d = 1) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : (v > 0 ? "+" : "") + Number(v).toFixed(d);
+  const sgn = (v, d = 1) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : ((x) => (Number(x) === 0 ? x.replace("-", "") : (v > 0 ? "+" : "") + x))(Number(v).toFixed(d));
   const TEAM = {};
   const teamName = (t) => (TEAM[t] && TEAM[t].nombre) || t;
   const teamColor = (t) => (TEAM[t] && TEAM[t].color) || "#888";
@@ -96,18 +96,18 @@
     const pend = META.pendientes || [];
     $("#liga-pend").innerHTML = pend.length ? `<div class="kpi" style="margin-bottom:12px"><div class="l">Pendiente de confirmar</div><ul class="small" style="margin:6px 0 0;padding-left:18px">${pend.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>` : "";
     const maxAbs = 15;
-    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th>Récord</th><th class="num" title="Probabilidad de entrar en playoffs, según las simulaciones">Playoffs</th><th class="num" title="Victorias que tocarían por puntos a favor y en contra">Pitag.</th><th class="num">Suerte</th><th title="Partidos a 8 puntos o menos">Ajustados</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
+    let h = `<thead><tr><th class="num">#</th><th class="num">Mov.</th><th>Equipo</th><th>PR</th><th class="num"></th><th class="num" title="Jugadas ganadas en ataque y defensa, ajustadas por rival">Juego</th><th class="num" title="Márgenes de los partidos, ajustados por rival">Resultados</th><th class="num" title="QB y bajas de hoy frente a los partidos jugados">Plantilla</th><th>Récord</th><th class="num" title="Probabilidad de entrar en playoffs, según las simulaciones">Playoffs</th><th class="num" title="Victorias que tocarían por puntos a favor y en contra">Pitag.</th><th class="num">Suerte</th><th title="Partidos a 8 puntos o menos">Ajustados</th><th>Últimos 5</th><th>Racha</th><th>QB</th><th class="num" title="Valor de las bajas actuales (puntos)">Bajas</th><th>ATS</th><th>O/U</th></tr></thead><tbody>`;
     const PO = {}; D.clasificacion.forEach((c) => { PO[c.team] = c.p_playoffs; });
     const poCell = (t) => (PO[t] === 0 ? `<span class="muted">0%</span>` : pctPO(t, PO[t]));
     let tier = null;
     // por niveles; dentro de cada uno, por puesto (un equipo sin opciones puede ser Sólido con mejor nota que un Contender)
     [...R].sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || a.rk - b.rk).forEach((r) => {
-      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="16"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
+      if (r.tier !== tier) { tier = r.tier; h += `<tr class="tier-row"><td colspan="19"><span class="tier tier-${esc(tier)}">${esc(tier)}</span></td></tr>`; }
       const w = Math.min(Math.abs(r.pr), maxAbs) / maxAbs * 50;
       const fill = r.pr >= 0 ? `left:50%;width:${w}%;background:var(--pos)` : `left:${50 - w}%;width:${w}%;background:var(--neg)`;
       const mov = r.mov > 0 ? `<span class="mov-up">▲${r.mov}</span>` : r.mov < 0 ? `<span class="mov-down">▼${-r.mov}</span>` : `<span class="muted">=</span>`;
       h += `<tr class="click" data-team="${esc(r.team)}"><td class="num">${r.rk}</td><td class="num">${mov}</td><td>${teamTag(r.team)} <span class="muted small">${esc(teamName(r.team))}</span></td>
-        <td><div class="bar"><div class="mid"></div><div class="fill" style="${fill}"></div></div></td><td class="num"><b>${sgn(r.pr, 2)}</b></td>
+        <td><div class="bar"><div class="mid"></div><div class="fill" style="${fill}"></div></div></td><td class="num"><b>${sgn(r.pr, 2)}</b></td><td class="num">${sgn(r.juego)}</td><td class="num">${sgn(r.resultados)}</td><td class="num">${sgn(r.plantilla)}</td>
         <td>${esc(r.record)}</td><td class="num">${poCell(r.team)}</td><td class="num">${num(r.pitagoricas)}</td><td class="num">${Math.abs(r.suerte) >= 2 ? `<b>${sgn(r.suerte)}</b>` : sgn(r.suerte)}</td><td>${esc(r.ajustados)}</td><td>${form(r.ultimos5)}</td><td>${esc(r.racha)}</td><td class="small">${esc(r.qb)}</td>
         <td class="num" title="${esc(r.bajas_nombres)}">${num(r.bajas_hoy, 2)}</td><td>${esc(r.ats)}</td><td>${esc(r.over_under)}</td></tr>`;
     });
@@ -238,7 +238,7 @@
         });
         h += `</tbody></table></div><div style="height:10px"></div>`;
       });
-      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con el power rating y los criterios de desempate de la NFL. ✓ = ya conseguido. Cal. rest. = PR medio de los rivales que quedan (positivo = difícil). Es una proyección, no un hecho.</p></div>`;
+      out += h + `<p class="hint">Probabilidades: simulación del resto de la temporada con la nota de pronóstico y los criterios de desempate de la NFL. ✓ = ya conseguido. Cal. rest. = nota de pronóstico media de los rivales que quedan (positivo = difícil). Es una proyección, no un hecho.</p></div>`;
     });
     $("#standings").innerHTML = out;
     renderSeedDist();
@@ -315,7 +315,7 @@
   function initSim() {
     if (!D.temporada.length) { $("#sim-card").hidden = true; return; }
     try { const x = JSON.parse(localStorage.getItem(LS)); if (x && x.picks && x.br) sim = x; } catch (e) { /* nada guardado */ }
-    D.ranking.forEach((r) => { PRT[r.team] = r.pr; });
+    D.ranking.forEach((r) => { PRT[r.team] = r.pr_pron; });
     const jug = (g) => g.pts_local !== null && g.pts_local !== "" && g.pts_local !== undefined;
     BASE_J = D.temporada.filter(jug).map((g) => [SIM.IDX[g.local], SIM.IDX[g.visitante], g.pts_local > g.pts_visitante ? 1 : g.pts_local < g.pts_visitante ? 0 : 0.5]);
     REM = D.temporada.filter((g) => !jug(g));
@@ -647,7 +647,8 @@
       <div class="tablewrap"><table class="small duo"><thead><tr><th></th><th class="num">${teamTag(a)}</th><th class="num">${teamTag(b)}</th></tr></thead><tbody>
         ${factRow("Puesto · tier", `${RA.rk}.º · ${esc(RA.tier)}`, `${RB.rk}.º · ${esc(RB.tier)}`)}
         ${factRow("Power rating", sgn(RA.pr, 2), sgn(RB.pr, 2), RA.pr > RB.pr ? 0 : 1)}
-        ${factRow("Modelo propio · mercado", `${sgn(RA.base)} · ${sgn(RA.mercado)}`, `${sgn(RB.base)} · ${sgn(RB.mercado)}`)}
+        ${factRow("Juego · resultados · plantilla", `${sgn(RA.juego)} · ${sgn(RA.resultados)} · ${sgn(RA.plantilla)}`, `${sgn(RB.juego)} · ${sgn(RB.resultados)} · ${sgn(RB.plantilla)}`)}
+        ${factRow("Nota de pronóstico (mercado)", `${sgn(RA.pr_pron)} (${sgn(RA.mercado)})`, `${sgn(RB.pr_pron)} (${sgn(RB.mercado)})`)}
         ${factRow("Récord", esc(RA.record), esc(RB.record))}
         ${factRow("Puntos a favor · en contra", `${CA.pf} · ${CA.pa}`, `${CB.pf} · ${CB.pa}`)}
         ${factRow("QB", esc(RA.qb), esc(RB.qb))}
@@ -655,7 +656,7 @@
         <tr><td class="lab">Quiénes</td><td class="num wrap muted">${esc(RA.bajas_nombres || "—")}</td><td class="num wrap muted">${esc(RB.bajas_nombres || "—")}</td></tr>
         ${factRow("Playoffs", pctPO(a, CA.p_playoffs), pctPO(b, CB.p_playoffs))}
         ${factRow("Victorias proyectadas", num(CA.victorias_proy), num(CB.victorias_proy))}
-        ${factRow("Calendario restante (PR medio rival)", sgn(CA.sos_restante), sgn(CB.sos_restante))}
+        ${factRow("Calendario restante (pronóstico medio rival)", sgn(CA.sos_restante), sgn(CB.sos_restante))}
       </tbody></table></div>`;
     const PA = perfil(a), PB = perfil(b);
     $("#cmp-tables").innerHTML = unidadesCard(a, b) + (PA && PB ? duo("forma", PA, PB) + duo("presion", PA, PB) + duo("volumen", PA, PB) : "") + llegadaCard(a, b, false) + (PA && PB ? duo("esquema", PA, PB) : "");
@@ -683,7 +684,7 @@
       <div><h2>${esc(teamName(t))}</h2><div class="muted">${esc(C.division || "")} · <span class="tier tier-${esc(R.tier)}">${esc(R.tier)}</span></div></div></div>
       <div class="kpis" style="margin-top:12px">
         <div class="kpi"><div class="v">${R.rk}º</div><div class="l">Power ranking</div></div>
-        <div class="kpi"><div class="v">${sgn(R.pr, 2)}</div><div class="l">Power rating · modelo ${sgn(R.base)} · mercado ${sgn(R.mercado)}</div></div>
+        <div class="kpi"><div class="v">${sgn(R.pr, 2)}</div><div class="l">Power rating · juego ${sgn(R.juego)} · resultados ${sgn(R.resultados)} · plantilla ${sgn(R.plantilla)}</div></div>
         <div class="kpi"><div class="v">${esc(R.record)}</div><div class="l">Récord · ${esc(R.racha)} · ajustados ${esc(R.ajustados)}</div></div>
         <div class="kpi"><div class="v">${sgn(R.suerte)}</div><div class="l">Suerte · pitagóricas ${num(R.pitagoricas)}</div></div>
         <div class="kpi"><div class="v">${num(R.bajas_hoy)}</div><div class="l">Bajas hoy (puntos) · media en sus partidos ${num(R.ausencias_muestra)}</div></div>
