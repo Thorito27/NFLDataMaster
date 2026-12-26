@@ -1,176 +1,182 @@
 team,jugador,pos,lesion,practica,estado,semana_informe,importancia,peso
-ARI,Carson Beck,QB,Back,Limitado,Cuestionable,15,Alta,1.17
-ARI,Wydett Williams Jr.,S,Knee,No entrenó,Cuestionable,15,Alta,0.61
-ARI,Jeremiyah Love,RB,Ankle,Limitado,Cuestionable,15,Media,0.41
-ARI,Teagan Quitoriano,TE,Hamstring,Limitado,Cuestionable,15,Baja,0.24
-ATL,Kyle Pitts,TE,Foot,Limitado,Sin designación,15,Alta,0.62
-ATL,Gervon Dexter Sr.,DT,Knee,Limitado,Sin designación,15,Media,0.57
-ATL,Brandon Dorlus,DT,Illness,Limitado,Sin designación,15,Media,0.55
-ATL,Billy Bowman Jr.,CB,Hamstring,No entrenó,Baja,15,Media,0.51
-ATL,Samson Ebukam,DE,Hamstring,Limitado,Sin designación,15,Media,0.51
-ATL,LaCale London,DT,Hip,Limitado,Cuestionable,15,Media,0.46
-ATL,DeMarcco Hellams,S,Foot,No entrenó,Cuestionable,15,Media,0.38
-ATL,Brian Robinson,RB,Hamstring,Limitado,Cuestionable,15,Baja,0.28
-ATL,Josh Woods,LB,Back,Limitado,Cuestionable,15,Baja,0.19
-BAL,Nate Wiggins,CB,Concussion,No entrenó,Baja,15,Alta,1.01
-BAL,Nnamdi Madubuike,DT,Hamstring,Limitado,Sin designación,15,Alta,0.7
-BAL,Trey Hendrickson,LB,Elbow,No entrenó,Baja,15,Media,0.57
-BAL,Mike Green,LB,Foot,Limitado,Cuestionable,15,Media,0.51
-BAL,Devontez Walker,WR,Knee,No entrenó,Baja,15,Media,0.38
-BAL,Keyon Martin,CB,Concussion,No entrenó,Baja,15,Media,0.35
-BAL,Bilhal Kone,CB,Quadricep,Completo,Cuestionable,15,Sin snaps,0.0
-BAL,Tyler Loop,K,Groin,Completo,Cuestionable,15,Sin snaps,0.0
-BUF,Greg Rousseau,LB,Knee,Limitado,Cuestionable,15,Alta,0.64
-BUF,DJ Moore,WR,Knee,Limitado,Sin designación,15,Alta,0.64
-BUF,Keleki Latu,TE,Thumb,No entrenó,Baja,15,Baja,0.11
-CAR,Jaycee Horn,CB,Quadricep,Limitado,Cuestionable,15,Alta,0.96
-CAR,Damien Lewis,G,Ankle,Limitado,Cuestionable,15,Alta,0.94
-CAR,Devin Lloyd,LB,Groin,No entrenó,Baja,15,Alta,0.8
-CAR,Derrick Brown,DT,Calf,Limitado,Sin designación,15,Alta,0.69
-CAR,Patrick Jones II,LB,Ankle,No entrenó,Baja,15,Alta,0.6
-CAR,Darren Waller,TE,Knee,No entrenó,Dudoso,15,Media,0.48
-CAR,Feleipe Franks,TE,Wrist,No entrenó,Baja,15,Baja,0.06
-CAR,Ikem Ekwonu,T,Knee,Limitado,Cuestionable,15,Sin snaps,0.0
-CHI,Cam Lewis,S,Ankle,No entrenó,Baja,15,Alta,0.84
-CHI,Colston Loveland,TE,Knee,No entrenó,Baja,15,Alta,0.76
-CHI,Austin Booker,DE,Oblique,Limitado,Cuestionable,15,Alta,0.64
-CHI,Clark Phillips III,CB,Knee,No entrenó,Baja,15,Media,0.42
-CHI,Ozzy Trapilo,T,Foot,No entrenó,Baja,15,Baja,0.15
-CHI,Hayden Large,TE,Abdomen,Completo,Cuestionable,15,Baja,0.07
-CHI,Coby Bryant,S,Knee,Limitado,Cuestionable,15,Sin snaps,0.0
-CIN,Joe Burrow,QB,Ribs,Limitado,Sin designación,15,Alta,1.57
-CIN,Samaje Perine,RB,Hip,No entrenó,Cuestionable,15,Media,0.33
-CIN,Oren Burks,LB,Groin,Completo,Dudoso,15,Baja,0.1
-CLE,Denzel Boston,WR,Concussion,Limitado,Cuestionable,15,Alta,0.85
-CLE,Quinshon Judkins,RB,Concussion,No entrenó,Baja,15,Media,0.5
-CLE,Mike Hall Jr.,DT,Concussion,No entrenó,Baja,15,Media,0.4
-DAL,Jake Ferguson,TE,Knee,Limitado,Cuestionable,15,Media,0.54
-DAL,KaVontae Turpin,WR,Toe,Limitado,Cuestionable,15,Baja,0.17
-DEN,Garett Bolles,T,Illness,No entrenó,Sin designación,15,Alta,1.18
-DEN,Jonathon Cooper,LB,Ankle,No entrenó,Baja,15,Media,0.5
-DET,Blake Miller,T,Knee,No entrenó,Baja,15,Alta,1.11
-DET,Devin Cochran,T,Knee,No entrenó,Baja,15,Alta,0.92
-DET,Jahmyr Gibbs,RB,Ankle,Limitado,Sin designación,15,Alta,0.72
-DET,Thomas Harper,S,Ankle,Completo,Baja,15,Media,0.5
-DET,Isiah Pacheco,RB,Ankle,No entrenó,Baja,15,Media,0.4
-DET,Tyler Lacy,DE,Shoulder,No entrenó,Baja,15,Media,0.36
-DET,Ennis Rakestraw Jr.,CB,Shoulder,Limitado,Cuestionable,15,Media,0.31
-DET,Sione Vaki,RB,Concussion,No entrenó,Baja,15,Baja,0.26
-DET,DeAndre Carter,WR,Abdomen,Limitado,Cuestionable,15,Baja,0.05
-DET,Giovanni Manu,T,Achilles,Completo,Baja,15,Sin snaps,0.0
-GB,Brandon Cisse,CB,Ankle,No entrenó,Baja,15,Alta,0.87
-GB,Lukas Van Ness,LB,Toe,Limitado,Sin designación,15,Alta,0.7
-GB,Aaron Banks,G,Elbow,Limitado,Cuestionable,15,Alta,0.61
-GB,Micah Parsons,LB,Knee,Limitado,Sin designación,15,Media,0.58
-GB,Karl Brooks,DT,Knee,No entrenó,Baja,15,Media,0.57
-GB,Josh Jacobs,RB,Finger,Limitado,Sin designación,15,Media,0.51
-GB,Skyy Moore,WR,Rib,Limitado,Cuestionable,15,Baja,0.22
-GB,Kamal Hadden,CB,Hamstring,Limitado,Cuestionable,15,Baja,0.06
-GB,Collin Oliver,LB,Calf,Completo,Baja,15,Sin snaps,0.0
-GB,Warren Brinson,DT,Groin,Limitado,Baja,15,Sin snaps,0.0
-HOU,Aireontae Ersery,T,Groin,Completo,Cuestionable,15,Alta,1.13
-HOU,Trent Brown,T,Finger,Completo,Cuestionable,15,Alta,1.07
-HOU,Ed Ingram,G,Ankle,No entrenó,Baja,15,Alta,0.9
-HOU,Henry To'oTo'o,LB,Hand,No entrenó,Cuestionable,15,Alta,0.85
-HOU,Jake Hansen,LB,Back,Completo,Cuestionable,15,Media,0.56
-HOU,Christian Barmore,DT,Knee,Limitado,Cuestionable,15,Media,0.48
-HOU,Logan Hall,DE,Knee,Limitado,Cuestionable,15,Media,0.38
-HOU,Marlin Klein,TE,Concussion,No entrenó,Baja,15,Baja,0.21
-IND,Sauce Gardner,CB,Neck,No entrenó,Sin designación,15,Alta,0.92
-IND,Justin Walley,CB,Hip,No entrenó,Sin designación,15,Alta,0.82
-IND,Arden Key,DE,Ankle,No entrenó,Baja,15,Alta,0.65
-IND,Will Mallory,TE,Hamstring,No entrenó,Baja,15,Media,0.32
-IND,Andrew Ogletree,TE,Knee,No entrenó,Baja,15,Media,0.31
-IND,Johnathan Edwards,CB,Illness,No entrenó,Cuestionable,15,Baja,0.26
-JAX,Trevor Lawrence,QB,Concussion,No entrenó,Baja,15,Alta,1.56
-JAX,Antonio Johnson,S,Shoulder,Limitado,Sin designación,15,Alta,0.87
-JAX,Bhayshul Tuten,RB,Ankle,Limitado,Sin designación,15,Media,0.51
-JAX,Kaevon Merriweather,S,Foot,Limitado,Cuestionable,15,Media,0.38
-JAX,Jalen McLeod,LB,Concussion,No entrenó,Baja,15,Baja,0.07
-KC,Jaylon Moore,T,Ankle,Limitado,Cuestionable,15,Alta,0.89
-KC,L'Jarius Sneed,CB,Knee,Completo,Cuestionable,15,Alta,0.65
-KC,Bryson Eason,DT,Illness,No entrenó,Cuestionable,15,Baja,0.15
-KC,Jeffrey Bassa,LB,Ankle,Limitado,Cuestionable,15,Baja,0.06
-KC,Omarr Norman-Lott,DT,Knee,Limitado,Cuestionable,15,Sin snaps,0.0
-LA,Trent McDuffie,CB,Ankle,Limitado,Sin designación,15,Alta,1.07
-LA,Josh Wallace,CB,Hamstring,No entrenó,Baja,15,Alta,0.87
-LA,Myles Garrett,LB,Knee,Limitado,Cuestionable,15,Media,0.54
-LA,Omar Speights,LB,Knee,No entrenó,Baja,15,Media,0.36
-LAC,Travis Burke,T,Shoulder,Completo,Cuestionable,15,Alta,0.94
-LAC,Daiyan Henley,LB,Knee,No entrenó,Baja,15,Alta,0.78
-LAC,Derwin James,S,Hamstring,Limitado,Cuestionable,15,Alta,0.77
-LAC,Tre Harris,WR,Back,No entrenó,Cuestionable,15,Alta,0.74
-LAC,David Njoku,TE,Shoulder,Limitado,Sin designación,15,Media,0.4
-LAC,Kimani Vidal,RB,Knee,No entrenó,Baja,15,Baja,0.3
-LV,Brock Bowers,TE,Ankle,Limitado,Sin designación,15,Alta,0.72
-LV,Trey Zuhn III,C,Illness,No entrenó,Cuestionable,15,Media,0.5
-LV,Jack Bech,WR,Concussion,No entrenó,Cuestionable,15,Media,0.47
-LV,JJ Pegues,DT,Elbow,Completo,Cuestionable,15,Baja,0.2
-LV,Darrell Luter Jr.,CB,Hamstring,Completo,Cuestionable,15,Sin snaps,0.0
-MIA,Malik Willis,QB,Groin,Limitado,Cuestionable,15,Alta,1.6
-MIA,Dante Trader Jr.,S,Groin,No entrenó,Dudoso,15,Alta,0.76
-MIA,Ollie Gordon II,RB,Ankle,Limitado,Cuestionable,15,Media,0.58
-MIA,Zayne Anderson,S,Neck,Completo,Cuestionable,15,Media,0.36
-MIA,Trey Moore,LB,Ankle,Limitado,Cuestionable,15,Sin snaps,0.0
-MIN,T.J. Hockenson,TE,Chest,Limitado,Cuestionable,15,Alta,0.65
-NE,Drake Maye,QB,Fibula,No entrenó,Baja,15,Alta,1.41
-NE,Tommy DeVito,QB,Chest,Limitado,Cuestionable,15,Alta,1.18
-NE,DeMario Douglas,WR,Ankle,Limitado,Cuestionable,15,Media,0.59
-NE,Caleb Lomu,T,Knee,No entrenó,Baja,15,Media,0.33
-NE,TreVeyon Henderson,RB,Illness,Completo,Cuestionable,15,Media,0.31
-NO,Tyler Shough,QB,Shoulder,No entrenó,Baja,15,Alta,1.58
-NO,Kaden Elliss,LB,Hamstring,Limitado,Cuestionable,15,Alta,0.83
-NO,Martin Emerson,CB,Shin,No entrenó,Baja,15,Alta,0.63
-NO,Pete Werner,LB,Hamstring,No entrenó,Baja,15,Alta,0.62
-NO,Barion Brown,WR,Knee,No entrenó,Baja,15,Baja,0.1
-NO,Isaiah Stalbird,LB,Illness,Limitado,Cuestionable,15,Sin snaps,0.0
-NYG,Francis Mauigoa,T,Shoulder,No entrenó,Baja,15,Alta,1.0
-NYG,Bryan Hudson,C,Ankle,No entrenó,Sin designación,15,Alta,1.0
-NYG,Jermaine Eluemunor,T,Chest,Limitado,Sin designación,15,Alta,0.96
-NYG,Darnell Mooney,WR,Knee,No entrenó,Baja,15,Media,0.59
-NYG,Korie Black,CB,Groin,Completo,Cuestionable,15,Sin snaps,0.0
-NYJ,Marcelino McCrary-Ball,LB,Ankle,Completo,Cuestionable,15,Baja,0.06
-NYJ,Max Mitchell,T,Concussion,Completo,Cuestionable,15,Baja,0.03
-NYJ,Tyler Baron,DE,Knee,Limitado,Baja,15,Sin snaps,0.0
-NYJ,Anez Cooper,G,Shoulder,Completo,Baja,15,Sin snaps,0.0
-PHI,Riq Woolen,CB,Quadricep,No entrenó,Baja,15,Alta,1.04
-PHI,Drew Kendall,C,Knee,Limitado,Cuestionable,15,Alta,0.98
-PHI,Jalen Carter,DT,Neck,Limitado,Sin designación,15,Alta,0.78
-PHI,Jihaad Campbell,LB,Knee,Limitado,Sin designación,15,Alta,0.78
-PHI,Darius Cooper,WR,Knee,No entrenó,Baja,15,Alta,0.72
-PHI,Dallas Goedert,TE,Shoulder,Limitado,Baja,15,Alta,0.64
-PHI,Jonathan Jones,CB,Ankle,Limitado,Cuestionable,15,Media,0.33
-PHI,Mac McWilliams,CB,Ankle,Limitado,Cuestionable,15,Baja,0.25
-PHI,Kelee Ringo,CB,Hamstring,No entrenó,Baja,15,Baja,0.07
-PIT,Jack Sawyer,LB,Knee,Limitado,Baja,15,Media,0.3
-PIT,Sean Murphy-Bunting,CB,Quadricep,No entrenó,Baja,15,Sin snaps,0.0
-PIT,Donte Kent,CB,Knee,Completo,Baja,15,Sin snaps,0.0
-PIT,Chris Boswell,K,Back,Limitado,Cuestionable,15,Sin snaps,0.0
-SEA,Quenton Nelson,G,Knee,Limitado,Sin designación,15,Alta,0.98
-SEA,Ty Okada,S,Knee,No entrenó,Baja,15,Alta,0.9
-SEA,Zach Charbonnet,RB,Knee,Limitado,Cuestionable,15,Media,0.55
-SEA,DeMarcus Lawrence,LB,Shoulder,No entrenó,Baja,15,Media,0.54
-SEA,Jarran Reed,DT,Toe,Completo,Cuestionable,15,Media,0.54
-SEA,Nehemiah Pritchett,CB,Hamstring,No entrenó,Baja,15,Media,0.37
-SF,Dominick Puni,G,Knee,Limitado,Cuestionable,15,Alta,0.96
-SF,Deommodore Lenoir,CB,Knee,No entrenó,Baja,15,Alta,0.93
-SF,Dre Greenlaw,LB,Neck,Limitado,Cuestionable,15,Alta,0.7
-SF,Upton Stout,CB,Shoulder,Limitado,Sin designación,15,Alta,0.7
-SF,Mike Evans,WR,Achilles,Limitado,Cuestionable,15,Media,0.59
-SF,Deebo Samuel Sr.,WR,Shoulder,Limitado,Cuestionable,15,Media,0.59
-SF,Siran Neal,S,Knee,Limitado,Sin designación,15,Baja,0.15
-TB,Alex Anzalone,LB,Ankle,Completo,Cuestionable,15,Alta,0.89
-TB,Antoine Winfield Jr.,S,Ankle,No entrenó,Baja,15,Alta,0.84
-TB,Bucky Irving,RB,Ankle,No entrenó,Baja,15,Alta,0.63
-TB,Justin Skule,T,Calf,No entrenó,Baja,15,Baja,0.04
-TEN,JC Latham,T,Shoulder,Completo,Cuestionable,15,Alta,1.13
-TEN,Peter Skoronski,G,Hamstring,Completo,Cuestionable,15,Alta,0.98
-TEN,Jackson Slater,G,Foot,Completo,Cuestionable,15,Alta,0.98
-TEN,James Williams,LB,Groin,Completo,Cuestionable,15,Media,0.38
-TEN,Truman Jones,DE,Hamstring,No entrenó,Baja,15,Baja,0.1
-TEN,Tommy Townsend,P,Knee,Limitado,Cuestionable,15,Sin snaps,0.0
-WAS,Sam Cosmi,G,Ankle,Limitado,Cuestionable,15,Alta,0.97
-WAS,Antonio Williams,WR,Knee,Completo,Cuestionable,15,Alta,0.68
-WAS,Charles Omenihu,DE,Calf,No entrenó,Baja,15,Alta,0.67
-WAS,Dyami Brown,WR,Knee,No entrenó,Baja,15,Media,0.44
-WAS,Jordan Magee,LB,Ankle,Limitado,Sin designación,15,Baja,0.08
+ARI,Kedon Slovis,QB,Chest,No entrenó,Baja,16,Alta,0.92
+ARI,Andrew Wingard,S,Elbow,Limitado,Cuestionable,16,Alta,0.82
+ARI,Wydett Williams Jr.,S,Knee,Limitado,Cuestionable,16,Alta,0.61
+ARI,Cody Simon,LB,Shoulder,Limitado,Sin designación,16,Baja,0.16
+ARI,Karson Sharar,LB,Concussion,No entrenó,Baja,16,Baja,0.05
+ARI,Ke'Shawn Williams,WR,Knee,Limitado,Cuestionable,16,Sin snaps,0.0
+ATL,Drake London,WR,Concussion,Limitado,Baja,16,Alta,0.9
+ATL,C.J. Henderson,CB,Ankle,Limitado,Cuestionable,16,Alta,0.85
+ATL,Bijan Robinson,RB,Knee,No entrenó,Baja,16,Alta,0.7
+ATL,Kyle Pitts,TE,Foot,Limitado,Sin designación,16,Alta,0.62
+ATL,Billy Bowman Jr.,CB,Hamstring,No entrenó,Baja,16,Media,0.51
+ATL,DeMarcco Hellams,S,Foot,Limitado,Sin designación,16,Media,0.38
+BAL,Nate Wiggins,CB,Concussion,No entrenó,Dudoso,16,Alta,1.01
+BAL,Kyle Hamilton,S,Groin,Limitado,Cuestionable,16,Alta,0.9
+BAL,Marlon Humphrey,CB,Concussion,Limitado,Cuestionable,16,Alta,0.84
+BAL,Mike Green,LB,Foot,No entrenó,Baja,16,Media,0.51
+BAL,Keyon Martin,CB,Concussion,Limitado,Cuestionable,16,Media,0.35
+BAL,Keondre Jackson,S,Foot,Limitado,Cuestionable,16,Baja,0.22
+BAL,Bilhal Kone,CB,Quadricep,Completo,Cuestionable,16,Sin snaps,0.0
+BUF,Greg Rousseau,LB,Knee,Limitado,Cuestionable,16,Alta,0.62
+BUF,Landon Jackson,DE,Concussion,No entrenó,Baja,16,Media,0.36
+BUF,Greg Gaines,DT,Ankle,No entrenó,Baja,16,Media,0.3
+BUF,Keleki Latu,TE,Thumb,No entrenó,Baja,16,Baja,0.11
+BUF,Zane Durant,DE,Neck,Completo,Baja,16,Sin snaps,0.0
+CAR,Jaycee Horn,CB,Quadricep,No entrenó,Cuestionable,16,Alta,0.96
+CAR,Damien Lewis,G,Ankle,Limitado,Sin designación,16,Alta,0.94
+CAR,Jalen Coker,WR,Quadricep,No entrenó,Cuestionable,16,Alta,0.81
+CAR,Devin Lloyd,LB,Groin,Limitado,Sin designación,16,Alta,0.8
+CAR,Patrick Jones II,LB,Ankle,No entrenó,Baja,16,Alta,0.6
+CAR,Darren Waller,TE,Knee,No entrenó,Dudoso,16,Media,0.48
+CAR,Ikem Ekwonu,T,Knee,Limitado,Cuestionable,16,Sin snaps,0.0
+CHI,Jonah Jackson,G,Ankle,Limitado,Sin designación,16,Alta,0.96
+CHI,Dillon Thieneman,S,Concussion,Completo,Cuestionable,16,Alta,0.95
+CHI,Cam Lewis,S,Ankle,Limitado,Sin designación,16,Alta,0.85
+CHI,Colston Loveland,TE,Knee,Limitado,Sin designación,16,Alta,0.74
+CHI,Austin Booker,DE,Oblique,Limitado,Sin designación,16,Alta,0.64
+CHI,Kyler Gordon,CB,Hamstring,No entrenó,Baja,16,Media,0.52
+CHI,Clark Phillips III,CB,Knee,No entrenó,Baja,16,Media,0.42
+CHI,Elijah Hicks,S,Toe,No entrenó,Baja,16,Baja,0.21
+CHI,Buddy Johnson,LB,Hamstring,No entrenó,Baja,16,Sin snaps,0.0
+CHI,Coby Bryant,S,Knee,Limitado,Cuestionable,16,Sin snaps,0.0
+CHI,Zavier Scott,RB,Thumb,Completo,Cuestionable,16,Sin snaps,0.0
+CIN,Joe Burrow,QB,Ribs,Limitado,Sin designación,16,Alta,1.57
+CIN,Boye Mafe,DE,Heel,Limitado,Sin designación,16,Alta,0.88
+CIN,Chase Brown,RB,Ankle,Completo,Baja,16,Alta,0.62
+CIN,Jonathan Allen,DT,Not injury related - resting player,No entrenó,Cuestionable,16,Alta,0.61
+CIN,Colbie Young,WR,Ribs,Limitado,Cuestionable,16,Media,0.32
+CIN,Cedric Johnson,DE,Shoulder,No entrenó,Baja,16,Baja,0.26
+CIN,Swayze Bozeman,LB,Neck,No entrenó,Baja,16,Baja,0.22
+CIN,Kyle Dugger,S,Ankle,No entrenó,Baja,16,Baja,0.2
+CIN,Oren Burks,LB,Groin,Completo,Cuestionable,16,Baja,0.1
+CLE,Tytus Howard,T,Knee,Limitado,Cuestionable,16,Alta,1.08
+CLE,Tyson Campbell,CB,Knee,No entrenó,Baja,16,Alta,1.01
+CLE,Quincy Williams,LB,Concussion,Limitado,Cuestionable,16,Alta,0.84
+CLE,Mike Hall Jr.,DT,Concussion,No entrenó,Baja,16,Media,0.4
+DAL,Otito Ogbonnia,DE,Ankle,Limitado,Cuestionable,16,Media,0.44
+DAL,Tyler Goodson,RB,Knee,Completo,Cuestionable,16,Baja,0.17
+DAL,Camden Brown,WR,Collarbone,No entrenó,Baja,16,Baja,0.15
+DEN,Mike McGlinchey,T,Ankle,Completo,Cuestionable,16,Alta,1.13
+DEN,Alex Singleton,LB,Ankle,No entrenó,Baja,16,Alta,0.84
+DEN,Malcolm Roach,DT,Illness,No entrenó,Cuestionable,16,Media,0.56
+DEN,Jonathon Cooper,LB,Ankle,No entrenó,Baja,16,Media,0.5
+DET,Blake Miller,T,Knee,No entrenó,Baja,16,Alta,1.11
+DET,Devin Cochran,T,Knee,Limitado,Cuestionable,16,Alta,0.92
+DET,Amon-Ra St. Brown,WR,Ribs,Limitado,Cuestionable,16,Alta,0.83
+DET,Thomas Harper,S,Ankle,Completo,Baja,16,Media,0.5
+DET,Isiah Pacheco,RB,Ankle,Limitado,Cuestionable,16,Media,0.4
+DET,Tyler Lacy,DE,Shoulder,Limitado,Cuestionable,16,Media,0.36
+DET,Trevor Nowaske,LB,Illness,,Cuestionable,16,Media,0.35
+DET,Giovanni Manu,T,Achilles,Completo,Baja,16,Sin snaps,0.0
+GB,Brandon Cisse,CB,Ankle,No entrenó,Baja,16,Alta,0.87
+GB,Christian Watson,WR,Quadricep,Limitado,Sin designación,16,Alta,0.82
+GB,Lukas Van Ness,LB,Toe,Limitado,Sin designación,16,Alta,0.7
+GB,Josh Jacobs,RB,Finger,Limitado,Sin designación,16,Media,0.54
+GB,Warren Brinson,DT,Groin,Limitado,Cuestionable,16,Media,0.53
+GB,Kamal Hadden,CB,Hamstring,No entrenó,Baja,16,Baja,0.06
+GB,Collin Oliver,LB,Calf,Completo,Baja,16,Sin snaps,0.0
+HOU,Ed Ingram,G,Ankle,No entrenó,Baja,16,Alta,0.9
+HOU,Henry To'oTo'o,LB,Hand,No entrenó,Baja,16,Alta,0.85
+HOU,Tommy Togiai,DT,Hip,No entrenó,Baja,16,Alta,0.66
+HOU,Tank Dell,WR,Abdomen,Limitado,Cuestionable,16,Media,0.44
+HOU,Marlin Klein,TE,Concussion,No entrenó,Baja,16,Baja,0.21
+IND,Justin Walley,CB,Concussion,No entrenó,Baja,16,Alta,0.82
+JAX,Travis Hunter,CB,Thumb,Limitado,Cuestionable,16,Alta,0.92
+JAX,Antonio Johnson,S,Shoulder,Limitado,Sin designación,16,Alta,0.87
+JAX,Daniel Faalele,G,Ankle,Limitado,Cuestionable,16,Media,0.6
+JAX,LeQuint Allen Jr.,RB,Shoulder,No entrenó,Baja,16,Baja,0.14
+JAX,Zach Durfee,DE,Oblique,Completo,Baja,16,Sin snaps,0.0
+KC,Creed Humphrey,C,Knee,Limitado,Cuestionable,16,Alta,0.98
+KC,L'Jarius Sneed,CB,Knee,Limitado,Sin designación,16,Alta,0.65
+KC,Felix Anudike-Uzomah,DE,Elbow,No entrenó,Baja,16,Media,0.58
+KC,Omarr Norman-Lott,DT,Knee,No entrenó,Baja,16,Sin snaps,0.0
+LA,Davante Adams,WR,Hamstring,No entrenó,Baja,16,Alta,0.78
+LA,Myles Garrett,LB,Knee,Limitado,Cuestionable,16,Media,0.52
+LA,Omar Speights,LB,Knee,No entrenó,Baja,16,Media,0.36
+LAC,Daiyan Henley,LB,Knee,No entrenó,Baja,16,Alta,0.78
+LAC,Tre Harris,WR,Back,No entrenó,Baja,16,Alta,0.74
+LAC,David Njoku,TE,Foot,Completo,Cuestionable,16,Media,0.4
+LAC,R.J. Mickens,S,Shin,Completo,Cuestionable,16,Media,0.38
+LAC,Kimani Vidal,RB,Knee,Limitado,Cuestionable,16,Baja,0.3
+LAC,Isaiah World,T,Knee,Limitado,Baja,16,Sin snaps,0.0
+LV,Maxx Crosby,DE,Shoulder,No entrenó,Cuestionable,16,Alta,1.02
+LV,Jeremy Chinn,S,Back,No entrenó,Baja,16,Alta,0.92
+LV,Michael Mayer,TE,Knee,No entrenó,Baja,16,Alta,0.75
+LV,Folorunso Fatukasi,DT,Knee,Limitado,Sin designación,16,Media,0.46
+MIA,Jonah Savaiinaea,G,Ankle,No entrenó,Baja,16,Alta,0.91
+MIA,Julius Brents,CB,Knee,Limitado,Cuestionable,16,Alta,0.82
+MIA,Zayne Anderson,S,Neck,No entrenó,Baja,16,Media,0.36
+MIA,Jalen Reagor,WR,Groin,No entrenó,Baja,16,Baja,0.23
+MIA,Trey Moore,LB,Ankle,Completo,Cuestionable,16,Sin snaps,0.0
+MIN,James Pierre,CB,Concussion,Completo,Cuestionable,16,Alta,0.65
+MIN,Josh Oliver,TE,Biceps,Limitado,Baja,16,Media,0.53
+MIN,Kyle Van Noy,LB,Hamstring,No entrenó,Baja,16,Media,0.36
+NE,Drake Maye,QB,Fibula,No entrenó,Baja,16,Alta,1.41
+NE,Tommy DeVito,QB,Chest,Limitado,Cuestionable,16,Alta,1.18
+NE,Rhamondre Stevenson,RB,Knee,Limitado,Cuestionable,16,Alta,0.64
+NE,TreVeyon Henderson,RB,Illness,No entrenó,Baja,16,Media,0.31
+NE,Reggie Gilliam,FB,Wrist,No entrenó,Baja,16,Baja,0.14
+NO,Tyler Shough,QB,Shoulder,No entrenó,Baja,16,Alta,1.58
+NO,Martin Emerson,CB,Shin,No entrenó,Baja,16,Alta,0.63
+NO,Anfernee Jennings,LB,Hamstring,No entrenó,Baja,16,Media,0.35
+NO,Christian Braswell,CB,Achilles,Limitado,Sin designación,16,Baja,0.14
+NO,Barion Brown,WR,Knee,No entrenó,Baja,16,Baja,0.1
+NYG,Deonte Banks,CB,Concussion,No entrenó,Baja,16,Alta,1.02
+NYG,Jon Runyan,G,Knee,No entrenó,Baja,16,Alta,0.99
+NYG,Paulson Adebo,CB,Shoulder,No entrenó,Baja,16,Alta,0.95
+NYG,Kayvon Thibodeaux,LB,Jaw,Limitado,Sin designación,16,Alta,0.68
+NYG,Darnell Mooney,WR,Knee,No entrenó,Baja,16,Media,0.59
+NYG,Chris Manhertz,TE,Knee,Limitado,Sin designación,16,Media,0.31
+NYJ,David Bailey,DE,Hamstring,Limitado,Cuestionable,16,Alta,0.89
+NYJ,Dylan Parham,G,Knee,Limitado,Cuestionable,16,Alta,0.78
+NYJ,Jeremy Ruckert,TE,Elbow,Completo,Cuestionable,16,Media,0.32
+NYJ,Tyler Baron,DE,Knee,Completo,Baja,16,Sin snaps,0.0
+NYJ,Anez Cooper,G,Shoulder,Completo,Baja,16,Sin snaps,0.0
+PHI,Joe Milton III,QB,Ankle,No entrenó,Baja,16,Alta,1.5
+PHI,Riq Woolen,CB,Quadricep,Limitado,Baja,16,Alta,1.04
+PHI,Landon Dickerson,G,Ankle,Limitado,Sin designación,16,Alta,0.98
+PHI,Drew Kendall,C,Knee,Limitado,Sin designación,16,Alta,0.98
+PHI,Jalen Carter,DT,Neck,No entrenó,Cuestionable,16,Alta,0.78
+PHI,Darius Cooper,WR,Knee,No entrenó,Baja,16,Alta,0.72
+PHI,Nolan Smith,LB,Elbow,Limitado,Sin designación,16,Media,0.54
+PHI,Will Shipley,RB,Abdomen,No entrenó,Baja,16,Media,0.39
+PHI,Saquon Barkley,RB,Neck,No entrenó,Baja,16,Media,0.38
+PHI,Byron Young,DT,Pectoral,No entrenó,Baja,16,Media,0.34
+PHI,Jonathan Jones,CB,Ankle,Limitado,Cuestionable,16,Media,0.33
+PHI,Eli Stowers,TE,Ankle,Limitado,Sin designación,16,Media,0.32
+PHI,Kelee Ringo,CB,Hamstring,Limitado,Cuestionable,16,Baja,0.07
+PIT,Mason McCormick,G,Ankle,No entrenó,Baja,16,Alta,0.93
+PIT,Mason Rudolph,QB,Hamstring,No entrenó,Baja,16,Alta,0.86
+PIT,Pat Freiermuth,TE,Knee,No entrenó,Baja,16,Alta,0.63
+PIT,Nick Herbig,LB,Ribs,Completo,Cuestionable,16,Media,0.5
+PIT,Sean Murphy-Bunting,CB,Quadricep,No entrenó,Baja,16,Sin snaps,0.0
+PIT,Donte Kent,CB,Knee,Completo,Baja,16,Sin snaps,0.0
+PIT,Chris Boswell,K,Back,Completo,Cuestionable,16,Sin snaps,0.0
+SEA,Josh Jobe,CB,Knee,No entrenó,Baja,16,Alta,1.05
+SEA,Zach Charbonnet,RB,Concussion,No entrenó,Baja,16,Media,0.55
+SEA,Irvin Charles,WR,Ribs,Limitado,Cuestionable,16,Baja,0.05
+SEA,Julian Neal,CB,Hamstring,Completo,Baja,16,Baja,0.04
+SF,Dominick Puni,G,Knee,No entrenó,Baja,16,Alta,0.96
+SF,Deommodore Lenoir,CB,Knee,No entrenó,Baja,16,Alta,0.93
+SF,Dre Greenlaw,LB,Neck,Limitado,Cuestionable,16,Alta,0.7
+SF,Upton Stout,CB,Shoulder,Limitado,Sin designación,16,Alta,0.7
+SF,Mike Evans,WR,Achilles,No entrenó,Baja,16,Media,0.59
+SF,Deebo Samuel Sr.,WR,Shoulder,No entrenó,Baja,16,Media,0.59
+SF,Mac Jones,QB,Ankle,Limitado,Sin designación,16,Media,0.45
+SF,Siran Neal,S,Knee,Limitado,Sin designación,16,Baja,0.15
+SF,Isaac Guerendo,RB,Pectoral,Limitado,Cuestionable,16,Sin snaps,0.0
+TB,Alex Anzalone,LB,Ankle,Completo,Cuestionable,16,Alta,0.89
+TB,Antoine Winfield Jr.,S,Ankle,No entrenó,Baja,16,Alta,0.84
+TB,Bucky Irving,RB,Ankle,No entrenó,Baja,16,Alta,0.63
+TB,Justin Skule,T,Calf,Completo,Cuestionable,16,Baja,0.04
+TEN,Carnell Tate,WR,Ankle,No entrenó,Baja,16,Alta,0.82
+TEN,John Franklin-Myers,DE,Concussion,No entrenó,Baja,16,Media,0.5
+TEN,James Williams,LB,Hamstring,Completo,Cuestionable,16,Media,0.38
+TEN,Truman Jones,DE,Hamstring,No entrenó,Baja,16,Baja,0.1
+TEN,Tommy Townsend,P,Achilles,Limitado,Cuestionable,16,Sin snaps,0.0
+WAS,Frankie Luvu,LB,Ankle,Limitado,Cuestionable,16,Alta,0.85
+WAS,Charles Omenihu,DE,Calf,No entrenó,Baja,16,Alta,0.67
+WAS,Treylon Burks,WR,Quadricep,No entrenó,Baja,16,Alta,0.66
+WAS,Stefon Diggs,WR,Knee,Limitado,Sin designación,16,Alta,0.65
+WAS,Quan Martin,S,Groin,No entrenó,Baja,16,Media,0.55

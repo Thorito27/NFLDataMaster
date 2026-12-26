@@ -1,13 +1,12 @@
 {
- "actualizado": "2026-12-22T21:44:08Z",
+ "actualizado": "2026-12-26T21:22:10Z",
  "jornada": 16,
  "semana_datos": 15,
  "temporada": 2026,
  "pendientes": [
-  "JAX Lawrence (conmoción): el modelo cuenta con él; si no juega ante DAL, titular Quinn Ewers",
-  "ARI: Beck o Slovis (lesionado ante NYJ) ante NO",
-  "NO: Shough figura como QB1 en el depth chart pero lleva tres partidos fuera; el modelo usa a Rattler",
-  "Informe de lesiones de la semana 16 aún no publicado"
+  "NE: Tommy DeVito (pecho) es cuestionable ante NYJ; se espera que juegue y el modelo cuenta con él",
+  "DET: Amon-Ra St. Brown (costilla) es cuestionable ante NYG",
+  "CHI: resonancia de Kyle Monangai (rodilla), sin resultado publicado"
  ],
  "predicciones_congeladas": {
   "10": "data/predicciones/predicciones_semana10.csv",
@@ -15,13 +14,15 @@
   "16": "data/predicciones/predicciones_semana16.csv"
  },
  "clasificados": {
-  "fuente": "NFL.com, 22/12/2026",
-  "url": "https://www.nfl.com/standings/playoff-picture",
+  "fuente": "NFL.com (vía CBS Sports, NBC Sports), 26/12/2026",
+  "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
   "equipos": {
    "BUF": "división",
    "JAX": "división",
    "SF": "división",
-   "CAR": "división"
+   "CAR": "división",
+   "CHI": "playoffs",
+   "DET": "playoffs"
   }
  }
 }

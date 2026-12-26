@@ -90,7 +90,7 @@
   // ---------- Liga ----------
   function renderLiga() {
     const R = [...D.ranking].sort((a, b) => a.rk - b.rk);
-    $("#liga-title").textContent = `Power Ranking · jornada ${META.jornada || ""} (datos hasta la semana ${META.semana_datos || ""})`;
+    $("#liga-title").textContent = `Power Ranking · jornada ${META.jornada || ""} (nota con datos hasta la semana ${META.semana_datos || ""})`;
     const mx = Math.max(...R.map((r) => r.mov)), mn = Math.min(...R.map((r) => r.mov)), quien = (m) => R.filter((r) => r.mov === m).map((r) => esc(r.team)).join(", ");
     $("#liga-res").innerHTML = `<b>${esc(teamName(R[0].team))}</b> lidera con un PR de ${sgn(R[0].pr, 2)}.${mx > 0 ? ` Mayor subida: <b>${quien(mx)}</b> (▲${mx}).` : ""}${mn < 0 ? ` Mayor bajada: <b>${quien(mn)}</b> (▼${-mn}).` : ""}`;
     const pend = META.pendientes || [];
@@ -537,10 +537,10 @@
     });
     $("#games").innerHTML = J.map((g) => {
       const diff = Math.abs(g.diferencia) < 0.05 ? "0.0" : `${num(Math.abs(g.diferencia))} hacia ${g.diferencia > 0 ? esc(g.local) : esc(g.visitante)}`;
-      return `<div class="game"><div class="head"><div>${teamTag(g.visitante)} <span class="muted">@</span> ${teamTag(g.local)}</div><div class="when">${esc(g.hora_madrid)}</div></div>
+      return `<div class="game"><div class="head"><div>${teamTag(g.visitante)} <span class="muted">@</span> ${teamTag(g.local)}</div><div class="when">${has(g.pts_local) ? `<b>Final ${g.pts_visitante}–${g.pts_local}</b>` : esc(g.hora_madrid)}</div></div>
         <div class="muted small" style="margin-bottom:6px">${esc(g.sede || "")}</div>
         <div class="row"><span class="muted">Mercado</span><span>${fmtLine(g.local, g.visitante, g.linea_local)} · total ${num(g.total)}</span></div>
-        <div class="row"><span class="muted">Modelo</span><span><b>${fmtLine(g.local, g.visitante, g.modelo_local)}</b></span></div>
+        <div class="row"><span class="muted">Modelo${has(g.pts_local) ? " (antes del partido)" : ""}</span><span><b>${fmtLine(g.local, g.visitante, g.modelo_local)}</b></span></div>
         ${has(g.datos_local) ? `<div class="row"><span class="muted">Solo datos</span><span>${fmtLine(g.local, g.visitante, g.datos_local)}</span></div>` : ""}
         <div class="row"><span class="muted">Diferencia</span><span>${diff}</span></div>
         <div class="row"><span class="muted">Puntos implícitos</span><span>${esc(g.visitante)} ${num(g.implied_visitante)} · ${esc(g.local)} ${num(g.implied_local)}</span></div>
@@ -679,7 +679,7 @@
     teamOptions($("#team-select"), t);
     $("#team-select").onchange = () => { location.hash = `#equipo/${$("#team-select").value}`; };
     const C = D.clasificacion.find((x) => x.team === t) || {};
-    const nx = D.jornada.find((x) => x.visitante === t || x.local === t);
+    const nx = D.jornada.find((x) => (x.visitante === t || x.local === t) && !has(x.pts_local));
     $("#team-head").innerHTML = `<div class="teamhead"><div class="big" style="background:${esc(teamColor(t))}"></div>
       <div><h2>${esc(teamName(t))}</h2><div class="muted">${esc(C.division || "")} · <span class="tier tier-${esc(R.tier)}">${esc(R.tier)}</span></div></div></div>
       <div class="kpis" style="margin-top:12px">

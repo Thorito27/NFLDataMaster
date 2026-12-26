@@ -1,103 +1,140 @@
 id,fecha,tipo,team,titular,detalle,importancia,fuente,url,estado
-n900,2026-12-23,Rectificación,,El ranking pasa a medir solo la calidad actual,"El PR ya no incluye mercado ni previo de pretemporada: suma juego (success rate), resultados (victorias y márgenes) y plantilla (QB y bajas), ajustados por rival y con más peso en lo reciente. Suben sobre todo CLE, NYJ y JAX; bajan LA, TB y DAL. Las predicciones de partidos y playoffs usan una nota aparte y no cambian; las congeladas de la jornada 16 tampoco.",Alta,NFL Data Master (cambio de método),,Confirmado
-n001,2026-12-22,Plantilla,CHI,Isaac Yiadom (DB) llega a CHI,Llega desde WAS. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
-n002,2026-12-22,Rectificación,,Corregido el QB titular de 17 partidos en el modelo,"La fuente de partidos de nflverse indicaba a veces el QB previsto y no el que jugó (por ejemplo SEA en las semanas 3-6 o MIA y JAX en la 15). Desde hoy el modelo toma el titular real del play-by-play. Las semanas reconstruidas cambian unas décimas; las congeladas (10, 15 y 16) no se tocan.",Media,nflverse (play-by-play),,Confirmado
-n003,2026-12-22,Rectificación,,Corregida la columna «Mov.» del ranking,"Comparaba con un ranking anterior recalculado y no con el publicado. Frente al publicado en la jornada 15: CAR sube 4 (la mayor subida), NE sube 3 (decía 5), KC no se mueve (decía +2) y HOU baja 4 (decía 3). Los puestos y el power rating no cambian.",Media,Revisión propia,,Confirmado
-n004,2026-12-22,Rectificación,KC,KC y NE: ausencias mal contadas en la semana 15,"Los snap counts del NE@KC no estaban publicados al generar el ranking y el modelo dio por ausentes a jugadores que sí jugaron, como Travis Kelce y Chris Jones. Con el dato correcto KC baja 0,12 puntos y NE 0,08; ningún equipo cambia de puesto. Las predicciones congeladas de la semana 16 no se tocan: la diferencia es de 0,1 puntos en SF@KC y NE@NYJ.",Media,nflverse (snap counts),,Confirmado
-n005,2026-12-22,Rectificación,,Corregida la columna «Mov.» del ranking,"Comparaba con un ranking anterior recalculado y no con el publicado. Frente al publicado en la jornada 15: CAR sube 4 (la mayor subida), NE sube 3 (decía 5), KC no se mueve (decía +2) y HOU baja 4 (decía 3). Los puestos y el power rating no cambian.",Media,Revisión propia,,Confirmado
-n006,2026-12-22,Rectificación,,Corregido el QB titular de 17 partidos en el modelo,"La fuente de partidos de nflverse indicaba a veces el QB previsto y no el que jugó (por ejemplo SEA en las semanas 3-6 o MIA y JAX en la 15). Desde hoy el modelo toma el titular real del play-by-play. Las semanas reconstruidas cambian unas décimas; las congeladas (10, 15 y 16) no se tocan.",Media,nflverse (play-by-play),,Confirmado
-n007,2026-12-20,QB,ARI,Slovis se lesiona ante NYJ; entra Carson Beck,Beck sustituyó a Slovis en el tercer cuarto y figura como QB1 en el depth chart del 22/12. El titular ante NO está pendiente de confirmar.,Media,Arizona Sports,https://arizonasports.com/nfl/arizona-cardinals/carson-beck-steps-in-for-an-injured-kedon-slovis-vs-jets,Pendiente
-n008,2026-12-19,QB,JAX,JAX confía en recuperar a Lawrence para DAL,Se perdió la semana 15 por conmoción y jugó Quinn Ewers. El equipo es 'optimista' con su vuelta el domingo 27; el modelo ya cuenta con él.,Alta,Jeremy Fowler (ESPN) vía The Fantasy Footballers,https://www.thefantasyfootballers.com/news/654040/trevor-lawrence-hopeful-to-return-for-week-16/,Pendiente
-n009,2026-12-19,QB,MIA,Malik Willis vuelve del IR y recupera la titularidad,Activado el sábado 19/12; fue titular ante GB. McCord vuelve a ser el QB2.,Media,Jeremy Fowler (ESPN) vía The Fantasy Footballers,https://www.thefantasyfootballers.com/news/654045/kyle-mccord-returning-to-backup-duties-for-week-15/,Confirmado
-n010,2026-12-17,Plantilla,ATL,Daniel Jones (QB) llega a ATL,Llega desde IND. Ya figura en el roster oficial.,Alta,Roster oficial (nflverse),,Dato oficial
-n011,2026-12-17,Plantilla,HOU,Christian Barmore (DL) llega a HOU,Llega desde NE. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
-n012,2026-12-17,Rectificación,DEN,Rectificación: Daiyan Henley nunca llegó a DEN,El traspaso LAC→DEN del 10/11 no se cerró: DEN se echó atrás tras el reconocimiento médico (rodilla) el 11/11 y Henley sigue en LAC. El dashboard lo mostró por error como alta de DEN desde noviembre; ya está corregido en el modelo y en Movimientos.,Media,Jeff Legwold (ESPN),https://abc30.com/post/broncos-say-trade-chargers-lb-henley-will-not-finalized/20035095/,Confirmado
-n013,2026-12-16,Lesión,LAC,Daiyan Henley (LB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
-n014,2026-12-16,Lesión,SF,Deommodore Lenoir (CB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
-n015,2026-12-16,Práctica,BAL,Nate Wiggins (CB) no entrenó (mié),Lesión: Concussion. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n016,2026-12-16,Práctica,CAR,Damien Lewis (G) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n017,2026-12-16,Práctica,CAR,Devin Lloyd (LB) no entrenó (mié),Lesión: Groin. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n018,2026-12-16,Práctica,CAR,Patrick Jones II (LB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n019,2026-12-16,Práctica,CHI,Cam Lewis (S) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n020,2026-12-16,Práctica,CHI,Colston Loveland (TE) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n021,2026-12-16,Práctica,CHI,Austin Booker (DE) no entrenó (mié),Lesión: Oblique. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n022,2026-12-16,Práctica,CLE,Tytus Howard (T) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n023,2026-12-16,Práctica,CLE,Elgton Jenkins (C) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n024,2026-12-16,Práctica,CLE,Denzel Boston (WR) no entrenó (mié),Lesión: Concussion. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n025,2026-12-16,Práctica,CLE,Jared Verse (DE) no entrenó (mié),Lesión: Illness. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n026,2026-12-16,Práctica,CLE,Maliek Collins (DT) no entrenó (mié),Lesión: Elbow. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n027,2026-12-16,Práctica,DET,Blake Miller (T) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n028,2026-12-16,Práctica,DET,Devin Cochran (T) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n029,2026-12-16,Práctica,GB,Brandon Cisse (CB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n030,2026-12-16,Práctica,GB,Lukas Van Ness (LB) no entrenó (mié),Lesión: Toe. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n031,2026-12-16,Práctica,HOU,Trent Brown (T) no entrenó (mié),Lesión: Finger. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n032,2026-12-16,Práctica,HOU,Ed Ingram (G) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n033,2026-12-16,Práctica,IND,Sauce Gardner (CB) no entrenó (mié),Lesión: Neck. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n034,2026-12-16,Práctica,IND,Arden Key (DE) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n035,2026-12-16,Práctica,LA,Trent McDuffie (CB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n036,2026-12-16,Práctica,LA,Josh Wallace (CB) no entrenó (mié),Lesión: Hamstring. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n037,2026-12-16,Práctica,LAC,Tre Harris (WR) no entrenó (mié),Lesión: Back. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
-n038,2026-12-16,Práctica,LV,Spencer Burford (G) no entrenó (mié),Lesión: Concussion. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n039,2026-12-16,Práctica,MIA,Dante Trader Jr. (S) no entrenó (mié),Lesión: Groin. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n040,2026-12-16,Práctica,MIN,T.J. Hockenson (TE) no entrenó (mié),Lesión: Chest. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n041,2026-12-16,Práctica,NO,Pete Werner (LB) no entrenó (mié),Lesión: Hamstring. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n042,2026-12-16,Práctica,NYG,Bryan Hudson (C) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n043,2026-12-16,Práctica,NYG,Francis Mauigoa (T) no entrenó (mié),Lesión: Shoulder. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n044,2026-12-16,Práctica,PHI,Riq Woolen (CB) no entrenó (mié),Lesión: Quadricep. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n045,2026-12-16,Práctica,PHI,Drew Kendall (C) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n046,2026-12-16,Práctica,PHI,Darius Cooper (WR) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n047,2026-12-16,Práctica,SEA,Quenton Nelson (G) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n048,2026-12-16,Práctica,SEA,Ty Okada (S) no entrenó (mié),Lesión: Knee. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n049,2026-12-16,Práctica,TB,Alex Anzalone (LB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n050,2026-12-16,Práctica,TB,Antoine Winfield Jr. (S) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n051,2026-12-16,Práctica,TB,Bucky Irving (RB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n052,2026-12-16,Práctica,TEN,JC Latham (T) no entrenó (mié),Lesión: Shoulder. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n053,2026-12-16,Práctica,TEN,Tony Pollard (RB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n054,2026-12-16,Práctica,WAS,Amik Robertson (CB) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n055,2026-12-16,Práctica,WAS,Sam Cosmi (G) no entrenó (mié),Lesión: Ankle. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n056,2026-12-16,Práctica,WAS,Charles Omenihu (DE) no entrenó (mié),Lesión: Calf. Estado: Sin designación.,Alta,Informe oficial (nflverse),,Dato oficial
-n057,2026-12-16,Práctica,ARI,Jon Gaines II (G) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n058,2026-12-16,Práctica,ARI,Max Melton (CB) entrenó limitado (mié),Lesión: Foot. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n059,2026-12-16,Práctica,ATL,C.J. Henderson (CB) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n060,2026-12-16,Práctica,ATL,Kyle Pitts (TE) entrenó limitado (mié),Lesión: Foot. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n061,2026-12-16,Práctica,BAL,Zay Flowers (WR) entrenó limitado (mié),Lesión: Foot. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n062,2026-12-16,Práctica,BUF,Greg Rousseau (LB) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n063,2026-12-16,Práctica,CAR,Jaycee Horn (CB) entrenó limitado (mié),Lesión: Quadricep. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n064,2026-12-16,Práctica,CAR,Derrick Brown (DT) entrenó limitado (mié),Lesión: Calf. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n065,2026-12-16,Práctica,CLE,Harold Fannin Jr. (TE) entrenó limitado (mié),Lesión: Groin. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n066,2026-12-16,Práctica,CLE,Isaiah McGuire (DE) entrenó limitado (mié),Lesión: Finger. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n067,2026-12-16,Práctica,DET,Jahmyr Gibbs (RB) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n068,2026-12-16,Práctica,GB,Aaron Banks (G) entrenó limitado (mié),Lesión: Elbow. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n069,2026-12-16,Práctica,HOU,Aireontae Ersery (T) entrenó limitado (mié),Lesión: Groin. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n070,2026-12-16,Práctica,HOU,Reed Blankenship (S) entrenó limitado (mié),Lesión: Elbow. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n071,2026-12-16,Práctica,HOU,Xavier Hutchinson (WR) entrenó limitado (mié),Lesión: Hip. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n072,2026-12-16,Práctica,JAX,Antonio Johnson (S) entrenó limitado (mié),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n073,2026-12-16,Práctica,JAX,Parker Washington (WR) entrenó limitado (mié),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n074,2026-12-16,Práctica,LA,Kyren Williams (RB) entrenó limitado (mié),Lesión: Toe. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n075,2026-12-16,Práctica,LAC,Derwin James (S) entrenó limitado (mié),Lesión: Hamstring. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
-n076,2026-12-16,Práctica,LV,Brock Bowers (TE) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n077,2026-12-16,Práctica,LV,Jalen Nailor (WR) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n078,2026-12-16,Práctica,MIA,Malik Willis (QB) entrenó limitado (mié),Lesión: Groin. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n079,2026-12-16,Práctica,MIA,Caleb Douglas (WR) entrenó limitado (mié),Lesión: Quadricep. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n080,2026-12-16,Práctica,MIA,Chop Robinson (LB) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n081,2026-12-16,Práctica,MIA,Joshua Uche (LB) entrenó limitado (mié),Lesión: Hand. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n082,2026-12-16,Práctica,MIA,Greg Dulcich (TE) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n083,2026-12-16,Práctica,NO,Kelvin Banks Jr. (T) entrenó limitado (mié),Lesión: Toe. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n084,2026-12-16,Práctica,NO,Kaden Elliss (LB) entrenó limitado (mié),Lesión: Hamstring. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n085,2026-12-16,Práctica,NO,Quincy Riley (CB) entrenó limitado (mié),Lesión: Back. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n086,2026-12-16,Práctica,NO,Martin Emerson (CB) entrenó limitado (mié),Lesión: Shin. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n087,2026-12-16,Práctica,NYG,Jevon Holland (S) entrenó limitado (mié),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n088,2026-12-16,Práctica,NYJ,Adonai Mitchell (WR) entrenó limitado (mié),Lesión: Hip. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n089,2026-12-16,Práctica,PHI,Jalen Carter (DT) entrenó limitado (mié),Lesión: Neck. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n090,2026-12-16,Práctica,PHI,Jihaad Campbell (LB) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n091,2026-12-16,Práctica,PHI,Dallas Goedert (TE) entrenó limitado (mié),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n092,2026-12-16,Práctica,PIT,Zach Frazier (C) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n093,2026-12-16,Práctica,SF,Dominick Puni (G) entrenó limitado (mié),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
-n094,2026-12-16,Práctica,SF,Dre Greenlaw (LB) entrenó limitado (mié),Lesión: Neck. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
-n095,2026-12-16,Práctica,SF,Upton Stout (CB) entrenó limitado (mié),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n096,2026-12-16,Práctica,SF,Deebo Samuel Sr. (WR) entrenó limitado (mié),Lesión: Shoulder. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
-n097,2026-12-16,Práctica,TB,Tykee Smith (S) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n098,2026-12-16,Práctica,TEN,Dan Moore Jr. (T) entrenó limitado (mié),Lesión: Biceps. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n099,2026-12-16,Práctica,TEN,Peter Skoronski (G) entrenó limitado (mié),Lesión: Hamstring. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n100,2026-12-16,Práctica,WAS,Lucas Patrick (C) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
-n101,2026-12-16,Práctica,WAS,Antonio Williams (WR) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n001,2026-12-26,Lesión,CIN,"Chase Brown, inactivo ante IND",Baja de última hora por el tobillo; Samaje Perine es el RB principal.,Alta,ESPN,https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1,Confirmado
+n002,2026-12-26,Lesión,DET,"Amon-Ra St. Brown, cuestionable para el lunes","Tiene una costilla rota y quiere jugar. DET descarta a Blake Miller, Thomas Harper y Giovanni Manu.",Alta,Yahoo Sports,https://sports.yahoo.com/nfl/articles/lions-giants-week-16-injury-205154111.html,Pendiente
+n003,2026-12-26,Plantilla,CHI,C.J. Gardner-Johnson (DB) llega a CHI,Llega desde BUF. Ya figura en el roster oficial.,Alta,Roster oficial (nflverse),,Dato oficial
+n004,2026-12-26,Rectificación,,"QB equivocado en PIT, ATL y PHI desde el martes","El ranking publicado el martes contaba con Rudolph, Dalton y Milton. Los titulares son Howard, Daniel Jones y McKee. Las predicciones congeladas de la jornada 16 no se tocan.",Alta,Revisión propia,,Confirmado
+n005,2026-12-26,Mercado,CHI,GB@CHI: se mueve el mercado,total 49.5 → 47.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n006,2026-12-26,Mercado,DEN,BUF@DEN: se mueve el mercado,total 51.5 → 53.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n007,2026-12-26,Mercado,SEA,LA@SEA: se mueve el mercado,total 40.5 → 38.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n008,2026-12-26,Mercado,IND,CIN@IND: se mueve el mercado,línea CIN -7 → CIN -9.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n009,2026-12-26,Mercado,NYJ,NE@NYJ: se mueve el mercado,línea NYJ -1.5 → NYJ -2.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n010,2026-12-26,Mercado,DAL,JAX@DAL: se mueve el mercado,total 53.5 → 55.5.,Media,nflverse (líneas de mercado),,Dato oficial
+n011,2026-12-26,Plantilla,DAL,Zacch Pickens (DL) llega a DAL,Llega desde ATL. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
+n012,2026-12-26,Plantilla,GB,Jason Pinnock (DB) llega a GB,Llega desde NYG. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
+n013,2026-12-26,Plantilla,HOU,Christian Barmore (DL) llega a HOU,Llega desde NE. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
+n014,2026-12-26,Rectificación,,Altas mal valoradas en la plantilla,"Un jugador subido del practice squad contaba como un titular aunque no hubiera jugado con su equipo nuevo. Ahora solo suma si ya ha jugado o llega por traspaso. El mayor cambio es TEN, que baja 0,4 puntos.",Media,Revisión propia,,Confirmado
+n015,2026-12-26,Mercado,PHI,HOU@PHI: se mueve el mercado,línea HOU -7 → HOU -6.5; total 36.5 → 35.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n016,2026-12-26,Mercado,ATL,TB@ATL: se mueve el mercado,línea TB -3 → TB -3.5; total 42.5 → 41.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n017,2026-12-26,Mercado,BAL,CLE@BAL: se mueve el mercado,total 40.5 → 41.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n018,2026-12-26,Mercado,MIA,LAC@MIA: se mueve el mercado,total 41.5 → 42.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n019,2026-12-26,Mercado,NO,ARI@NO: se mueve el mercado,total 44.5 → 45.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n020,2026-12-26,Mercado,LV,TEN@LV: se mueve el mercado,línea LV -2.5 → LV -3.,Baja,nflverse (líneas de mercado),,Dato oficial
+n021,2026-12-26,Mercado,KC,SF@KC: se mueve el mercado,línea SF -3 → SF -2.5; total 47.5 → 46.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n022,2026-12-26,Mercado,DET,NYG@DET: se mueve el mercado,total 49.5 → 50.5.,Baja,nflverse (líneas de mercado),,Dato oficial
+n023,2026-12-25,Lesión,ATL,Drake London (WR): baja para la jornada,Lesión: Concussion.,Alta,Informe oficial (nflverse),,Dato oficial
+n024,2026-12-25,Lesión,ATL,Bijan Robinson (RB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n025,2026-12-25,Lesión,BAL,Nate Wiggins (CB): dudoso para la jornada,Lesión: Concussion.,Alta,Informe oficial (nflverse),,Dato oficial
+n026,2026-12-25,Lesión,CAR,Patrick Jones II (LB): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n027,2026-12-25,Lesión,CLE,Tyson Campbell (CB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n028,2026-12-25,Lesión,LAC,Daiyan Henley (LB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n029,2026-12-25,Lesión,LAC,Tre Harris (WR): baja para la jornada,Lesión: Back.,Alta,Informe oficial (nflverse),,Dato oficial
+n030,2026-12-25,Lesión,LV,Jeremy Chinn (S): baja para la jornada,Lesión: Back.,Alta,Informe oficial (nflverse),,Dato oficial
+n031,2026-12-25,Lesión,LV,Michael Mayer (TE): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n032,2026-12-25,Lesión,MIA,Jonah Savaiinaea (G): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n033,2026-12-25,Lesión,NE,Drake Maye (QB): baja para la jornada,Lesión: Fibula.,Alta,Informe oficial (nflverse),,Dato oficial
+n034,2026-12-25,Lesión,NO,Tyler Shough (QB): baja para la jornada,Lesión: Shoulder.,Alta,Informe oficial (nflverse),,Dato oficial
+n035,2026-12-25,Lesión,NO,Martin Emerson (CB): baja para la jornada,Lesión: Shin.,Alta,Informe oficial (nflverse),,Dato oficial
+n036,2026-12-25,Lesión,NYG,Deonte Banks (CB): baja para la jornada,Lesión: Concussion.,Alta,Informe oficial (nflverse),,Dato oficial
+n037,2026-12-25,Lesión,NYG,Jon Runyan (G): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n038,2026-12-25,Lesión,NYG,Paulson Adebo (CB): baja para la jornada,Lesión: Shoulder.,Alta,Informe oficial (nflverse),,Dato oficial
+n039,2026-12-25,Lesión,PIT,Mason McCormick (G): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n040,2026-12-25,Lesión,PIT,Pat Freiermuth (TE): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n041,2026-12-25,Lesión,SF,Dominick Puni (G): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n042,2026-12-25,Lesión,SF,Deommodore Lenoir (CB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n043,2026-12-25,Lesión,TB,Antoine Winfield Jr. (S): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n044,2026-12-25,Lesión,TB,Bucky Irving (RB): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n045,2026-12-25,Lesión,TEN,Carnell Tate (WR): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n046,2026-12-25,Playoffs,CHI,"CHI y DET, clasificados para los playoffs",CHI ganó 21-19 a GB; esa derrota de GB clasificó también a DET.,Alta,CBS Sports,https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/,Confirmado
+n047,2026-12-25,Práctica,CAR,Jaycee Horn (CB) no entrenó (vie),Lesión: Quadricep. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
+n048,2026-12-25,Práctica,CAR,Jalen Coker (WR) no entrenó (vie),Lesión: Quadricep. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
+n049,2026-12-25,Práctica,LV,Maxx Crosby (DE) no entrenó (vie),Lesión: Shoulder. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
+n050,2026-12-25,Resultado,BUF,BUF gana en DEN (24-20) y se acerca al seed 1,Queda 13-2. DJ Moore volvió de una lesión de rodilla para anotar el TD decisivo.,Alta,ESPN,https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td,Confirmado
+n051,2026-12-25,Lesión,CHI,Kyle Monangai sale lesionado de la rodilla,Se lesionó al final del partido ante GB; se le hará una resonancia.,Media,NFL.com / Yahoo Sports,https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks,Pendiente
+n052,2026-12-25,Lesión,ATL,Billy Bowman Jr. (CB): baja para la jornada,Lesión: Hamstring.,Media,Informe oficial (nflverse),,Dato oficial
+n053,2026-12-25,Lesión,BAL,Mike Green (LB): baja para la jornada,Lesión: Foot.,Media,Informe oficial (nflverse),,Dato oficial
+n054,2026-12-25,Lesión,CAR,Darren Waller (TE): dudoso para la jornada,Lesión: Knee.,Media,Informe oficial (nflverse),,Dato oficial
+n055,2026-12-25,Lesión,CLE,Mike Hall Jr. (DT): baja para la jornada,Lesión: Concussion.,Media,Informe oficial (nflverse),,Dato oficial
+n056,2026-12-25,Lesión,KC,Felix Anudike-Uzomah (DE): baja para la jornada,Lesión: Elbow.,Media,Informe oficial (nflverse),,Dato oficial
+n057,2026-12-25,Lesión,MIA,Zayne Anderson (S): baja para la jornada,Lesión: Neck.,Media,Informe oficial (nflverse),,Dato oficial
+n058,2026-12-25,Lesión,NE,TreVeyon Henderson (RB): baja para la jornada,Lesión: Illness.,Media,Informe oficial (nflverse),,Dato oficial
+n059,2026-12-25,Lesión,NO,Anfernee Jennings (LB): baja para la jornada,Lesión: Hamstring.,Media,Informe oficial (nflverse),,Dato oficial
+n060,2026-12-25,Lesión,NYG,Darnell Mooney (WR): baja para la jornada,Lesión: Knee.,Media,Informe oficial (nflverse),,Dato oficial
+n061,2026-12-25,Lesión,SF,Mike Evans (WR): baja para la jornada,Lesión: Achilles.,Media,Informe oficial (nflverse),,Dato oficial
+n062,2026-12-25,Lesión,SF,Deebo Samuel Sr. (WR): baja para la jornada,Lesión: Shoulder.,Media,Informe oficial (nflverse),,Dato oficial
+n063,2026-12-25,Lesión,TEN,John Franklin-Myers (DE): baja para la jornada,Lesión: Concussion.,Media,Informe oficial (nflverse),,Dato oficial
+n064,2026-12-25,Práctica,ARI,Andrew Wingard (S) entrenó limitado (vie),Lesión: Elbow. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n065,2026-12-25,Práctica,ARI,Wydett Williams Jr. (S) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n066,2026-12-25,Práctica,ATL,C.J. Henderson (CB) entrenó limitado (vie),Lesión: Ankle. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n067,2026-12-25,Práctica,ATL,Kyle Pitts (TE) entrenó limitado (vie),Lesión: Foot. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n068,2026-12-25,Práctica,BAL,Kyle Hamilton (S) entrenó limitado (vie),Lesión: Groin. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n069,2026-12-25,Práctica,BAL,Marlon Humphrey (CB) entrenó limitado (vie),Lesión: Concussion. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n070,2026-12-25,Práctica,CAR,Damien Lewis (G) entrenó limitado (vie),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n071,2026-12-25,Práctica,CAR,Devin Lloyd (LB) entrenó limitado (vie),Lesión: Groin. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n072,2026-12-25,Práctica,CLE,Tytus Howard (T) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n073,2026-12-25,Práctica,CLE,Quincy Williams (LB) entrenó limitado (vie),Lesión: Concussion. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n074,2026-12-25,Práctica,DET,Devin Cochran (T) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n075,2026-12-25,Práctica,JAX,Travis Hunter (CB) entrenó limitado (vie),Lesión: Thumb. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n076,2026-12-25,Práctica,JAX,Antonio Johnson (S) entrenó limitado (vie),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n077,2026-12-25,Práctica,KC,Creed Humphrey (C) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n078,2026-12-25,Práctica,KC,L'Jarius Sneed (CB) entrenó limitado (vie),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n079,2026-12-25,Práctica,MIA,Julius Brents (CB) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n080,2026-12-25,Práctica,NE,Tommy DeVito (QB) entrenó limitado (vie),Lesión: Chest. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n081,2026-12-25,Práctica,NE,Rhamondre Stevenson (RB) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n082,2026-12-25,Práctica,NYG,Kayvon Thibodeaux (LB) entrenó limitado (vie),Lesión: Jaw. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n083,2026-12-25,Práctica,NYJ,David Bailey (DE) entrenó limitado (vie),Lesión: Hamstring. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n084,2026-12-25,Práctica,NYJ,Dylan Parham (G) entrenó limitado (vie),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n085,2026-12-25,Práctica,SF,Dre Greenlaw (LB) entrenó limitado (vie),Lesión: Neck. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n086,2026-12-25,Práctica,SF,Upton Stout (CB) entrenó limitado (vie),Lesión: Shoulder. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n087,2026-12-24,Lesión,DEN,Alex Singleton (LB): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n088,2026-12-24,Lesión,GB,Brandon Cisse (CB): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n089,2026-12-24,Lesión,IND,Justin Walley (CB): baja para la jornada,Lesión: Concussion.,Alta,Informe oficial (nflverse),,Dato oficial
+n090,2026-12-24,Lesión,LA,Davante Adams (WR): baja para la jornada,Lesión: Hamstring.,Alta,Informe oficial (nflverse),,Dato oficial
+n091,2026-12-24,Lesión,SEA,Josh Jobe (CB): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n092,2026-12-24,Lesión,WAS,Charles Omenihu (DE): baja para la jornada,Lesión: Calf.,Alta,Informe oficial (nflverse),,Dato oficial
+n093,2026-12-24,Lesión,WAS,Treylon Burks (WR): baja para la jornada,Lesión: Quadricep.,Alta,Informe oficial (nflverse),,Dato oficial
+n094,2026-12-24,Práctica,CIN,Jonathan Allen (DT) no entrenó (jue),Lesión: Not injury related - resting player. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
+n095,2026-12-24,QB,JAX,Trevor Lawrence vuelve: será titular ante DAL,Superó el protocolo de conmociones tras entrenar completo miércoles y jueves. Se perdió la semana 15.,Alta,NFL.com,https://www.nfl.com/news/jaguars-qb-trevor-lawrence-clears-concussion-protocol-will-start-vs-cowboys,Confirmado
+n096,2026-12-24,Lesión,BUF,Landon Jackson (DE): baja para la jornada,Lesión: Concussion.,Media,Informe oficial (nflverse),,Dato oficial
+n097,2026-12-24,Lesión,BUF,Greg Gaines (DT): baja para la jornada,Lesión: Ankle.,Media,Informe oficial (nflverse),,Dato oficial
+n098,2026-12-24,Lesión,CHI,Kyler Gordon (CB): baja para la jornada,Lesión: Hamstring.,Media,Informe oficial (nflverse),,Dato oficial
+n099,2026-12-24,Lesión,CHI,Clark Phillips III (CB): baja para la jornada,Lesión: Knee.,Media,Informe oficial (nflverse),,Dato oficial
+n100,2026-12-24,Lesión,DEN,Jonathon Cooper (LB): baja para la jornada,Lesión: Ankle.,Media,Informe oficial (nflverse),,Dato oficial
+n101,2026-12-24,Lesión,LA,Omar Speights (LB): baja para la jornada,Lesión: Knee.,Media,Informe oficial (nflverse),,Dato oficial
+n102,2026-12-24,Lesión,MIN,Josh Oliver (TE): baja para la jornada,Lesión: Biceps.,Media,Informe oficial (nflverse),,Dato oficial
+n103,2026-12-24,Lesión,MIN,Kyle Van Noy (LB): baja para la jornada,Lesión: Hamstring.,Media,Informe oficial (nflverse),,Dato oficial
+n104,2026-12-24,Lesión,SEA,Zach Charbonnet (RB): baja para la jornada,Lesión: Concussion.,Media,Informe oficial (nflverse),,Dato oficial
+n105,2026-12-24,Lesión,WAS,Quan Martin (S): baja para la jornada,Lesión: Groin.,Media,Informe oficial (nflverse),,Dato oficial
+n106,2026-12-24,Práctica,BUF,Greg Rousseau (LB) entrenó limitado (jue),Lesión: Knee. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n107,2026-12-24,Práctica,CHI,Jonah Jackson (G) entrenó limitado (jue),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n108,2026-12-24,Práctica,CHI,Cam Lewis (S) entrenó limitado (jue),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n109,2026-12-24,Práctica,CHI,Colston Loveland (TE) entrenó limitado (jue),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n110,2026-12-24,Práctica,CHI,Austin Booker (DE) entrenó limitado (jue),Lesión: Oblique. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n111,2026-12-24,Práctica,CIN,Joe Burrow (QB) entrenó limitado (jue),Lesión: Ribs. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n112,2026-12-24,Práctica,CIN,Boye Mafe (DE) entrenó limitado (jue),Lesión: Heel. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n113,2026-12-24,Práctica,GB,Christian Watson (WR) entrenó limitado (jue),Lesión: Quadricep. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n114,2026-12-24,Práctica,GB,Lukas Van Ness (LB) entrenó limitado (jue),Lesión: Toe. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n115,2026-12-24,Práctica,WAS,Frankie Luvu (LB) entrenó limitado (jue),Lesión: Ankle. Estado: Cuestionable.,Media,Informe oficial (nflverse),,Dato oficial
+n116,2026-12-24,Práctica,WAS,Stefon Diggs (WR) entrenó limitado (jue),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n117,2026-12-23,Lesión,HOU,Ed Ingram (G): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n118,2026-12-23,Lesión,HOU,Henry To'oTo'o (LB): baja para la jornada,Lesión: Hand.,Alta,Informe oficial (nflverse),,Dato oficial
+n119,2026-12-23,Lesión,HOU,Tommy Togiai (DT): baja para la jornada,Lesión: Hip.,Alta,Informe oficial (nflverse),,Dato oficial
+n120,2026-12-23,Lesión,PHI,Joe Milton III (QB): baja para la jornada,Lesión: Ankle.,Alta,Informe oficial (nflverse),,Dato oficial
+n121,2026-12-23,Lesión,PHI,Riq Woolen (CB): baja para la jornada,Lesión: Quadricep.,Alta,Informe oficial (nflverse),,Dato oficial
+n122,2026-12-23,Lesión,PHI,Darius Cooper (WR): baja para la jornada,Lesión: Knee.,Alta,Informe oficial (nflverse),,Dato oficial
+n123,2026-12-23,Práctica,PHI,Jalen Carter (DT) no entrenó (mié),Lesión: Neck. Estado: Cuestionable.,Alta,Informe oficial (nflverse),,Dato oficial
+n124,2026-12-23,Rectificación,,El ranking pasa a medir solo la calidad actual,"El PR ya no incluye mercado ni previo de pretemporada: suma juego (success rate), resultados (victorias y márgenes) y plantilla (QB y bajas), ajustados por rival y con más peso en lo reciente. Suben sobre todo CLE, NYJ y JAX; bajan LA, TB y DAL. Las predicciones de partidos y playoffs usan una nota aparte y no cambian; las congeladas de la jornada 16 tampoco.",Alta,NFL Data Master (cambio de método),,Confirmado
+n125,2026-12-23,Lesión,PHI,Will Shipley (RB): baja para la jornada,Lesión: Abdomen.,Media,Informe oficial (nflverse),,Dato oficial
+n126,2026-12-23,Lesión,PHI,Saquon Barkley (RB): baja para la jornada,Lesión: Neck.,Media,Informe oficial (nflverse),,Dato oficial
+n127,2026-12-23,Lesión,PHI,Byron Young (DT): baja para la jornada,Lesión: Pectoral.,Media,Informe oficial (nflverse),,Dato oficial
+n128,2026-12-23,Práctica,PHI,Landon Dickerson (G) entrenó limitado (mié),Lesión: Ankle. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n129,2026-12-23,Práctica,PHI,Drew Kendall (C) entrenó limitado (mié),Lesión: Knee. Estado: Sin designación.,Media,Informe oficial (nflverse),,Dato oficial
+n130,2026-12-22,QB,ATL,"Daniel Jones, titular de ATL en lugar de Dalton",Cuarto QB titular de ATL esta temporada; juega ante TB.,Alta,atlantafalcons.com,https://www.atlantafalcons.com/news/atlanta-falcons-name-daniel-jones-the-starting-quarterback-for-week-16,Confirmado
+n131,2026-12-22,Plantilla,CHI,Isaac Yiadom (DB) llega a CHI,Llega desde WAS. Ya figura en el roster oficial.,Media,Roster oficial (nflverse),,Dato oficial
+n132,2026-12-22,Rectificación,,Corregido el QB titular de 17 partidos en el modelo,"La fuente de partidos de nflverse indicaba a veces el QB previsto y no el que jugó (por ejemplo SEA en las semanas 3-6 o MIA y JAX en la 15). Desde hoy el modelo toma el titular real del play-by-play. Las semanas reconstruidas cambian unas décimas; las congeladas (10, 15 y 16) no se tocan.",Media,nflverse (play-by-play),,Confirmado
+n133,2026-12-22,Rectificación,,Corregida la columna «Mov.» del ranking,"Comparaba con un ranking anterior recalculado y no con el publicado. Frente al publicado en la jornada 15: CAR sube 4 (la mayor subida), NE sube 3 (decía 5), KC no se mueve (decía +2) y HOU baja 4 (decía 3). Los puestos y el power rating no cambian.",Media,Revisión propia,,Confirmado
+n134,2026-12-22,Rectificación,KC,KC y NE: ausencias mal contadas en la semana 15,"Los snap counts del NE@KC no estaban publicados al generar el ranking y el modelo dio por ausentes a jugadores que sí jugaron, como Travis Kelce y Chris Jones. Con el dato correcto KC baja 0,12 puntos y NE 0,08; ningún equipo cambia de puesto. Las predicciones congeladas de la semana 16 no se tocan: la diferencia es de 0,1 puntos en SF@KC y NE@NYJ.",Media,nflverse (snap counts),,Confirmado
+n135,2026-12-22,Rectificación,,Corregida la columna «Mov.» del ranking,"Comparaba con un ranking anterior recalculado y no con el publicado. Frente al publicado en la jornada 15: CAR sube 4 (la mayor subida), NE sube 3 (decía 5), KC no se mueve (decía +2) y HOU baja 4 (decía 3). Los puestos y el power rating no cambian.",Media,Revisión propia,,Confirmado
+n136,2026-12-22,Rectificación,,Corregido el QB titular de 17 partidos en el modelo,"La fuente de partidos de nflverse indicaba a veces el QB previsto y no el que jugó (por ejemplo SEA en las semanas 3-6 o MIA y JAX en la 15). Desde hoy el modelo toma el titular real del play-by-play. Las semanas reconstruidas cambian unas décimas; las congeladas (10, 15 y 16) no se tocan.",Media,nflverse (play-by-play),,Confirmado
+n137,2026-12-21,QB,PIT,Will Howard debuta como titular ante CAR,Mason Rudolph será baja varias semanas por una lesión de isquiotibiales.,Alta,ESPN,https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured,Confirmado
+n138,2026-12-21,QB,ARI,"Carson Beck, titular de ARI ante NO",Anunciado por Mike LaFleur. Kedon Slovis es baja por la lesión de la semana 15.,Media,ESPN,https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints,Confirmado
+n139,2026-12-19,QB,MIA,Malik Willis vuelve del IR y recupera la titularidad,Activado el sábado 19/12; fue titular ante GB. McCord vuelve a ser el QB2.,Media,Jeremy Fowler (ESPN) vía The Fantasy Footballers,https://www.thefantasyfootballers.com/news/654045/kyle-mccord-returning-to-backup-duties-for-week-15/,Confirmado
