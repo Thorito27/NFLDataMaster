@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-30T17:55:06Z",
+ "actualizado": "2026-12-31T09:01:16Z",
  "jornada": 17,
  "semana_datos": 16,
  "temporada": 2026,
  "pendientes": [
-  "NYJ: Geno Smith (rodilla) jugará ante MIN si está sano; el modelo cuenta con él y, si no, juega Cade Klubnik",
-  "NE: se espera a Tommy DeVito ante DEN, sin anuncio de Vrabel; Drake Maye, baja",
-  "DET: Brian Branch (conmoción), Jahmyr Gibbs (cadera) y Blake Miller (rodilla), pendientes del informe",
-  "DAL: CeeDee Lamb está en el protocolo de conmociones",
-  "BAL: Hamilton y Stanley no han entrenado; falta el informe final",
-  "Informe de lesiones de la semana 17: solo han publicado los seis equipos que juegan entre viernes y domingo de madrugada"
+  "NYJ: Geno Smith (rodilla) entrenó limitado; el modelo cuenta con él y, si no llega, juega Cade Klubnik",
+  "NE: Tommy DeVito (pecho) entrenó limitado; es el titular previsto",
+  "DET: Brian Branch (conmoción) no entrenó",
+  "DAL: CeeDee Lamb (conmoción) no entrenó",
+  "BUF: DJ Moore (rodilla) no entrenó el miércoles",
+  "GB y HOU: la fuente aún no recoge su informe de la semana 17"
  ],
  "predicciones_congeladas": {
   "10": "data/predicciones/predicciones_semana10.csv",

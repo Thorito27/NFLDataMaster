@@ -84,7 +84,7 @@
    "riesgos": [
     "Las pérdidas: BAL es 21.º en cuidar el balón y la defensa de CIN, 6.ª en forzarlas.",
     "Quedarse en field goals: BAL es 12.º en touchdowns en red zone y la defensa de CIN, 2.ª en evitarlos.",
-    "Las bajas (3,4 puntos): Jovaughn Gwyn, Jaylinn Hawkins, Tavius Robinson, Trey Hendrickson, Mike Green.",
+    "Las bajas (5,0 puntos): Ronnie Stanley, Jovaughn Gwyn, Kyle Hamilton, Marlon Humphrey, Jaylinn Hawkins.",
     "Datos con otro QB: Jacoby Brissett solo ha jugado el 46% de los dropbacks de BAL, así que lo que se dice de su ataque es menos fiable."
    ]
   },
@@ -177,6 +177,7 @@
     ]
    ],
    "riesgos": [
+    "Las bajas (2,1 puntos): Daxton Hill, Dalton Risner, Cashius Howell, Erick All.",
     "Datos con otro QB: Jacoby Brissett solo ha jugado el 46% de los dropbacks de BAL, así que lo que se dice del ataque rival es menos fiable."
    ]
   }
@@ -501,7 +502,7 @@
    "riesgos": [
     "Las pérdidas: LAC es 31.º en cuidar el balón y la defensa de KC, 12.ª en forzarlas.",
     "Quedarse en field goals: LAC es 25.º en touchdowns en red zone y la defensa de KC, 1.ª en evitarlos.",
-    "Las bajas (1,8 puntos): Rashawn Slater, Trevor Penning, Deane Leonard."
+    "Las bajas (2,2 puntos): Rashawn Slater, Trevor Penning, Teair Tart, Deane Leonard."
    ]
   }
  },
@@ -542,7 +543,7 @@
    "defensa": [
     {
      "t": "Parar primero la carrera",
-     "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Brian Robinson (26% de los carries).",
+     "x": "Ganar el primer down y obligarles a pasar en situaciones claras. Jugador clave: Bijan Robinson (64% de los carries).",
      "ev": "Carrera: ataque de ATL, 13.º; defensa de NO, 30.ª",
      "f": "Moderada",
      "s": "carrera"
@@ -585,14 +586,14 @@
    "ataque": [
     {
      "t": "Apoyarse en la carrera",
-     "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Brian Robinson (26% de los carries).",
+     "x": "Correr en primer y segundo down para llegar a terceros cortos y controlar el reloj. Jugador clave: Bijan Robinson (64% de los carries).",
      "ev": "Carrera: ataque de ATL, 13.º; defensa de NO, 30.ª",
      "f": "Moderada",
      "s": "carrera"
     },
     {
      "t": "Correr por fuera",
-     "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Brian Robinson (26% de los carries).",
+     "x": "Carreras hacia los tackles y las bandas, para obligar a su defensa a perseguir. Jugador clave: Bijan Robinson (64% de los carries).",
      "ev": "Carrera por fuera: ataque de ATL, 13.º; defensa de NO, 22.ª",
      "f": "Ligera",
      "s": "exterior"
@@ -1635,7 +1636,7 @@
    "riesgos": [
     "Las pérdidas: TB es 25.º en cuidar el balón y la defensa de LA, 14.ª en forzarlas.",
     "Quedarse en field goals: TB es 22.º en touchdowns en red zone y la defensa de LA, 9.ª en evitarlos.",
-    "Las bajas (2,3 puntos): Tristan Wirfs, Vita Vea, Benjamin Morrison, Kenny Gainwell.",
+    "Las bajas (3,6 puntos): Tristan Wirfs, Antoine Winfield Jr., Josiah Trotter, Vita Vea, Benjamin Morrison.",
     "El descanso: llega con 2 días menos que LA."
    ]
   }
@@ -1857,6 +1858,7 @@
     ]
    ],
    "riesgos": [
+    "Las bajas (2,2 puntos): Jackson Powers-Johnson, Tyler Linderbaum, Michael Mayer.",
     "Datos con otro QB: Fernando Mendoza solo ha jugado el 38% de los dropbacks de LV, así que lo que se dice de su ataque es menos fiable.",
     "Datos con otro QB: Carson Beck solo ha jugado el 14% de los dropbacks de ARI, así que lo que se dice del ataque rival es menos fiable."
    ]
@@ -1944,7 +1946,7 @@
    ],
    "riesgos": [
     "Las pérdidas: ARI es 28.º en cuidar el balón y la defensa de LV, 7.ª en forzarlas.",
-    "Las bajas (4,7 puntos): Paris Johnson Jr., Will Johnson, Michael Wilson, Hjalte Froholdt, Jayden Williams.",
+    "Las bajas (5,0 puntos): Paris Johnson Jr., Will Johnson, Michael Wilson, Hjalte Froholdt, Jon Gaines II.",
     "Datos con otro QB: Carson Beck solo ha jugado el 14% de los dropbacks de ARI, así que lo que se dice de su ataque es menos fiable.",
     "Datos con otro QB: Fernando Mendoza solo ha jugado el 38% de los dropbacks de LV, así que lo que se dice del ataque rival es menos fiable."
    ]
@@ -2133,7 +2135,7 @@
    "defensa": [
     {
      "t": "Quitarles a los wide receivers",
-     "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Keenan Allen (17% de los targets) y Demarcus Robinson (9% de los targets).",
+     "x": "Ayuda del safety sobre el receptor principal y que gane otro. Jugadores clave: Keenan Allen (17% de los targets) y Mike Evans (13% de los targets).",
      "ev": "Pases a los WR: ataque de SF, 1.º; defensa de PHI, 25.ª",
      "f": "Clara",
      "s": "a_WR"
@@ -2190,7 +2192,7 @@
     },
     {
      "t": "Buscar a los wide receivers",
-     "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Keenan Allen (17% de los targets) y Demarcus Robinson (9% de los targets).",
+     "x": "Aislarlos por fuera y repetir los emparejamientos que funcionen. Jugadores clave: Keenan Allen (17% de los targets) y Mike Evans (13% de los targets).",
      "ev": "Pases a los WR: ataque de SF, 1.º; defensa de PHI, 25.ª",
      "f": "Clara",
      "s": "a_WR"
@@ -2247,7 +2249,7 @@
     ]
    ],
    "riesgos": [
-    "Las bajas (2,3 puntos): Colton McKivitz, Malik Mustapha, Gracen Halton, De'Zhaun Stribling, C.J. West.",
+    "Las bajas (2,7 puntos): Colton McKivitz, Malik Mustapha, Romello Height, Gracen Halton, De'Zhaun Stribling.",
     "Datos con otro QB: Tanner McKee solo ha jugado el 32% de los dropbacks de PHI, así que lo que se dice del ataque rival es menos fiable.",
     "El descanso: llega con 3 días menos que PHI."
    ]
@@ -2612,7 +2614,7 @@
    "riesgos": [
     "Las pérdidas: GB es 20.º en cuidar el balón y la defensa de HOU, 28.ª en forzarlas.",
     "Quedarse en field goals: GB es 18.º en touchdowns en red zone y la defensa de HOU, 7.ª en evitarlos.",
-    "Las bajas (2,7 puntos): Tucker Kraft, Edgerrin Cooper, Karl Brooks, Zach Bako-Bewele, Javon Hargrave."
+    "Las bajas (3,1 puntos): Tucker Kraft, Edgerrin Cooper, Karl Brooks, Aaron Banks, Zach Bako-Bewele."
    ]
   }
  }

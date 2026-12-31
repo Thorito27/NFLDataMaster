@@ -1,68 +1,369 @@
 team,jugador,pos,lesion,semana,fecha,dia,practica,estado,importancia,peso
+ARI,Denzel Burke,CB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.94
+ARI,Kedon Slovis,QB,Chest,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.92
+ARI,Andrew Wingard,S,Back,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.84
+ARI,Trey McBride,TE,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.84
+ARI,Wydett Williams Jr.,S,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.61
+ARI,Josh Sweat,LB,Foot,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.53
+ARI,Cody Simon,LB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.17
+ARI,Jedrick Wills,T,Foot,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.14
+ARI,Karson Sharar,LB,Concussion,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.05
+ATL,Drake London,WR,Concussion,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.9
+ATL,C.J. Henderson,CB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,0.85
+ATL,Bijan Robinson,RB,Knee,17,2026-12-30,mié,Completo,Sin designación,Alta,0.7
+ATL,Kyle Pitts,TE,Foot,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.63
+ATL,Corey Levin,C,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.57
+ATL,Gervon Dexter Sr.,DT,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.57
+ATL,DeMarcco Hellams,S,Foot,17,2026-12-30,mié,Limitado,Sin designación,Media,0.43
+ATL,Zach Harrison,DE,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.36
 BAL,Ronnie Stanley,T,Ankle,17,2026-12-29,mar,No entrenó,Sin designación,Alta,1.12
+BAL,Ronnie Stanley,T,Ankle,17,2026-12-30,mié,No entrenó,Baja,Alta,1.12
 BAL,Nate Wiggins,CB,Concussion,17,2026-12-29,mar,Completo,Sin designación,Alta,1.01
+BAL,Nate Wiggins,CB,Concussion,17,2026-12-30,mié,Completo,Sin designación,Alta,1.01
 BAL,John Simpson,G,Groin,17,2026-12-29,mar,Completo,Sin designación,Alta,1.0
+BAL,John Simpson,G,Groin,17,2026-12-30,mié,Completo,Sin designación,Alta,1.0
 BAL,Olaivavega Ioane,G,Hand,17,2026-12-29,mar,Completo,Sin designación,Alta,0.9
+BAL,Olaivavega Ioane,G,Hand,17,2026-12-30,mié,Completo,Sin designación,Alta,0.9
 BAL,Kyle Hamilton,S,Groin,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.87
+BAL,Kyle Hamilton,S,Groin,17,2026-12-30,mié,No entrenó,Baja,Alta,0.87
 BAL,Marlon Humphrey,CB,Stinger,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.82
+BAL,Marlon Humphrey,CB,Stinger,17,2026-12-30,mié,No entrenó,Baja,Alta,0.82
 BAL,Jaylinn Hawkins,S,Back,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.76
+BAL,Jaylinn Hawkins,S,Back,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.76
 BAL,Keyon Martin,CB,Concussion,17,2026-12-29,mar,Completo,Sin designación,Media,0.35
+BAL,Keyon Martin,CB,Concussion,17,2026-12-30,mié,Completo,Sin designación,Media,0.35
 BAL,Ethan Burke,LB,Wrist,17,2026-12-29,mar,Completo,Sin designación,Media,0.32
+BAL,Ethan Burke,LB,Wrist,17,2026-12-30,mié,Completo,Sin designación,Media,0.32
 BAL,Chidobe Awuzie,CB,Neck,17,2026-12-29,mar,Limitado,Sin designación,Baja,0.29
+BAL,Chidobe Awuzie,CB,Neck,17,2026-12-30,mié,Limitado,Baja,Baja,0.29
 BAL,Keondre Jackson,S,Foot,17,2026-12-29,mar,Completo,Sin designación,Baja,0.22
+BAL,Keondre Jackson,S,Foot,17,2026-12-30,mié,Completo,Sin designación,Baja,0.22
 BAL,Kaimon Rucker,LB,Shoulder,17,2026-12-29,mar,Completo,Sin designación,Baja,0.11
+BAL,Kaimon Rucker,LB,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Baja,0.11
 BAL,Bilhal Kone,CB,Quadricep,17,2026-12-29,mar,Completo,Sin designación,Sin snaps,0.0
+BAL,Bilhal Kone,CB,Quadricep,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+BUF,Terrel Bernard,LB,Chest,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.75
+BUF,DJ Moore,WR,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.65
+BUF,Dawson Knox,TE,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.63
+BUF,Greg Rousseau,LB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.62
+BUF,Dalton Kincaid,TE,Hip,17,2026-12-30,mié,Limitado,Sin designación,Media,0.57
+BUF,DeWayne Carter,DT,Calf,17,2026-12-30,mié,Limitado,Sin designación,Media,0.38
+BUF,Landon Jackson,DE,Concussion,17,2026-12-30,mié,Completo,Sin designación,Media,0.36
+BUF,T.J. Sanders,DE,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Media,0.35
+BUF,Javon Solomon,LB,Groin,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.14
+BUF,Keleki Latu,TE,Thumb,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.11
+BUF,Zane Durant,DE,Neck,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+CAR,Bryce Young,QB,Foot,17,2026-12-30,mié,Completo,Sin designación,Alta,1.55
+CAR,Jaycee Horn,CB,Quadricep,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.96
+CAR,Damien Lewis,G,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.88
+CAR,Patrick Jones II,LB,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.6
+CAR,Darren Waller,TE,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.48
+CAR,Torricelli Simpkins III,G,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.42
+CHI,Darnell Wright,T,Back,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.0
+CHI,Jaylon Johnson,CB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.98
+CHI,Jonah Jackson,G,Back,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.96
+CHI,Dillon Thieneman,S,Hamstring,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.95
+CHI,Kyler Gordon,CB,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.52
+CHI,Sam Roush,TE,kidney,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.46
+CHI,Clark Phillips III,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.42
+CHI,Kyle Monangai,RB,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.42
+CHI,Buddy Johnson,LB,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Sin snaps,0.0
+CHI,Coby Bryant,S,Knee,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+CHI,Zavier Scott,RB,Thumb,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
 CIN,Joe Burrow,QB,Ribs,17,2026-12-29,mar,Completo,Sin designación,Alta,1.56
+CIN,Joe Burrow,QB,Ribs,17,2026-12-30,mié,Completo,Sin designación,Alta,1.56
 CIN,Daxton Hill,CB,Concussion,17,2026-12-29,mar,No entrenó,Sin designación,Alta,1.0
+CIN,Daxton Hill,CB,Concussion,17,2026-12-30,mié,No entrenó,Baja,Alta,1.0
 CIN,Dalton Risner,G,Illness,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.94
+CIN,Dalton Risner,G,Illness,17,2026-12-30,mié,No entrenó,Baja,Alta,0.94
 CIN,Chase Brown,RB,Ankle,17,2026-12-29,mar,Completo,Sin designación,Alta,0.62
+CIN,Chase Brown,RB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,0.62
 CIN,Samaje Perine,RB,Knee,17,2026-12-29,mar,Limitado,Sin designación,Media,0.35
+CIN,Samaje Perine,RB,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.35
 CIN,Colbie Young,WR,Ribs,17,2026-12-29,mar,Completo,Sin designación,Media,0.32
+CIN,Colbie Young,WR,Ribs,17,2026-12-30,mié,Completo,Sin designación,Media,0.32
 CIN,Cedric Johnson,DE,Shoulder,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.26
+CIN,Cedric Johnson,DE,Shoulder,17,2026-12-30,mié,No entrenó,Baja,Baja,0.26
 CIN,Swayze Bozeman,LB,Neck,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.22
+CIN,Swayze Bozeman,LB,Neck,17,2026-12-30,mié,No entrenó,Baja,Baja,0.22
 CIN,Shemar Stewart,DE,Knee,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.2
+CIN,Shemar Stewart,DE,Knee,17,2026-12-30,mié,No entrenó,Baja,Baja,0.2
 CIN,Joe Giles-Harris,LB,Calf,17,2026-12-29,mar,Limitado,Sin designación,Baja,0.04
+CIN,Joe Giles-Harris,LB,Calf,17,2026-12-30,mié,Completo,Sin designación,Baja,0.04
+CLE,Tytus Howard,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.09
+CLE,Tyson Campbell,CB,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.01
+CLE,Elgton Jenkins,C,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.0
+CLE,Grant Delpit,S,Rib,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.88
+CLE,Ronnie Hickman Jr.,S,Back,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.86
+CLE,Quincy Williams,LB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.84
+CLE,Jared Verse,DE,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.75
+CLE,Myles Harden,CB,Hamstring,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.69
+CLE,Mason Graham,DT,Groin,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.63
+CLE,Emmanuel McNeil-Warren,S,Back,17,2026-12-30,mié,Limitado,Sin designación,Media,0.5
+CLE,Mike Hall Jr.,DT,Concussion,17,2026-12-30,mié,Completo,Sin designación,Media,0.4
+DAL,Tyler Guyton,T,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.19
+DAL,Tyler Smith,G,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,1.0
+DAL,CeeDee Lamb,WR,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.86
+DAL,Quinnen Williams,DT,Ribs,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.65
+DAL,Malik Hooker,S,Back,17,2026-12-30,mié,Limitado,Sin designación,Media,0.6
+DAL,Otito Ogbonnia,DE,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.44
+DAL,Jaishawn Barham,LB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Media,0.44
+DAL,Shavon Revel Jr.,CB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.33
+DAL,James Houston,LB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.31
+DAL,Jonathan Mingo,WR,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.21
+DAL,Luke Schoonmaker,TE,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.19
+DAL,Tyler Goodson,RB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.17
+DAL,Marist Liufau,LB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.1
+DEN,Mike McGlinchey,T,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,1.13
+DEN,Alex Singleton,LB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.84
+DEN,Jonathon Cooper,LB,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.5
+DEN,Sai'vion Jones,DE,Hamstring,17,2026-12-30,mié,Completo,Sin designación,Media,0.3
+DEN,Nick Gargiulo,G,Knee,17,2026-12-30,mié,Limitado,Sin designación,Sin snaps,0.0
+DEN,Frank Crum,T,Knee,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+DET,Blake Miller,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.11
+DET,Devin Cochran,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.92
+DET,Brian Branch,S,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.86
+DET,Amon-Ra St. Brown,WR,Ribs,17,2026-12-30,mié,Completo,Sin designación,Alta,0.83
+DET,Chris Hubbard,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.65
+DET,Thomas Harper,S,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.5
+DET,Malcolm Rodriguez,LB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Media,0.44
+DET,Isiah Pacheco,RB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Media,0.4
+DET,Larry Borom,T,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.38
+DET,Kelvin Beachum,T,Triceps,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.34
+DET,Ennis Rakestraw Jr.,CB,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Media,0.31
+DET,Sione Vaki,RB,Ribs,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.26
+DET,Giovanni Manu,T,Achilles,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+IND,Bernhard Raimann,T,Hip,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.07
+IND,Tanor Bortolini,C,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.98
+IND,Justin Walley,CB,Concussion,17,2026-12-30,mié,Completo,Sin designación,Alta,0.82
+IND,Akeem Davis-Gaither,LB,Knee,17,2026-12-30,mié,Completo,Sin designación,Alta,0.74
+IND,Jaylahn Tuimoloau,DE,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.74
+IND,Anthony Gould,WR,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.5
+IND,Andrew Ogletree,TE,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.3
+IND,Tim Smith,DT,Ankle,17,2026-12-30,mié,Completo,Sin designación,Baja,0.24
 JAX,Travis Hunter,CB,Thumb,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.92
+JAX,Travis Hunter,CB,Thumb,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.92
 JAX,Jessie Bates,S,Concussion,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.9
+JAX,Jessie Bates,S,Concussion,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.9
 JAX,Antonio Johnson,S,Shoulder,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.88
+JAX,Antonio Johnson,S,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.88
 JAX,Parker Washington,WR,Shoulder,17,2026-12-29,mar,Completo,Sin designación,Alta,0.78
+JAX,Parker Washington,WR,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Alta,0.78
 JAX,Ventrell Miller,LB,Knee,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.68
+JAX,Ventrell Miller,LB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.68
 JAX,Daniel Faalele,G,Ankle,17,2026-12-29,mar,Limitado,Sin designación,Media,0.6
+JAX,Daniel Faalele,G,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.6
 JAX,Brian Thomas Jr.,WR,Hamstring,17,2026-12-29,mar,No entrenó,Sin designación,Media,0.51
+JAX,Brian Thomas Jr.,WR,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.51
+JAX,Nate Boerkircher,TE,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.48
 JAX,Josh Cameron,WR,Neck,17,2026-12-29,mar,Limitado,Sin designación,Media,0.47
+JAX,Josh Cameron,WR,Neck,17,2026-12-30,mié,Limitado,Sin designación,Media,0.47
 JAX,Chris Rodriguez Jr.,RB,Neck,17,2026-12-29,mar,Limitado,Sin designación,Baja,0.26
+JAX,Chris Rodriguez Jr.,RB,Neck,17,2026-12-30,mié,Completo,Sin designación,Baja,0.26
 JAX,Wyatt Milum,G,Ankle,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.24
+JAX,Wyatt Milum,G,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.24
 JAX,LeQuint Allen Jr.,RB,Shoulder,17,2026-12-29,mar,Limitado,Sin designación,Baja,0.14
+JAX,LeQuint Allen Jr.,RB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.14
 JAX,Zach Durfee,DE,Oblique,17,2026-12-29,mar,Completo,Sin designación,Sin snaps,0.0
+JAX,Zach Durfee,DE,Oblique,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
 KC,Patrick Mahomes,QB,Hamstring,17,2026-12-29,mar,Completo,Sin designación,Alta,1.57
+KC,Patrick Mahomes,QB,Hamstring,17,2026-12-30,mié,Completo,Sin designación,Alta,1.57
 KC,Creed Humphrey,C,Knee,17,2026-12-29,mar,Completo,Sin designación,Alta,0.98
+KC,Creed Humphrey,C,Knee,17,2026-12-30,mié,Completo,Sin designación,Alta,0.98
 KC,Trey Smith,G,Ankle,17,2026-12-29,mar,Completo,Sin designación,Alta,0.92
+KC,Trey Smith,G,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,0.92
 KC,Xavier Worthy,WR,Shoulder,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.78
+KC,Xavier Worthy,WR,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.78
 KC,Rashee Rice,WR,Knee,17,2026-12-29,mar,Completo,Sin designación,Alta,0.67
+KC,Rashee Rice,WR,Knee,17,2026-12-30,mié,Completo,Sin designación,Alta,0.67
 KC,Joshua Ezeudu,G,Foot,17,2026-12-29,mar,Completo,Sin designación,Alta,0.62
+KC,Joshua Ezeudu,G,Foot,17,2026-12-30,mié,Completo,Sin designación,Alta,0.62
 KC,Felix Anudike-Uzomah,DE,Elbow,17,2026-12-29,mar,No entrenó,Sin designación,Media,0.58
+KC,Felix Anudike-Uzomah,DE,Elbow,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.58
 KC,L'Jarius Sneed,CB,Knee,17,2026-12-29,mar,Limitado,Sin designación,Media,0.57
+KC,L'Jarius Sneed,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.57
 KC,Cyrus Allen,WR,Ankle,17,2026-12-29,mar,Completo,Sin designación,Baja,0.28
+KC,Cyrus Allen,WR,Ankle,17,2026-12-30,mié,Completo,Sin designación,Baja,0.28
 KC,Jadon Canady,CB,Shoulder,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.13
+KC,Jadon Canady,CB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.13
 KC,Jeffrey Bassa,LB,Ankle,17,2026-12-29,mar,Completo,Sin designación,Baja,0.06
+KC,Jeffrey Bassa,LB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Baja,0.06
 KC,Omarr Norman-Lott,DT,Knee,17,2026-12-29,mar,Limitado,Sin designación,Sin snaps,0.0
+KC,Omarr Norman-Lott,DT,Knee,17,2026-12-30,mié,Limitado,Sin designación,Sin snaps,0.0
+LA,Matthew Stafford,QB,Elbow,17,2026-12-30,mié,Completo,Sin designación,Alta,1.58
+LA,Davante Adams,WR,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.78
+LA,Colby Parkinson,TE,Hip,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.67
+LA,Emmanuel Forbes,CB,Elbow,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.6
+LA,Myles Garrett,LB,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.52
+LA,David Quessenberry,T,Shin,17,2026-12-30,mié,Limitado,Sin designación,Media,0.48
+LA,Omar Speights,LB,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.36
 LAC,Daiyan Henley,LB,Knee,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.78
+LAC,Daiyan Henley,LB,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.78
 LAC,Tre Harris,WR,Back,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.74
+LAC,Tre Harris,WR,Back,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.74
 LAC,Teair Tart,DT,Hamstring,17,2026-12-29,mar,No entrenó,Sin designación,Media,0.54
+LAC,Teair Tart,DT,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.54
 LAC,Deane Leonard,CB,Groin,17,2026-12-29,mar,Completo,Sin designación,Media,0.39
+LAC,Deane Leonard,CB,Groin,17,2026-12-30,mié,Limitado,Sin designación,Media,0.39
 LAC,Isaiah World,T,Knee,17,2026-12-29,mar,Limitado,Sin designación,Sin snaps,0.0
+LAC,Isaiah World,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Sin snaps,0.0
+LV,Maxx Crosby,DE,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.02
+LV,Jeremy Chinn,S,Back,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.92
+LV,Taron Johnson,CB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.78
+LV,Folorunso Fatukasi,DT,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.45
+LV,Ian Thomas,TE,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.36
+LV,Tim Keenan III,DT,Knee,17,2026-12-30,mié,Completo,Sin designación,Baja,0.29
+LV,Mike Washington Jr.,RB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.25
+MIA,Jonah Savaiinaea,G,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.91
+MIA,Michael Taaffe,S,Elbow,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.91
+MIA,Jacob Rodriguez,LB,Hand,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.86
+MIA,Julius Brents,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.82
+MIA,Dante Trader Jr.,S,Groin,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.77
+MIA,Ollie Gordon II,RB,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.59
+MIA,Jarrett Kingston,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.39
+MIA,Zayne Anderson,S,Neck,17,2026-12-30,mié,Limitado,Sin designación,Media,0.36
+MIA,Jalen Reagor,WR,Groin,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.23
+MIA,Jackson Woodard,LB,Hip,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.23
+MIN,Jalen Redmond,DT,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.83
+MIN,James Pierre,CB,Concussion,17,2026-12-30,mié,Completo,Sin designación,Alta,0.65
+MIN,Tyrion Ingram-Dawkins,DT,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.58
+MIN,Ryan Van Demark,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.57
+MIN,Josh Oliver,TE,Biceps,17,2026-12-30,mié,Completo,Sin designación,Media,0.53
+MIN,Kyle Van Noy,LB,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.36
+MIN,Caleb Banks,DT,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.2
+MIN,DeeJay Dallas,RB,Chest,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.13
+MIN,Zemaiah Vaughn,CB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.11
+MIN,Devin Culp,TE,Hand,17,2026-12-30,mié,Completo,Sin designación,Baja,0.06
+MIN,Bo Richter,LB,Foot,17,2026-12-30,mié,Completo,Sin designación,Baja,0.05
+NE,Drake Maye,QB,Fibula,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.41
+NE,Tommy DeVito,QB,Chest,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.19
+NE,Morgan Moses,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.04
+NE,Christian Elliss,LB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.84
+NE,Rhamondre Stevenson,RB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.63
+NE,Charles Woods,CB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Media,0.46
+NE,TreVeyon Henderson,RB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.31
+NE,Namdi Obiazor,LB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.13
+NE,Darius Muasau,LB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.1
+NE,Erick Hunter,LB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.08
+NO,Tyler Shough,QB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.58
+NO,David Edwards,G,Elbow,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.0
+NO,Audric Estime,RB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.39
+NO,Anfernee Jennings,LB,Hamstring,17,2026-12-30,mié,Limitado,Sin designación,Media,0.35
+NO,Barion Brown,WR,Knee,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.1
+NYG,J.J. McCarthy,QB,Thumb,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.28
+NYG,Deonte Banks,CB,Concussion,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.02
+NYG,Jon Runyan,G,Knee,17,2026-12-30,mié,Completo,Sin designación,Alta,0.99
+NYG,Francis Mauigoa,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.99
+NYG,Paulson Adebo,CB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.95
+NYG,Greg Newsome II,CB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,0.92
+NYG,Arvell Reese,LB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Alta,0.9
+NYG,DJ Reader,DT,Elbow,17,2026-12-30,mié,Completo,Sin designación,Alta,0.6
+NYG,Darnell Mooney,WR,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.59
+NYG,Dawuane Smoot,DE,Hip,17,2026-12-30,mié,Limitado,Sin designación,Media,0.43
+NYG,Tyler Nubin,S,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Media,0.34
+NYG,Chris Manhertz,TE,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.31
+NYG,Korie Black,CB,Calf,17,2026-12-30,mié,Completo,Sin designación,Baja,0.14
+NYG,Elijah Campbell,S,Calf,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+NYJ,Geno Smith,QB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.44
+NYJ,Josh Myers,C,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.0
+NYJ,Dylan Parham,G,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.78
+NYJ,Tyler Baron,DE,Knee,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+PHI,Jordan Mailata,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.18
+PHI,Riq Woolen,CB,Quadricep,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.04
+PHI,Quinyon Mitchell,CB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.04
+PHI,Landon Dickerson,G,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.98
+PHI,Tyler Steen,G,Neck,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.98
+PHI,Drew Kendall,C,Hand,17,2026-12-30,mié,Completo,Sin designación,Alta,0.98
+PHI,DeVonta Smith,WR,Calf,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.9
+PHI,Jihaad Campbell,LB,Neck,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.79
+PHI,Jalen Carter,DT,Hand,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.78
+PHI,Darius Cooper,WR,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.72
+PHI,Moro Ojomo,DT,Groin,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.65
+PHI,Marcus Epps,S,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.58
+PHI,Nolan Smith,LB,Elbow,17,2026-12-30,mié,Limitado,Sin designación,Media,0.54
+PHI,Will Shipley,RB,Abdomen,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.39
+PHI,Jonathan Jones,CB,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.33
+PHI,Kenny Moore II,CB,Foot,17,2026-12-30,mié,Limitado,Sin designación,Media,0.32
+PHI,Jake Elliott,K,Abdomen,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+PIT,Jamel Dean,CB,Quadricep,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.96
+PIT,Mason McCormick,G,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.93
+PIT,Mason Rudolph,QB,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.86
+PIT,Pat Freiermuth,TE,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.63
+PIT,Nick Herbig,LB,Ribs,17,2026-12-30,mié,Limitado,Sin designación,Media,0.49
+PIT,Robert Tonyan,TE,Hip,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.11
+PIT,Chris Boswell,K,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Sin snaps,0.0
+PIT,Donte Kent,CB,Knee,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+SEA,Abraham Lucas,T,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.11
+SEA,Josh Jobe,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.05
+SEA,Quenton Nelson,G,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.98
+SEA,Zach Charbonnet,RB,Concussion,17,2026-12-30,mié,Completo,Sin designación,Media,0.55
+SEA,DeMarcus Lawrence,LB,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.53
+SEA,Derick Hall,LB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Media,0.47
+SEA,Emanuel Wilson,RB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Media,0.39
+SEA,George Holani,RB,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.32
+SEA,Irvin Charles,WR,Ribs,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.05
+SEA,Patrick O'Connell,LB,Toe,17,2026-12-30,mié,Completo,Sin designación,Baja,0.04
+SEA,Julian Neal,CB,Hamstring,17,2026-12-30,mié,Completo,Sin designación,Baja,0.04
+SEA,Chris Stoll,LS,Neck,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+SF,Dominick Puni,G,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.96
+SF,Deommodore Lenoir,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.93
+SF,Fred Warner,LB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.86
+SF,Ji'Ayir Brown,S,Groin,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.82
+SF,DeForest Buckner,DT,Back,17,2026-12-30,mié,Completo,Sin designación,Alta,0.74
+SF,Upton Stout,CB,Shoulder,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.73
+SF,Dre Greenlaw,LB,Neck,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.71
+SF,Osa Odighizuwa,DT,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Alta,0.65
+SF,Mike Evans,WR,Achilles,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.59
+SF,Deebo Samuel Sr.,WR,Shoulder,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.59
+SF,Nate Hobbs,CB,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.49
+SF,Mykel Williams,DE,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.41
+SF,De'Zhaun Stribling,WR,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Media,0.34
+SF,James Thompson Jr.,DT,Ankle,17,2026-12-30,mié,Completo,Sin designación,Baja,0.29
+SF,Siran Neal,S,Knee,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.15
+SF,Isaac Guerendo,RB,Pectoral,17,2026-12-30,mié,Completo,Sin designación,Sin snaps,0.0
+TB,Jacob Parrish,CB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.92
+TB,Chris Godwin Jr.,WR,Quadricep,17,2026-12-30,mié,Completo,Sin designación,Alta,0.79
+TB,Bucky Irving,RB,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.63
+TB,Yaya Diaby,LB,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Media,0.5
+TB,Al-Quadin Muhammad,LB,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.38
+TB,David Walker,LB,Neck,17,2026-12-30,mié,Completo,Sin designación,Media,0.31
+TB,Josh Williams,RB,Shoulder,17,2026-12-30,mié,Completo,Sin designación,Baja,0.28
+TB,Christian Rozeboom,LB,Knee,17,2026-12-30,mié,Completo,Sin designación,Baja,0.22
+TEN,Cordale Flott,CB,Concussion,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.95
+TEN,Kevin Winston Jr.,S,Hamstring,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.94
+TEN,Carnell Tate,WR,Ankle,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.82
+TEN,John Franklin-Myers,DE,Concussion,17,2026-12-30,mié,Limitado,Sin designación,Media,0.5
+TEN,Solomon Thomas,DT,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.44
+TEN,James Williams,LB,Groin,17,2026-12-30,mié,Completo,Sin designación,Media,0.38
+TEN,Truman Jones,DE,Hamstring,17,2026-12-30,mié,Limitado,Sin designación,Baja,0.1
+TEN,Tommy Townsend,P,Knee,17,2026-12-30,mié,Limitado,Sin designación,Sin snaps,0.0
 WAS,Jayden Daniels,QB,Elbow,17,2026-12-29,mar,Completo,Sin designación,Alta,1.43
+WAS,Jayden Daniels,QB,Elbow,17,2026-12-30,mié,Completo,Sin designación,Alta,1.43
 WAS,Brandon Coleman,T,Knee,17,2026-12-29,mar,Limitado,Sin designación,Alta,1.18
+WAS,Brandon Coleman,T,Knee,17,2026-12-30,mié,No entrenó,Sin designación,Alta,1.18
 WAS,Amik Robertson,CB,Ankle,17,2026-12-29,mar,Limitado,Sin designación,Alta,1.06
+WAS,Amik Robertson,CB,Ankle,17,2026-12-30,mié,Limitado,Sin designación,Alta,1.06
 WAS,Sam Cosmi,G,Knee,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.97
+WAS,Sam Cosmi,G,Knee,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.97
 WAS,Lucas Patrick,C,Elbow,17,2026-12-29,mar,Limitado,Sin designación,Alta,0.94
+WAS,Lucas Patrick,C,Elbow,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.94
 WAS,Frankie Luvu,LB,Hand,17,2026-12-29,mar,Completo,Sin designación,Alta,0.85
+WAS,Frankie Luvu,LB,Hand,17,2026-12-30,mié,Completo,Sin designación,Alta,0.85
 WAS,Charles Omenihu,DE,Calf,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.67
+WAS,Charles Omenihu,DE,Calf,17,2026-12-30,mié,Limitado,Sin designación,Alta,0.67
 WAS,Treylon Burks,WR,Quadricep,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.66
+WAS,Treylon Burks,WR,Quadricep,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.66
 WAS,Stefon Diggs,WR,Illness,17,2026-12-29,mar,No entrenó,Sin designación,Alta,0.65
+WAS,Stefon Diggs,WR,Illness,17,2026-12-30,mié,No entrenó,Sin designación,Alta,0.65
 WAS,K'Lavon Chaisson,LB,Knee,17,2026-12-29,mar,Limitado,Sin designación,Media,0.6
+WAS,K'Lavon Chaisson,LB,Knee,17,2026-12-30,mié,Completo,Sin designación,Media,0.6
 WAS,Quan Martin,S,Groin,17,2026-12-29,mar,No entrenó,Sin designación,Media,0.55
+WAS,Quan Martin,S,Groin,17,2026-12-30,mié,No entrenó,Sin designación,Media,0.55
 WAS,Tim Settle,DT,Knee,17,2026-12-29,mar,Limitado,Sin designación,Media,0.46
+WAS,Tim Settle,DT,Knee,17,2026-12-30,mié,Limitado,Sin designación,Media,0.46
 WAS,Percy Butler,S,Hamstring,17,2026-12-29,mar,No entrenó,Sin designación,Baja,0.15
+WAS,Percy Butler,S,Hamstring,17,2026-12-30,mié,No entrenó,Sin designación,Baja,0.15
 WAS,Jordan Magee,LB,Ankle,17,2026-12-29,mar,Completo,Sin designación,Baja,0.08
+WAS,Jordan Magee,LB,Ankle,17,2026-12-30,mié,Completo,Sin designación,Baja,0.08
 WAS,Austin Keys,LB,Neck,17,2026-12-29,mar,Limitado,Sin designación,Sin snaps,0.0
+WAS,Austin Keys,LB,Neck,17,2026-12-30,mié,Limitado,Sin designación,Sin snaps,0.0
